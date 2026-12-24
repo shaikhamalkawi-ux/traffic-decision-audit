@@ -1,0 +1,34 @@
+{
+  "los_adj.csv": {
+    "bytes": 111686,
+    "sha256": "7a6eb41e10677992b5af50f5ab187c6c05c5c3a92cb973950cfddbf857361e76",
+    "git_blob_sha1": "578c2576a29b8546b35bafd37382e1539b8ebb09",
+    "source_repository": "https://github.com/lehaifeng/T-GCN",
+    "source_path": "data/los_adj.csv",
+    "blob_api": "https://api.github.com/repos/lehaifeng/T-GCN/git/blobs/578c2576a29b8546b35bafd37382e1539b8ebb09"
+  },
+  "los_speed.csv": {
+    "bytes": 3402125,
+    "sha256": "7b732d86ae32b2930595becba28aff39dacbfb2197e250fc0332e1744ce2cbf4",
+    "git_blob_sha1": "9bd844e313205d354e27c3b2517b5b89f1c7c715",
+    "source_repository": "https://github.com/lehaifeng/T-GCN",
+    "source_path": "data/los_speed.csv",
+    "blob_api": "https://api.github.com/repos/lehaifeng/T-GCN/git/blobs/9bd844e313205d354e27c3b2517b5b89f1c7c715"
+  },
+  "sz_adj.csv": {
+    "bytes": 48672,
+    "sha256": "4e40e865b29d73df8404f6cc4c1a0c5ba55aa575aef97a4e9ce4fcd30aad16d6",
+    "git_blob_sha1": "b9dd5d9d22f2a8aa65cccd3019c194a8cd088ef7",
+    "source_repository": "https://github.com/lehaifeng/T-GCN",
+    "source_path": "data/sz_adj.csv",
+    "blob_api": "https://api.github.com/repos/lehaifeng/T-GCN/git/blobs/b9dd5d9d22f2a8aa65cccd3019c194a8cd088ef7"
+  },
+  "sz_speed.csv": {
+    "bytes": 5318636,
+    "sha256": "7f1b02a73c7ab2af75565e7922db246bed301da220121e02f324631ab263814e",
+    "git_blob_sha1": "9f6331326e34f1e323b84fb91b781250c77a232c",
+    "source_repository": "https://github.com/lehaifeng/T-GCN",
+    "source_path": "data/sz_speed.csv",
+    "blob_api": "https://api.github.com/repos/lehaifeng/T-GCN/git/blobs/9f6331326e34f1e323b84fb91b781250c77a232c"
+  }
+}

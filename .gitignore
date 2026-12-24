@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+evidence/field_queries.csv.gz
+evidence/zone_queries.csv
+evidence/*.npz
+evidence/*.log
+figures/
+*.aux
+*.log

@@ -1,0 +1,66 @@
+{
+  "seed": {
+    "train": 6001,
+    "calibration": 6002,
+    "nominal": 6003,
+    "shift": 6004,
+    "checks": 6005
+  },
+  "settings": {
+    "N": 48,
+    "T": 20,
+    "lambda_cfl": 0.7,
+    "zone_width": 8,
+    "tau": 0.6,
+    "horizons": [
+      5,
+      10,
+      20
+    ],
+    "counts": {
+      "train": 180,
+      "calibration": 100,
+      "nominal": 200,
+      "shift": 200
+    }
+  },
+  "training": {
+    "direct_iterations": 75,
+    "flux_iterations": 48,
+    "direct_training_mse": 1.4288051992825678e-05,
+    "flux_training_mse": 3.490292076963043e-05
+  },
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "scalar_checks": 1000,
+  "scalar_max_abs_gap": 0.0,
+  "contraction_max_gap": -1.1825614273156706,
+  "mass_identity_max_abs_gap": 7.077671781985373e-16,
+  "admitted_queries": 33804,
+  "local_max_error_minus_radius": 1.3877787807814457e-16,
+  "global_max_error_minus_radius": -1.2784667018764934e-05,
+  "exchange_case": 1,
+  "exchange_zones": [
+    0,
+    3
+  ],
+  "exchange_mass_max": 0.0,
+  "calibrated_radii": {
+    "Persistence-H5": 0.04908586081931687,
+    "Persistence-H10": 0.09277362015481971,
+    "Persistence-H20": 0.1624834399053222,
+    "Direct MLP-H5": 0.014958403523344432,
+    "Direct MLP-H10": 0.026870575166369037,
+    "Direct MLP-H20": 0.05048087061001505,
+    "Flux MLP-H5": 0.0031215916900061424,
+    "Flux MLP-H10": 0.0056199899535007425,
+    "Flux MLP-H20": 0.008999633585913824,
+    "Limited flux MLP-H5": 0.0035668844268186284,
+    "Limited flux MLP-H10": 0.006751981142563979,
+    "Limited flux MLP-H20": 0.01031846815064244
+  }
+}

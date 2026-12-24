@@ -1,0 +1,10 @@
+{
+  "test_attempted": 339072,
+  "test_eligible": 316040,
+  "recomputed_local_metric_groups": 24,
+  "conditional_release_violations": 0,
+  "releases_with_mismatch_within_budget": 88612,
+  "wrong_releases_with_mismatch_outside_budget": 863,
+  "max_local_minus_global": 0.0,
+  "max_disagreement_minus_local": 4.996003610813204e-16
+}

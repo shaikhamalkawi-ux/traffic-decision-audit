@@ -1,0 +1,94 @@
+{
+  "matched_controls": [
+    {
+      "case": "valid",
+      "expected": "ADMISSIBLE",
+      "status": "HOLD",
+      "mean": 0.4790994424870936,
+      "radius": 0.14227341475975877
+    },
+    {
+      "case": "change_mode",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "record_registry_mismatch"
+    },
+    {
+      "case": "change_operator",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "record_registry_mismatch"
+    },
+    {
+      "case": "change_cfl",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "record_registry_mismatch"
+    },
+    {
+      "case": "change_units",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "record_registry_mismatch"
+    },
+    {
+      "case": "change_horizon",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "record_registry_mismatch"
+    },
+    {
+      "case": "change_zone",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "record_registry_mismatch"
+    },
+    {
+      "case": "change_threshold",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "record_registry_mismatch"
+    },
+    {
+      "case": "change_trajectory_sha256",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "record_registry_mismatch"
+    },
+    {
+      "case": "change_boundary_sha256",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "record_registry_mismatch"
+    },
+    {
+      "case": "missing_mode",
+      "expected": "ERROR",
+      "status": "ERROR",
+      "reason": "schema"
+    },
+    {
+      "case": "replace_prediction_bytes",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "artifact_binding"
+    },
+    {
+      "case": "replace_boundary_bytes",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "artifact_binding"
+    },
+    {
+      "case": "replace_initial_bytes",
+      "expected": "EXCLUDED",
+      "status": "EXCLUDED",
+      "reason": "artifact_binding"
+    }
+  ],
+  "limited_flux_queries": 7200,
+  "released": 6223,
+  "held": 977,
+  "excluded": 0,
+  "wrong": 0
+}

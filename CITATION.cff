@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite this repository. The conference manuscript is not represented as accepted or published."
+title: "Localized Decision Audits for Traffic Forecasts under Model Discrepancy"
+type: software
+authors:
+  - family-names: Malkawi
+    given-names: Ghassan
+    orcid: "https://orcid.org/0000-0002-5320-7561"
+version: "R03"
+date-released: 2026-12-25
+repository-code: "https://github.com/shaikhamalkawi-ux/traffic-decision-audit"
+url: "https://shaikhamalkawi-ux.github.io/traffic-decision-audit/"
+license: CC0-1.0
