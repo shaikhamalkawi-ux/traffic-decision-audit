@@ -1,7 +1,7 @@
 "use strict";
-const CITY=["Shenzhen","Los Angeles"];
+const CITY=["Shenzhen","Los-loop (T-GCN)","PeMSD7(M) (STGCN)"];
 const MODEL=["Persistence","Diurnal","Graph reference","Local neural"];
-const METHOD=["Always","Residual only","Direct empirical","Exact difference + budget","Local + budget","Global + budget"];
+const METHOD=["Always","Residual only","Direct empirical","Exact difference + budget","Local + budget","Global + budget","Signed reference + budget"];
 const fmt=n=>n.toLocaleString("en-US");
 const pct=n=>n===null?"—":(100*n).toFixed(2)+"%";
 function aggregate(data,city,model,horizon,threshold,q){return METHOD.map((name,i)=>{
@@ -10,18 +10,24 @@ function aggregate(data,city,model,horizon,threshold,q){return METHOD.map((name,
  return {name,eligible,released,wrong,coverage:eligible?released/eligible:null,risk:released?wrong/released:null};
 })}
 function decide(p,b,m,t){if(![p,b,m,t].every(Number.isFinite)||b<0||m<0)return {status:"INVALID",lo:NaN,hi:NaN};const r=b+m+1e-10,lo=p-r,hi=p+r;return {status:hi<=t?"ALERT":lo>t?"CLEAR":"HOLD",lo,hi};}
-if(typeof module!=="undefined")module.exports={aggregate,decide};
+function decideSigned(p,d,m,t){if(![p,d,m,t].every(Number.isFinite)||m<0)return {status:"INVALID",lo:NaN,hi:NaN};const r=p-d,lo=r-m-1e-10,hi=r+m+1e-10;return {status:p<=t&&hi<=t?"ALERT":p>t&&lo>t?"CLEAR":"HOLD",lo,hi};}
+if(typeof module!=="undefined")module.exports={aggregate,decide,decideSigned};
 if(typeof document!=="undefined"){
  const el=id=>document.getElementById(id);
  const ids=["city","model","horizon","threshold","quantile"];
  let selected=[];
  function render(){const [c,m,h,t,q]=ids.map(id=>el(id).value); selected=aggregate(window.AUDIT_DATA,+c,+m,h,+t,+q);
-  const l=selected[4];el("eligible").textContent=fmt(l.eligible);el("released").textContent=fmt(l.released);el("risk").textContent=pct(l.risk);el("coverage").textContent=pct(l.coverage);
-  el("results").innerHTML=selected.map((r,i)=>`<tr class="${i===4?"local":""}"><td>${r.name}</td><td>${fmt(r.released)}</td><td>${fmt(r.wrong)}</td><td>${pct(r.coverage)}</td><td>${pct(r.risk)}</td></tr>`).join("");
+  const l=selected[6];el("eligible").textContent=fmt(l.eligible);el("released").textContent=fmt(l.released);el("risk").textContent=pct(l.risk);el("coverage").textContent=pct(l.coverage);
+  el("results").innerHTML=selected.map((r,i)=>`<tr class="${i===6?"local":""}"><td>${r.name}</td><td>${fmt(r.released)}</td><td>${fmt(r.wrong)}</td><td>${pct(r.coverage)}</td><td>${pct(r.risk)}</td></tr>`).join("");
   el("bars").innerHTML=selected.map(r=>`<div class="bar-row"><span class="name">${r.name}</span><div class="bar-track"><div class="bar-fill teal" style="width:${100*(r.coverage??0)}%"></div></div><span class="bar-val">${pct(r.coverage)}</span><div class="bar-track"><div class="bar-fill orange" style="width:${100*(r.risk??0)}%"></div></div><span class="bar-val">${pct(r.risk)}</span></div>`).join("");}
  ids.forEach(id=>el(id).addEventListener("change",render));render();
  el("download").addEventListener("click",()=>{const [c,m,h,t,q]=ids.map(id=>el(id).value); const rows=[["city","model","horizon","threshold","empirical_quantile","method","eligible","released","wrong","coverage","risk"],...selected.map((r,i)=>[CITY[+c],MODEL[+m],h,t,i<2?"not applicable":q,r.name,r.eligible,r.released,r.wrong,r.coverage??"",r.risk??""])];const blob=new Blob([rows.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(",")).join("\n")],{type:"text/csv"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="traffic-audit-selection.csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);});
  const ci=["pred","bound","budget","tau"],co=["pOut","bOut","mOut","tOut"];
  function calc(){const v=ci.map(id=>+el(id).value);v.forEach((n,i)=>el(co[i]).textContent=n.toFixed(2));const d=decide(...v);el("decision").textContent=d.status;el("decision").className="decision "+d.status.toLowerCase();el("intervalText").textContent="Forecast interval ["+d.lo.toFixed(3)+", "+d.hi.toFixed(3)+"]";const pos=n=>100*(n+1)/3.5;el("band").style.left=pos(d.lo)+"%";el("band").style.width=(pos(d.hi)-pos(d.lo))+"%";el("marker").style.left=pos(v[3])+"%";el("dot").style.left=pos(v[0])+"%";el("reason").textContent=d.status==="HOLD"?"The interval crosses the low-speed threshold. Abstain from issuing a binary decision.":d.status==="ALERT"?"The upper endpoint is at or below the threshold. Release a low-speed alert, conditional on the budget.":"The lower endpoint is strictly above the threshold. Release a clear decision, conditional on the budget.";}
- ci.forEach(id=>el(id).addEventListener("input",calc));calc();
+ function signedCalc(){const p=+el("pred").value,b=+el("bound").value,m=+el("budget").value,t=+el("tau").value;
+ const sl=el("signed"); const d=Math.max(-b,Math.min(b,+sl.value));sl.min=-b;sl.max=b;sl.value=d;el("dOut").textContent=d.toFixed(2);
+ const s=decideSigned(p,d,m,t);el("signedDecision").textContent=s.status;el("signedDecision").className="decision "+s.status.toLowerCase();el("signedInterval").textContent="Reference interval ["+s.lo.toFixed(3)+", "+s.hi.toFixed(3)+"]";
+ el("signedReason").textContent=s.status==="HOLD"?"The reference interval does not fully support the original forecast label.": "The entire reference interval supports the original forecast label, conditional on the discrepancy budget.";
+ }
+ ci.forEach(id=>el(id).addEventListener("input",()=>{calc();signedCalc()}));el("signed").addEventListener("input",signedCalc);calc();signedCalc();
 }

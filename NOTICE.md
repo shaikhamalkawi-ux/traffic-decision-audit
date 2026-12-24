@@ -1,1 +1,3 @@
 Original code and application: this repository. Published RVC and open T-GCN benchmark source are separate upstream works. The repository includes only aggregate field outputs; full numerical evidence is reproducible with the scripts. The representative model-discrepancy tests use historical empirical budgets, not conformal guarantees or certified road safety. The original four T-GCN input files are pinned by both SHA-256 and Git blob SHA-1 in the manifest; no raw source files are hosted.
+
+PeMSD7(M) source: VeritasYin/STGCN_IJCAI-18, commit 26308e61a5c61609577c31f39bd432f1768ceacc; archive Git blob cdd7a6f80f6a33826bf25646e21d68cf0420b584. Source bytes are not redistributed. Cite Yu, Yin and Zhu, IJCAI 2018, DOI 10.24963/ijcai.2018/505.

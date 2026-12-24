@@ -1,0 +1,21 @@
+{
+  "source": "VeritasYin/STGCN_IJCAI-18",
+  "commit": "26308e61a5c61609577c31f39bd432f1768ceacc",
+  "archive": "dataset/PeMSD7_Full.zip",
+  "git_blob": "cdd7a6f80f6a33826bf25646e21d68cf0420b584",
+  "archive_bytes": 29211203,
+  "sha256": "79e03f4b3054ceb19b6c6488b78b2bc8884e4bfaabd9d7266ad5933332fb1580",
+  "selected_members": {
+    "PeMSD7_V_228.csv": {
+      "bytes": 72230400,
+      "sha256": "9731c9874a05b5ca88f482062760efb0cbf38816721969a072907fe381d6adb7"
+    },
+    "PeMSD7_W_228.csv": {
+      "bytes": 1299600,
+      "sha256": "c558c602b7937fb3ecb3835938fe8f61a34efa4c51e0ae3f61ed93ecc680060e"
+    }
+  },
+  "source_description": "Caltrans PeMS District 7; weekday 5-minute speed records, May-June 2012, 228 stations; upstream release, not independently verified original measurements.",
+  "attribution": "B. Yu, H. Yin, Z. Zhu, IJCAI 2018, DOI 10.24963/ijcai.2018/505",
+  "redistribution": "No third-party source redistribution by this project; original archive linked."
+}

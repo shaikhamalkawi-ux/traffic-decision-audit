@@ -1,0 +1,241 @@
+city,model,horizon_min,day,eligible,released,wrong
+los,Diurnal,15,6,4968,4349,40
+los,Diurnal,15,7,4761,3976,43
+los,Diurnal,30,6,4968,4250,98
+los,Diurnal,30,7,4761,3900,102
+los,Diurnal,60,6,4968,4027,63
+los,Diurnal,60,7,4761,3763,120
+los,Graph reference,15,6,4968,4424,40
+los,Graph reference,15,7,4761,4117,44
+los,Graph reference,30,6,4968,4258,98
+los,Graph reference,30,7,4761,3919,102
+los,Graph reference,60,6,4968,4027,63
+los,Graph reference,60,7,4761,3763,120
+los,Local neural,15,6,4968,4418,38
+los,Local neural,15,7,4761,4114,42
+los,Local neural,30,6,4968,4237,95
+los,Local neural,30,7,4761,3902,93
+los,Local neural,60,6,4968,3981,60
+los,Local neural,60,7,4761,3716,113
+los,Persistence,15,6,4968,4421,37
+los,Persistence,15,7,4761,4116,44
+los,Persistence,30,6,4968,4239,89
+los,Persistence,30,7,4761,3897,89
+los,Persistence,60,6,4968,3960,54
+los,Persistence,60,7,4761,3656,109
+sz,Diurnal,15,24,2152,560,17
+sz,Diurnal,15,25,2140,528,16
+sz,Diurnal,15,26,2156,605,11
+sz,Diurnal,15,27,2107,522,5
+sz,Diurnal,15,28,2080,536,8
+sz,Diurnal,15,29,2022,565,10
+sz,Diurnal,15,30,1953,541,10
+sz,Diurnal,15,31,1994,522,7
+sz,Diurnal,30,24,2154,171,8
+sz,Diurnal,30,25,2141,159,0
+sz,Diurnal,30,26,2107,180,4
+sz,Diurnal,30,27,2095,173,4
+sz,Diurnal,30,28,2025,164,6
+sz,Diurnal,30,29,1951,150,1
+sz,Diurnal,30,30,1978,173,4
+sz,Diurnal,30,31,2053,184,7
+sz,Diurnal,60,24,2135,41,2
+sz,Diurnal,60,25,2131,45,1
+sz,Diurnal,60,26,2127,47,0
+sz,Diurnal,60,27,2137,52,2
+sz,Diurnal,60,28,2100,56,0
+sz,Diurnal,60,29,2049,47,1
+sz,Diurnal,60,30,1993,42,1
+sz,Diurnal,60,31,2043,49,0
+sz,Graph reference,15,24,2152,580,17
+sz,Graph reference,15,25,2140,547,17
+sz,Graph reference,15,26,2156,634,11
+sz,Graph reference,15,27,2107,549,6
+sz,Graph reference,15,28,2080,563,8
+sz,Graph reference,15,29,2022,613,11
+sz,Graph reference,15,30,1953,583,12
+sz,Graph reference,15,31,1994,552,9
+sz,Graph reference,30,24,2154,171,8
+sz,Graph reference,30,25,2141,159,0
+sz,Graph reference,30,26,2107,180,4
+sz,Graph reference,30,27,2095,173,4
+sz,Graph reference,30,28,2025,164,6
+sz,Graph reference,30,29,1951,150,1
+sz,Graph reference,30,30,1978,173,4
+sz,Graph reference,30,31,2053,184,7
+sz,Graph reference,60,24,2135,41,2
+sz,Graph reference,60,25,2131,45,1
+sz,Graph reference,60,26,2127,47,0
+sz,Graph reference,60,27,2137,52,2
+sz,Graph reference,60,28,2100,56,0
+sz,Graph reference,60,29,2049,47,1
+sz,Graph reference,60,30,1993,42,1
+sz,Graph reference,60,31,2043,49,0
+sz,Local neural,15,24,2152,580,17
+sz,Local neural,15,25,2140,547,17
+sz,Local neural,15,26,2156,634,11
+sz,Local neural,15,27,2107,549,6
+sz,Local neural,15,28,2080,563,8
+sz,Local neural,15,29,2022,613,11
+sz,Local neural,15,30,1953,583,12
+sz,Local neural,15,31,1994,552,9
+sz,Local neural,30,24,2154,171,8
+sz,Local neural,30,25,2141,159,0
+sz,Local neural,30,26,2107,180,4
+sz,Local neural,30,27,2095,173,4
+sz,Local neural,30,28,2025,164,6
+sz,Local neural,30,29,1951,150,1
+sz,Local neural,30,30,1978,173,4
+sz,Local neural,30,31,2053,184,7
+sz,Local neural,60,24,2135,41,2
+sz,Local neural,60,25,2131,45,1
+sz,Local neural,60,26,2127,47,0
+sz,Local neural,60,27,2137,52,2
+sz,Local neural,60,28,2100,56,0
+sz,Local neural,60,29,2049,47,1
+sz,Local neural,60,30,1993,42,1
+sz,Local neural,60,31,2043,49,0
+sz,Persistence,15,24,2152,580,17
+sz,Persistence,15,25,2140,547,17
+sz,Persistence,15,26,2156,634,11
+sz,Persistence,15,27,2107,549,6
+sz,Persistence,15,28,2080,563,8
+sz,Persistence,15,29,2022,613,11
+sz,Persistence,15,30,1953,583,12
+sz,Persistence,15,31,1994,552,9
+sz,Persistence,30,24,2154,170,8
+sz,Persistence,30,25,2141,159,0
+sz,Persistence,30,26,2107,180,4
+sz,Persistence,30,27,2095,173,4
+sz,Persistence,30,28,2025,164,6
+sz,Persistence,30,29,1951,150,1
+sz,Persistence,30,30,1978,173,4
+sz,Persistence,30,31,2053,184,7
+sz,Persistence,60,24,2135,41,2
+sz,Persistence,60,25,2131,45,1
+sz,Persistence,60,26,2127,47,0
+sz,Persistence,60,27,2137,52,2
+sz,Persistence,60,28,2100,56,0
+sz,Persistence,60,29,2049,47,1
+sz,Persistence,60,30,1993,42,1
+sz,Persistence,60,31,2043,49,0
+pems,Diurnal,15,35,5244,4514,39
+pems,Diurnal,15,36,5244,4467,25
+pems,Diurnal,15,37,5244,4521,25
+pems,Diurnal,15,38,5244,4465,29
+pems,Diurnal,15,39,5244,4360,30
+pems,Diurnal,15,40,5244,4491,37
+pems,Diurnal,15,41,5244,4516,36
+pems,Diurnal,15,42,5244,4325,29
+pems,Diurnal,15,43,5244,4336,38
+pems,Diurnal,15,44,5244,4248,11
+pems,Diurnal,30,35,5244,4211,40
+pems,Diurnal,30,36,5244,4170,37
+pems,Diurnal,30,37,5244,4276,44
+pems,Diurnal,30,38,5244,4206,39
+pems,Diurnal,30,39,5244,4140,51
+pems,Diurnal,30,40,5244,4252,47
+pems,Diurnal,30,41,5244,4209,37
+pems,Diurnal,30,42,5244,4061,55
+pems,Diurnal,30,43,5244,4028,62
+pems,Diurnal,30,44,5244,4052,47
+pems,Diurnal,60,35,5244,3716,26
+pems,Diurnal,60,36,5244,3750,61
+pems,Diurnal,60,37,5244,3821,63
+pems,Diurnal,60,38,5244,3754,66
+pems,Diurnal,60,39,5244,3775,80
+pems,Diurnal,60,40,5244,3809,39
+pems,Diurnal,60,41,5244,3759,28
+pems,Diurnal,60,42,5244,3631,31
+pems,Diurnal,60,43,5244,3606,58
+pems,Diurnal,60,44,5244,3670,88
+pems,Graph reference,15,35,5244,4622,46
+pems,Graph reference,15,36,5244,4600,31
+pems,Graph reference,15,37,5244,4669,32
+pems,Graph reference,15,38,5244,4655,37
+pems,Graph reference,15,39,5244,4591,33
+pems,Graph reference,15,40,5244,4581,55
+pems,Graph reference,15,41,5244,4595,45
+pems,Graph reference,15,42,5244,4455,45
+pems,Graph reference,15,43,5244,4460,51
+pems,Graph reference,15,44,5244,4497,20
+pems,Graph reference,30,35,5244,4284,68
+pems,Graph reference,30,36,5244,4281,73
+pems,Graph reference,30,37,5244,4405,70
+pems,Graph reference,30,38,5244,4343,69
+pems,Graph reference,30,39,5244,4282,63
+pems,Graph reference,30,40,5244,4314,71
+pems,Graph reference,30,41,5244,4278,71
+pems,Graph reference,30,42,5244,4134,80
+pems,Graph reference,30,43,5244,4102,86
+pems,Graph reference,30,44,5244,4188,64
+pems,Graph reference,60,35,5244,3752,43
+pems,Graph reference,60,36,5244,3817,76
+pems,Graph reference,60,37,5244,3877,77
+pems,Graph reference,60,38,5244,3819,77
+pems,Graph reference,60,39,5244,3831,92
+pems,Graph reference,60,40,5244,3844,57
+pems,Graph reference,60,41,5244,3802,52
+pems,Graph reference,60,42,5244,3687,58
+pems,Graph reference,60,43,5244,3659,94
+pems,Graph reference,60,44,5244,3714,97
+pems,Local neural,15,35,5244,4620,44
+pems,Local neural,15,36,5244,4600,31
+pems,Local neural,15,37,5244,4669,32
+pems,Local neural,15,38,5244,4654,36
+pems,Local neural,15,39,5244,4591,33
+pems,Local neural,15,40,5244,4580,55
+pems,Local neural,15,41,5244,4595,45
+pems,Local neural,15,42,5244,4450,43
+pems,Local neural,15,43,5244,4460,51
+pems,Local neural,15,44,5244,4495,18
+pems,Local neural,30,35,5244,4284,68
+pems,Local neural,30,36,5244,4280,73
+pems,Local neural,30,37,5244,4405,70
+pems,Local neural,30,38,5244,4338,67
+pems,Local neural,30,39,5244,4282,63
+pems,Local neural,30,40,5244,4313,70
+pems,Local neural,30,41,5244,4277,71
+pems,Local neural,30,42,5244,4132,79
+pems,Local neural,30,43,5244,4099,83
+pems,Local neural,30,44,5244,4185,63
+pems,Local neural,60,35,5244,3752,43
+pems,Local neural,60,36,5244,3817,76
+pems,Local neural,60,37,5244,3877,77
+pems,Local neural,60,38,5244,3818,76
+pems,Local neural,60,39,5244,3831,92
+pems,Local neural,60,40,5244,3844,57
+pems,Local neural,60,41,5244,3802,52
+pems,Local neural,60,42,5244,3686,57
+pems,Local neural,60,43,5244,3658,94
+pems,Local neural,60,44,5244,3714,97
+pems,Persistence,15,35,5244,4622,46
+pems,Persistence,15,36,5244,4600,31
+pems,Persistence,15,37,5244,4669,32
+pems,Persistence,15,38,5244,4655,37
+pems,Persistence,15,39,5244,4591,33
+pems,Persistence,15,40,5244,4581,55
+pems,Persistence,15,41,5244,4595,45
+pems,Persistence,15,42,5244,4455,45
+pems,Persistence,15,43,5244,4460,51
+pems,Persistence,15,44,5244,4497,20
+pems,Persistence,30,35,5244,4284,68
+pems,Persistence,30,36,5244,4281,73
+pems,Persistence,30,37,5244,4405,70
+pems,Persistence,30,38,5244,4343,69
+pems,Persistence,30,39,5244,4282,63
+pems,Persistence,30,40,5244,4314,71
+pems,Persistence,30,41,5244,4278,71
+pems,Persistence,30,42,5244,4134,80
+pems,Persistence,30,43,5244,4102,86
+pems,Persistence,30,44,5244,4188,64
+pems,Persistence,60,35,5244,3752,43
+pems,Persistence,60,36,5244,3817,76
+pems,Persistence,60,37,5244,3877,77
+pems,Persistence,60,38,5244,3819,77
+pems,Persistence,60,39,5244,3831,92
+pems,Persistence,60,40,5244,3843,56
+pems,Persistence,60,41,5244,3801,52
+pems,Persistence,60,42,5244,3687,58
+pems,Persistence,60,43,5244,3659,94
+pems,Persistence,60,44,5244,3714,97

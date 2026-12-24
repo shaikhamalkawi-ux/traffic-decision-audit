@@ -1,0 +1,48 @@
+{
+  "source": "PeMSD7(M)",
+  "shape": [
+    12672,
+    228
+  ],
+  "source_weekdays": 44,
+  "source_positive_share": 1.0,
+  "retained_nodes": 228,
+  "split_days": [
+    24,
+    10,
+    10
+  ],
+  "sampling_min": 5,
+  "graph": "four nearest distinct stations, symmetric union",
+  "edges": 566,
+  "median_zone_size": 6.0,
+  "min_zone_size": 5,
+  "max_zone_size": 10,
+  "alpha": 0.9409555493871657,
+  "beta": 0.009450376047881286,
+  "neural_fit_rows": 90000,
+  "neural_iterations": 65,
+  "calibration": {
+    "origin_count": 230,
+    "signed_identity_max_gap": 1.0547118733938987e-15,
+    "signed_split_max_gap": 2.498001805406602e-16,
+    "max_bound_violation": 4.85722573273506e-16,
+    "max_observed_triangle_violation": 4.996003610813204e-16
+  },
+  "test": {
+    "origin_count": 230,
+    "signed_identity_max_gap": 1.1796119636642288e-15,
+    "signed_split_max_gap": 1.97758476261356e-16,
+    "max_bound_violation": 4.3021142204224816e-16,
+    "max_observed_triangle_violation": 4.3021142204224816e-16
+  },
+  "test_attempted": 629280,
+  "test_eligible": 629280,
+  "zero_defect_wrong": 10274,
+  "reference_eligible": 157320,
+  "source_sha256": {
+    "PeMSD7_V_228.csv": "9731c9874a05b5ca88f482062760efb0cbf38816721969a072907fe381d6adb7",
+    "PeMSD7_W_228.csv": "c558c602b7937fb3ecb3835938fe8f61a34efa4c51e0ae3f61ed93ecc680060e"
+  },
+  "no_cross_day": true
+}
