@@ -1,0 +1,10 @@
+{
+  "release": "DCRNN PEMS-BAY, original author release",
+  "citation": "Y. Li, R. Yu, C. Shahabi, Y. Liu, Diffusion Convolutional Recurrent Neural Network: Data-Driven Traffic Forecasting, ICLR 2018",
+  "paper": "https://openreview.net/forum?id=SJiHXGWAZ",
+  "repository": "https://github.com/liyaguang/DCRNN",
+  "release_folder": "https://drive.google.com/drive/folders/10FOTa6HXPqX8Pf5WRoRwcFnW9BrNZEIX",
+  "speed_file": {"url": "https://drive.google.com/file/d/1wD-mHlqAb2mtHOe_68fZvDh1LpDegMMq/view", "file_name": "pems-bay.h5", "bytes": 135930936, "sha256": "65d69fb0a2323dba9867179eb7af47c8b814186bc459ff0a4937d21614153c8f", "md5": "bfa47e6ee7cc2d665e9b62c0c95c0b41", "hdf5_group": "speed", "shape": [52116, 325]},
+  "coordinates": {"url": "https://raw.githubusercontent.com/liyaguang/DCRNN/602afd9d767d3aa1c9b3eac51710d6aeee12c227/data/sensor_graph/graph_sensor_locations_bay.csv", "file_name": "graph_sensor_locations_bay.csv", "commit": "602afd9d767d3aa1c9b3eac51710d6aeee12c227", "git_blob": "b3e2471001f719e805ed4bae8d5d5e6262a1006a", "sha256": "276ee01059610774d4e59572507f7e32eaac21f1f5882fcd9e3d7d426a4b7a6c"},
+  "scope": "Original data remain with upstream providers; no redistribution rights claimed. Coordinate graph is derived, not road connectivity. h5py reads numeric arrays rather than pickle metadata."
+}

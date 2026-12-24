@@ -9,3 +9,10 @@ evidence/*.log
 figures/
 *.aux
 *.log
+
+R05_data/
+evidence/pems_queries.csv.gz
+evidence/r05_bay_queries.parquet
+*.h5
+*.parquet
+*.zip

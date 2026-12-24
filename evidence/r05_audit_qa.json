@@ -1,0 +1,58 @@
+{
+  "endpoint_checks": 2000,
+  "prior_r04_primary_groups_reproduced": 36,
+  "aggregate_cells": 6336,
+  "sources": {
+    "sz": {
+      "test_attempted": 222324,
+      "test_eligible": 199292,
+      "cal_attempted": 166452,
+      "cal_eligible": 152052,
+      "groups": 12,
+      "comparisons": 3587256,
+      "nesting_violations": 0,
+      "conditional_wrong": 0,
+      "calibration_checks": 18,
+      "zero_defect_reference_wrong": 9092
+    },
+    "los": {
+      "test_attempted": 116748,
+      "test_eligible": 116748,
+      "cal_attempted": 57132,
+      "cal_eligible": 57132,
+      "groups": 12,
+      "comparisons": 2101464,
+      "nesting_violations": 0,
+      "conditional_wrong": 0,
+      "calibration_checks": 18,
+      "zero_defect_reference_wrong": 2203
+    },
+    "pems": {
+      "test_attempted": 629280,
+      "test_eligible": 629280,
+      "cal_attempted": 629280,
+      "cal_eligible": 629280,
+      "groups": 12,
+      "comparisons": 11327040,
+      "nesting_violations": 0,
+      "conditional_wrong": 0,
+      "calibration_checks": 18,
+      "zero_defect_reference_wrong": 10274
+    },
+    "bay": {
+      "test_attempted": 1123200,
+      "test_eligible": 1123200,
+      "cal_attempted": 1123200,
+      "cal_eligible": 1123200,
+      "groups": 12,
+      "comparisons": 20217600,
+      "nesting_violations": 0,
+      "conditional_wrong": 0,
+      "calibration_checks": 18,
+      "zero_defect_reference_wrong": 8356
+    }
+  },
+  "total_comparisons": 37233360,
+  "nesting_violations": 0,
+  "conditional_wrong": 0
+}

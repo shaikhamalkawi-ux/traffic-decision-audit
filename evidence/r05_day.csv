@@ -1,0 +1,2017 @@
+city,model,horizon_min,day,method,eligible,released,wrong,false_clear,false_alert
+sz,Diurnal,15,24,Signed reference + budget,2152,560,17,0,17
+sz,Diurnal,15,25,Signed reference + budget,2140,528,16,0,16
+sz,Diurnal,15,26,Signed reference + budget,2156,605,11,0,11
+sz,Diurnal,15,27,Signed reference + budget,2107,522,5,0,5
+sz,Diurnal,15,28,Signed reference + budget,2080,536,8,0,8
+sz,Diurnal,15,29,Signed reference + budget,2022,565,10,1,9
+sz,Diurnal,15,30,Signed reference + budget,1953,541,10,0,10
+sz,Diurnal,15,31,Signed reference + budget,1994,522,7,0,7
+sz,Diurnal,15,24,Action-specific one-sided,2152,1169,46,0,46
+sz,Diurnal,15,25,Action-specific one-sided,2140,1152,47,0,47
+sz,Diurnal,15,26,Action-specific one-sided,2156,1173,38,0,38
+sz,Diurnal,15,27,Action-specific one-sided,2107,1182,39,0,39
+sz,Diurnal,15,28,Action-specific one-sided,2080,1088,25,0,25
+sz,Diurnal,15,29,Action-specific one-sided,2022,1111,40,1,39
+sz,Diurnal,15,30,Action-specific one-sided,1953,1028,27,0,27
+sz,Diurnal,15,31,Action-specific one-sided,1994,1099,46,0,46
+sz,Diurnal,15,24,Equal-tail joint,2152,866,33,0,33
+sz,Diurnal,15,25,Equal-tail joint,2140,875,28,0,28
+sz,Diurnal,15,26,Equal-tail joint,2156,902,22,0,22
+sz,Diurnal,15,27,Equal-tail joint,2107,868,26,0,26
+sz,Diurnal,15,28,Equal-tail joint,2080,815,14,0,14
+sz,Diurnal,15,29,Equal-tail joint,2022,866,26,0,26
+sz,Diurnal,15,30,Equal-tail joint,1953,844,21,0,21
+sz,Diurnal,15,31,Equal-tail joint,1994,792,28,0,28
+sz,Graph reference,15,24,Signed reference + budget,2152,580,17,0,17
+sz,Graph reference,15,25,Signed reference + budget,2140,547,17,1,16
+sz,Graph reference,15,26,Signed reference + budget,2156,634,11,0,11
+sz,Graph reference,15,27,Signed reference + budget,2107,549,6,0,6
+sz,Graph reference,15,28,Signed reference + budget,2080,563,8,0,8
+sz,Graph reference,15,29,Signed reference + budget,2022,613,11,1,10
+sz,Graph reference,15,30,Signed reference + budget,1953,583,12,0,12
+sz,Graph reference,15,31,Signed reference + budget,1994,552,9,0,9
+sz,Graph reference,15,24,Action-specific one-sided,2152,1400,57,0,57
+sz,Graph reference,15,25,Action-specific one-sided,2140,1363,58,1,57
+sz,Graph reference,15,26,Action-specific one-sided,2156,1367,42,0,42
+sz,Graph reference,15,27,Action-specific one-sided,2107,1411,44,0,44
+sz,Graph reference,15,28,Action-specific one-sided,2080,1300,36,0,36
+sz,Graph reference,15,29,Action-specific one-sided,2022,1346,50,1,49
+sz,Graph reference,15,30,Action-specific one-sided,1953,1265,41,0,41
+sz,Graph reference,15,31,Action-specific one-sided,1994,1297,54,0,54
+sz,Graph reference,15,24,Equal-tail joint,2152,957,37,0,37
+sz,Graph reference,15,25,Equal-tail joint,2140,951,30,0,30
+sz,Graph reference,15,26,Equal-tail joint,2156,974,23,0,23
+sz,Graph reference,15,27,Equal-tail joint,2107,971,27,0,27
+sz,Graph reference,15,28,Equal-tail joint,2080,905,17,0,17
+sz,Graph reference,15,29,Equal-tail joint,2022,985,29,0,29
+sz,Graph reference,15,30,Equal-tail joint,1953,953,28,0,28
+sz,Graph reference,15,31,Equal-tail joint,1994,875,31,0,31
+sz,Local neural,15,24,Signed reference + budget,2152,580,17,0,17
+sz,Local neural,15,25,Signed reference + budget,2140,547,17,1,16
+sz,Local neural,15,26,Signed reference + budget,2156,634,11,0,11
+sz,Local neural,15,27,Signed reference + budget,2107,549,6,0,6
+sz,Local neural,15,28,Signed reference + budget,2080,563,8,0,8
+sz,Local neural,15,29,Signed reference + budget,2022,613,11,1,10
+sz,Local neural,15,30,Signed reference + budget,1953,583,12,0,12
+sz,Local neural,15,31,Signed reference + budget,1994,552,9,0,9
+sz,Local neural,15,24,Action-specific one-sided,2152,1397,56,0,56
+sz,Local neural,15,25,Action-specific one-sided,2140,1358,55,1,54
+sz,Local neural,15,26,Action-specific one-sided,2156,1362,42,0,42
+sz,Local neural,15,27,Action-specific one-sided,2107,1406,43,0,43
+sz,Local neural,15,28,Action-specific one-sided,2080,1296,36,0,36
+sz,Local neural,15,29,Action-specific one-sided,2022,1339,50,1,49
+sz,Local neural,15,30,Action-specific one-sided,1953,1263,41,0,41
+sz,Local neural,15,31,Action-specific one-sided,1994,1290,53,0,53
+sz,Local neural,15,24,Equal-tail joint,2152,957,37,0,37
+sz,Local neural,15,25,Equal-tail joint,2140,948,28,0,28
+sz,Local neural,15,26,Equal-tail joint,2156,974,23,0,23
+sz,Local neural,15,27,Equal-tail joint,2107,971,27,0,27
+sz,Local neural,15,28,Equal-tail joint,2080,904,17,0,17
+sz,Local neural,15,29,Equal-tail joint,2022,984,29,0,29
+sz,Local neural,15,30,Equal-tail joint,1953,953,28,0,28
+sz,Local neural,15,31,Equal-tail joint,1994,874,31,0,31
+sz,Persistence,15,24,Signed reference + budget,2152,580,17,0,17
+sz,Persistence,15,25,Signed reference + budget,2140,547,17,1,16
+sz,Persistence,15,26,Signed reference + budget,2156,634,11,0,11
+sz,Persistence,15,27,Signed reference + budget,2107,549,6,0,6
+sz,Persistence,15,28,Signed reference + budget,2080,563,8,0,8
+sz,Persistence,15,29,Signed reference + budget,2022,613,11,1,10
+sz,Persistence,15,30,Signed reference + budget,1953,583,12,0,12
+sz,Persistence,15,31,Signed reference + budget,1994,552,9,0,9
+sz,Persistence,15,24,Action-specific one-sided,2152,1396,57,0,57
+sz,Persistence,15,25,Action-specific one-sided,2140,1359,57,1,56
+sz,Persistence,15,26,Action-specific one-sided,2156,1363,42,0,42
+sz,Persistence,15,27,Action-specific one-sided,2107,1409,44,0,44
+sz,Persistence,15,28,Action-specific one-sided,2080,1299,36,0,36
+sz,Persistence,15,29,Action-specific one-sided,2022,1345,50,1,49
+sz,Persistence,15,30,Action-specific one-sided,1953,1264,41,0,41
+sz,Persistence,15,31,Action-specific one-sided,1994,1296,54,0,54
+sz,Persistence,15,24,Equal-tail joint,2152,957,37,0,37
+sz,Persistence,15,25,Equal-tail joint,2140,951,30,0,30
+sz,Persistence,15,26,Equal-tail joint,2156,973,23,0,23
+sz,Persistence,15,27,Equal-tail joint,2107,971,27,0,27
+sz,Persistence,15,28,Equal-tail joint,2080,905,17,0,17
+sz,Persistence,15,29,Equal-tail joint,2022,985,29,0,29
+sz,Persistence,15,30,Equal-tail joint,1953,953,28,0,28
+sz,Persistence,15,31,Equal-tail joint,1994,875,31,0,31
+sz,Diurnal,30,24,Signed reference + budget,2154,171,8,0,8
+sz,Diurnal,30,25,Signed reference + budget,2141,159,0,0,0
+sz,Diurnal,30,26,Signed reference + budget,2107,180,4,0,4
+sz,Diurnal,30,27,Signed reference + budget,2095,173,4,0,4
+sz,Diurnal,30,28,Signed reference + budget,2025,164,6,0,6
+sz,Diurnal,30,29,Signed reference + budget,1951,150,1,0,1
+sz,Diurnal,30,30,Signed reference + budget,1978,173,4,0,4
+sz,Diurnal,30,31,Signed reference + budget,2053,184,7,0,7
+sz,Diurnal,30,24,Action-specific one-sided,2154,1259,64,0,64
+sz,Diurnal,30,25,Action-specific one-sided,2141,1252,42,0,42
+sz,Diurnal,30,26,Action-specific one-sided,2107,1249,46,0,46
+sz,Diurnal,30,27,Action-specific one-sided,2095,1225,58,0,58
+sz,Diurnal,30,28,Action-specific one-sided,2025,1131,66,0,66
+sz,Diurnal,30,29,Action-specific one-sided,1951,1112,42,0,42
+sz,Diurnal,30,30,Action-specific one-sided,1978,1121,56,0,56
+sz,Diurnal,30,31,Action-specific one-sided,2053,1239,52,0,52
+sz,Diurnal,30,24,Equal-tail joint,2154,848,34,0,34
+sz,Diurnal,30,25,Equal-tail joint,2141,866,17,0,17
+sz,Diurnal,30,26,Equal-tail joint,2107,862,24,0,24
+sz,Diurnal,30,27,Equal-tail joint,2095,833,35,0,35
+sz,Diurnal,30,28,Equal-tail joint,2025,791,20,0,20
+sz,Diurnal,30,29,Equal-tail joint,1951,767,21,0,21
+sz,Diurnal,30,30,Equal-tail joint,1978,825,34,0,34
+sz,Diurnal,30,31,Equal-tail joint,2053,877,29,0,29
+sz,Graph reference,30,24,Signed reference + budget,2154,171,8,0,8
+sz,Graph reference,30,25,Signed reference + budget,2141,159,0,0,0
+sz,Graph reference,30,26,Signed reference + budget,2107,180,4,0,4
+sz,Graph reference,30,27,Signed reference + budget,2095,173,4,0,4
+sz,Graph reference,30,28,Signed reference + budget,2025,164,6,0,6
+sz,Graph reference,30,29,Signed reference + budget,1951,150,1,0,1
+sz,Graph reference,30,30,Signed reference + budget,1978,173,4,0,4
+sz,Graph reference,30,31,Signed reference + budget,2053,184,7,0,7
+sz,Graph reference,30,24,Action-specific one-sided,2154,1392,70,0,70
+sz,Graph reference,30,25,Action-specific one-sided,2141,1351,47,0,47
+sz,Graph reference,30,26,Action-specific one-sided,2107,1352,52,0,52
+sz,Graph reference,30,27,Action-specific one-sided,2095,1354,64,0,64
+sz,Graph reference,30,28,Action-specific one-sided,2025,1249,70,0,70
+sz,Graph reference,30,29,Action-specific one-sided,1951,1239,56,0,56
+sz,Graph reference,30,30,Action-specific one-sided,1978,1264,62,0,62
+sz,Graph reference,30,31,Action-specific one-sided,2053,1349,59,0,59
+sz,Graph reference,30,24,Equal-tail joint,2154,864,37,0,37
+sz,Graph reference,30,25,Equal-tail joint,2141,876,17,0,17
+sz,Graph reference,30,26,Equal-tail joint,2107,881,24,0,24
+sz,Graph reference,30,27,Equal-tail joint,2095,852,35,0,35
+sz,Graph reference,30,28,Equal-tail joint,2025,814,20,0,20
+sz,Graph reference,30,29,Equal-tail joint,1951,789,24,0,24
+sz,Graph reference,30,30,Equal-tail joint,1978,848,35,0,35
+sz,Graph reference,30,31,Equal-tail joint,2053,897,29,0,29
+sz,Local neural,30,24,Signed reference + budget,2154,171,8,0,8
+sz,Local neural,30,25,Signed reference + budget,2141,159,0,0,0
+sz,Local neural,30,26,Signed reference + budget,2107,180,4,0,4
+sz,Local neural,30,27,Signed reference + budget,2095,173,4,0,4
+sz,Local neural,30,28,Signed reference + budget,2025,164,6,0,6
+sz,Local neural,30,29,Signed reference + budget,1951,150,1,0,1
+sz,Local neural,30,30,Signed reference + budget,1978,173,4,0,4
+sz,Local neural,30,31,Signed reference + budget,2053,184,7,0,7
+sz,Local neural,30,24,Action-specific one-sided,2154,1379,67,0,67
+sz,Local neural,30,25,Action-specific one-sided,2141,1345,47,0,47
+sz,Local neural,30,26,Action-specific one-sided,2107,1340,49,0,49
+sz,Local neural,30,27,Action-specific one-sided,2095,1350,63,0,63
+sz,Local neural,30,28,Action-specific one-sided,2025,1236,67,0,67
+sz,Local neural,30,29,Action-specific one-sided,1951,1231,55,0,55
+sz,Local neural,30,30,Action-specific one-sided,1978,1254,59,0,59
+sz,Local neural,30,31,Action-specific one-sided,2053,1339,58,0,58
+sz,Local neural,30,24,Equal-tail joint,2154,864,37,0,37
+sz,Local neural,30,25,Equal-tail joint,2141,876,17,0,17
+sz,Local neural,30,26,Equal-tail joint,2107,881,24,0,24
+sz,Local neural,30,27,Equal-tail joint,2095,852,35,0,35
+sz,Local neural,30,28,Equal-tail joint,2025,814,20,0,20
+sz,Local neural,30,29,Equal-tail joint,1951,788,24,0,24
+sz,Local neural,30,30,Equal-tail joint,1978,848,35,0,35
+sz,Local neural,30,31,Equal-tail joint,2053,897,29,0,29
+sz,Persistence,30,24,Signed reference + budget,2154,170,8,0,8
+sz,Persistence,30,25,Signed reference + budget,2141,159,0,0,0
+sz,Persistence,30,26,Signed reference + budget,2107,180,4,0,4
+sz,Persistence,30,27,Signed reference + budget,2095,173,4,0,4
+sz,Persistence,30,28,Signed reference + budget,2025,164,6,0,6
+sz,Persistence,30,29,Signed reference + budget,1951,150,1,0,1
+sz,Persistence,30,30,Signed reference + budget,1978,173,4,0,4
+sz,Persistence,30,31,Signed reference + budget,2053,184,7,0,7
+sz,Persistence,30,24,Action-specific one-sided,2154,1358,61,0,61
+sz,Persistence,30,25,Action-specific one-sided,2141,1328,42,0,42
+sz,Persistence,30,26,Action-specific one-sided,2107,1320,44,0,44
+sz,Persistence,30,27,Action-specific one-sided,2095,1330,59,0,59
+sz,Persistence,30,28,Action-specific one-sided,2025,1211,60,0,60
+sz,Persistence,30,29,Action-specific one-sided,1951,1223,50,0,50
+sz,Persistence,30,30,Action-specific one-sided,1978,1238,56,0,56
+sz,Persistence,30,31,Action-specific one-sided,2053,1323,53,0,53
+sz,Persistence,30,24,Equal-tail joint,2154,854,37,0,37
+sz,Persistence,30,25,Equal-tail joint,2141,865,14,0,14
+sz,Persistence,30,26,Equal-tail joint,2107,871,22,0,22
+sz,Persistence,30,27,Equal-tail joint,2095,849,35,0,35
+sz,Persistence,30,28,Equal-tail joint,2025,807,17,0,17
+sz,Persistence,30,29,Equal-tail joint,1951,785,22,0,22
+sz,Persistence,30,30,Equal-tail joint,1978,842,35,0,35
+sz,Persistence,30,31,Equal-tail joint,2053,891,29,0,29
+sz,Diurnal,60,24,Signed reference + budget,2135,41,2,0,2
+sz,Diurnal,60,25,Signed reference + budget,2131,45,1,0,1
+sz,Diurnal,60,26,Signed reference + budget,2127,47,0,0,0
+sz,Diurnal,60,27,Signed reference + budget,2137,52,2,2,0
+sz,Diurnal,60,28,Signed reference + budget,2100,56,0,0,0
+sz,Diurnal,60,29,Signed reference + budget,2049,47,1,0,1
+sz,Diurnal,60,30,Signed reference + budget,1993,42,1,0,1
+sz,Diurnal,60,31,Signed reference + budget,2043,49,0,0,0
+sz,Diurnal,60,24,Action-specific one-sided,2135,1086,51,0,51
+sz,Diurnal,60,25,Action-specific one-sided,2131,1098,55,0,55
+sz,Diurnal,60,26,Action-specific one-sided,2127,1105,56,0,56
+sz,Diurnal,60,27,Action-specific one-sided,2137,1114,51,2,49
+sz,Diurnal,60,28,Action-specific one-sided,2100,1094,62,0,62
+sz,Diurnal,60,29,Action-specific one-sided,2049,1085,38,0,38
+sz,Diurnal,60,30,Action-specific one-sided,1993,1037,56,0,56
+sz,Diurnal,60,31,Action-specific one-sided,2043,1098,51,0,51
+sz,Diurnal,60,24,Equal-tail joint,2135,655,23,0,23
+sz,Diurnal,60,25,Equal-tail joint,2131,670,29,0,29
+sz,Diurnal,60,26,Equal-tail joint,2127,669,27,0,27
+sz,Diurnal,60,27,Equal-tail joint,2137,670,13,0,13
+sz,Diurnal,60,28,Equal-tail joint,2100,669,21,0,21
+sz,Diurnal,60,29,Equal-tail joint,2049,644,11,0,11
+sz,Diurnal,60,30,Equal-tail joint,1993,625,25,0,25
+sz,Diurnal,60,31,Equal-tail joint,2043,681,24,0,24
+sz,Graph reference,60,24,Signed reference + budget,2135,41,2,0,2
+sz,Graph reference,60,25,Signed reference + budget,2131,45,1,0,1
+sz,Graph reference,60,26,Signed reference + budget,2127,47,0,0,0
+sz,Graph reference,60,27,Signed reference + budget,2137,52,2,2,0
+sz,Graph reference,60,28,Signed reference + budget,2100,56,0,0,0
+sz,Graph reference,60,29,Signed reference + budget,2049,47,1,0,1
+sz,Graph reference,60,30,Signed reference + budget,1993,42,1,0,1
+sz,Graph reference,60,31,Signed reference + budget,2043,49,0,0,0
+sz,Graph reference,60,24,Action-specific one-sided,2135,1105,54,0,54
+sz,Graph reference,60,25,Action-specific one-sided,2131,1118,59,0,59
+sz,Graph reference,60,26,Action-specific one-sided,2127,1128,57,0,57
+sz,Graph reference,60,27,Action-specific one-sided,2137,1134,54,2,52
+sz,Graph reference,60,28,Action-specific one-sided,2100,1117,65,0,65
+sz,Graph reference,60,29,Action-specific one-sided,2049,1110,41,0,41
+sz,Graph reference,60,30,Action-specific one-sided,1993,1052,58,0,58
+sz,Graph reference,60,31,Action-specific one-sided,2043,1118,52,0,52
+sz,Graph reference,60,24,Equal-tail joint,2135,655,23,0,23
+sz,Graph reference,60,25,Equal-tail joint,2131,671,29,0,29
+sz,Graph reference,60,26,Equal-tail joint,2127,669,27,0,27
+sz,Graph reference,60,27,Equal-tail joint,2137,671,13,0,13
+sz,Graph reference,60,28,Equal-tail joint,2100,672,21,0,21
+sz,Graph reference,60,29,Equal-tail joint,2049,647,11,0,11
+sz,Graph reference,60,30,Equal-tail joint,1993,626,25,0,25
+sz,Graph reference,60,31,Equal-tail joint,2043,682,24,0,24
+sz,Local neural,60,24,Signed reference + budget,2135,41,2,0,2
+sz,Local neural,60,25,Signed reference + budget,2131,45,1,0,1
+sz,Local neural,60,26,Signed reference + budget,2127,47,0,0,0
+sz,Local neural,60,27,Signed reference + budget,2137,52,2,2,0
+sz,Local neural,60,28,Signed reference + budget,2100,56,0,0,0
+sz,Local neural,60,29,Signed reference + budget,2049,47,1,0,1
+sz,Local neural,60,30,Signed reference + budget,1993,42,1,0,1
+sz,Local neural,60,31,Signed reference + budget,2043,49,0,0,0
+sz,Local neural,60,24,Action-specific one-sided,2135,1050,44,0,44
+sz,Local neural,60,25,Action-specific one-sided,2131,1070,47,0,47
+sz,Local neural,60,26,Action-specific one-sided,2127,1073,45,0,45
+sz,Local neural,60,27,Action-specific one-sided,2137,1075,37,2,35
+sz,Local neural,60,28,Action-specific one-sided,2100,1054,41,0,41
+sz,Local neural,60,29,Action-specific one-sided,2049,1072,32,0,32
+sz,Local neural,60,30,Action-specific one-sided,1993,1006,44,0,44
+sz,Local neural,60,31,Action-specific one-sided,2043,1080,41,0,41
+sz,Local neural,60,24,Equal-tail joint,2135,652,23,0,23
+sz,Local neural,60,25,Equal-tail joint,2131,671,29,0,29
+sz,Local neural,60,26,Equal-tail joint,2127,667,25,0,25
+sz,Local neural,60,27,Equal-tail joint,2137,668,11,0,11
+sz,Local neural,60,28,Equal-tail joint,2100,669,19,0,19
+sz,Local neural,60,29,Equal-tail joint,2049,644,11,0,11
+sz,Local neural,60,30,Equal-tail joint,1993,624,25,0,25
+sz,Local neural,60,31,Equal-tail joint,2043,681,24,0,24
+sz,Persistence,60,24,Signed reference + budget,2135,41,2,0,2
+sz,Persistence,60,25,Signed reference + budget,2131,45,1,0,1
+sz,Persistence,60,26,Signed reference + budget,2127,47,0,0,0
+sz,Persistence,60,27,Signed reference + budget,2137,52,2,2,0
+sz,Persistence,60,28,Signed reference + budget,2100,56,0,0,0
+sz,Persistence,60,29,Signed reference + budget,2049,47,1,0,1
+sz,Persistence,60,30,Signed reference + budget,1993,42,1,0,1
+sz,Persistence,60,31,Signed reference + budget,2043,49,0,0,0
+sz,Persistence,60,24,Action-specific one-sided,2135,1060,41,0,41
+sz,Persistence,60,25,Action-specific one-sided,2131,1073,48,0,48
+sz,Persistence,60,26,Action-specific one-sided,2127,1073,43,0,43
+sz,Persistence,60,27,Action-specific one-sided,2137,1087,39,2,37
+sz,Persistence,60,28,Action-specific one-sided,2100,1054,41,0,41
+sz,Persistence,60,29,Action-specific one-sided,2049,1076,33,0,33
+sz,Persistence,60,30,Action-specific one-sided,1993,1003,40,0,40
+sz,Persistence,60,31,Action-specific one-sided,2043,1076,42,0,42
+sz,Persistence,60,24,Equal-tail joint,2135,641,22,0,22
+sz,Persistence,60,25,Equal-tail joint,2131,657,29,0,29
+sz,Persistence,60,26,Equal-tail joint,2127,651,22,0,22
+sz,Persistence,60,27,Equal-tail joint,2137,660,13,0,13
+sz,Persistence,60,28,Equal-tail joint,2100,650,17,0,17
+sz,Persistence,60,29,Equal-tail joint,2049,638,11,0,11
+sz,Persistence,60,30,Equal-tail joint,1993,616,24,0,24
+sz,Persistence,60,31,Equal-tail joint,2043,666,24,0,24
+los,Diurnal,15,6,Signed reference + budget,4968,4349,40,40,0
+los,Diurnal,15,7,Signed reference + budget,4761,3976,43,43,0
+los,Diurnal,15,6,Action-specific one-sided,4968,4490,86,76,10
+los,Diurnal,15,7,Action-specific one-sided,4761,4102,87,83,4
+los,Diurnal,15,6,Equal-tail joint,4968,4259,34,29,5
+los,Diurnal,15,7,Equal-tail joint,4761,3864,23,23,0
+los,Graph reference,15,6,Signed reference + budget,4968,4424,40,40,0
+los,Graph reference,15,7,Signed reference + budget,4761,4117,44,43,1
+los,Graph reference,15,6,Action-specific one-sided,4968,4625,87,76,11
+los,Graph reference,15,7,Action-specific one-sided,4761,4326,89,83,6
+los,Graph reference,15,6,Equal-tail joint,4968,4334,34,29,5
+los,Graph reference,15,7,Equal-tail joint,4761,4027,24,23,1
+los,Local neural,15,6,Signed reference + budget,4968,4418,38,38,0
+los,Local neural,15,7,Signed reference + budget,4761,4114,42,41,1
+los,Local neural,15,6,Action-specific one-sided,4968,4588,72,61,11
+los,Local neural,15,7,Action-specific one-sided,4761,4283,68,62,6
+los,Local neural,15,6,Equal-tail joint,4968,4333,34,29,5
+los,Local neural,15,7,Equal-tail joint,4761,4026,23,22,1
+los,Persistence,15,6,Signed reference + budget,4968,4421,37,37,0
+los,Persistence,15,7,Signed reference + budget,4761,4116,44,43,1
+los,Persistence,15,6,Action-specific one-sided,4968,4608,73,65,8
+los,Persistence,15,7,Action-specific one-sided,4761,4304,73,67,6
+los,Persistence,15,6,Equal-tail joint,4968,4333,33,29,4
+los,Persistence,15,7,Equal-tail joint,4761,4027,24,23,1
+los,Diurnal,30,6,Signed reference + budget,4968,4250,98,95,3
+los,Diurnal,30,7,Signed reference + budget,4761,3900,102,102,0
+los,Diurnal,30,6,Action-specific one-sided,4968,4428,142,125,17
+los,Diurnal,30,7,Action-specific one-sided,4761,4073,148,147,1
+los,Diurnal,30,6,Equal-tail joint,4968,3957,43,35,8
+los,Diurnal,30,7,Equal-tail joint,4761,3656,26,25,1
+los,Graph reference,30,6,Signed reference + budget,4968,4258,98,95,3
+los,Graph reference,30,7,Signed reference + budget,4761,3919,102,102,0
+los,Graph reference,30,6,Action-specific one-sided,4968,4451,142,125,17
+los,Graph reference,30,7,Action-specific one-sided,4761,4158,154,147,7
+los,Graph reference,30,6,Equal-tail joint,4968,3964,43,35,8
+los,Graph reference,30,7,Equal-tail joint,4761,3699,27,25,2
+los,Local neural,30,6,Signed reference + budget,4968,4237,95,92,3
+los,Local neural,30,7,Signed reference + budget,4761,3902,93,93,0
+los,Local neural,30,6,Action-specific one-sided,4968,4382,129,112,17
+los,Local neural,30,7,Action-specific one-sided,4761,4090,122,115,7
+los,Local neural,30,6,Equal-tail joint,4968,3962,43,35,8
+los,Local neural,30,7,Equal-tail joint,4761,3698,27,25,2
+los,Persistence,30,6,Signed reference + budget,4968,4239,89,88,1
+los,Persistence,30,7,Signed reference + budget,4761,3897,89,89,0
+los,Persistence,30,6,Action-specific one-sided,4968,4408,124,115,9
+los,Persistence,30,7,Action-specific one-sided,4761,4103,121,114,7
+los,Persistence,30,6,Equal-tail joint,4968,3958,39,35,4
+los,Persistence,30,7,Equal-tail joint,4761,3699,27,25,2
+los,Diurnal,60,6,Signed reference + budget,4968,4027,63,60,3
+los,Diurnal,60,7,Signed reference + budget,4761,3763,120,119,1
+los,Diurnal,60,6,Action-specific one-sided,4968,4416,169,134,35
+los,Diurnal,60,7,Action-specific one-sided,4761,4138,238,237,1
+los,Diurnal,60,6,Equal-tail joint,4968,3814,47,37,10
+los,Diurnal,60,7,Equal-tail joint,4761,3552,79,78,1
+los,Graph reference,60,6,Signed reference + budget,4968,4027,63,60,3
+los,Graph reference,60,7,Signed reference + budget,4761,3763,120,119,1
+los,Graph reference,60,6,Action-specific one-sided,4968,4418,169,134,35
+los,Graph reference,60,7,Action-specific one-sided,4761,4153,238,237,1
+los,Graph reference,60,6,Equal-tail joint,4968,3814,47,37,10
+los,Graph reference,60,7,Equal-tail joint,4761,3555,79,78,1
+los,Local neural,60,6,Signed reference + budget,4968,3981,60,57,3
+los,Local neural,60,7,Signed reference + budget,4761,3716,113,112,1
+los,Local neural,60,6,Action-specific one-sided,4968,4230,113,78,35
+los,Local neural,60,7,Action-specific one-sided,4761,3960,155,154,1
+los,Local neural,60,6,Equal-tail joint,4968,3794,47,37,10
+los,Local neural,60,7,Equal-tail joint,4761,3542,77,76,1
+los,Persistence,60,6,Signed reference + budget,4968,3960,54,53,1
+los,Persistence,60,7,Signed reference + budget,4761,3656,109,108,1
+los,Persistence,60,6,Action-specific one-sided,4968,4260,107,95,12
+los,Persistence,60,7,Action-specific one-sided,4761,3943,173,172,1
+los,Persistence,60,6,Equal-tail joint,4968,3774,38,34,4
+los,Persistence,60,7,Equal-tail joint,4761,3503,74,73,1
+pems,Diurnal,15,35,Signed reference + budget,5244,4514,39,36,3
+pems,Diurnal,15,36,Signed reference + budget,5244,4467,25,23,2
+pems,Diurnal,15,37,Signed reference + budget,5244,4521,25,22,3
+pems,Diurnal,15,38,Signed reference + budget,5244,4465,29,29,0
+pems,Diurnal,15,39,Signed reference + budget,5244,4360,30,29,1
+pems,Diurnal,15,40,Signed reference + budget,5244,4491,37,21,16
+pems,Diurnal,15,41,Signed reference + budget,5244,4516,36,30,6
+pems,Diurnal,15,42,Signed reference + budget,5244,4325,29,25,4
+pems,Diurnal,15,43,Signed reference + budget,5244,4336,38,37,1
+pems,Diurnal,15,44,Signed reference + budget,5244,4248,11,8,3
+pems,Diurnal,15,35,Action-specific one-sided,5244,4683,49,41,8
+pems,Diurnal,15,36,Action-specific one-sided,5244,4657,39,31,8
+pems,Diurnal,15,37,Action-specific one-sided,5244,4680,41,32,9
+pems,Diurnal,15,38,Action-specific one-sided,5244,4605,52,40,12
+pems,Diurnal,15,39,Action-specific one-sided,5244,4493,46,40,6
+pems,Diurnal,15,40,Action-specific one-sided,5244,4663,55,24,31
+pems,Diurnal,15,41,Action-specific one-sided,5244,4672,59,40,19
+pems,Diurnal,15,42,Action-specific one-sided,5244,4512,40,34,6
+pems,Diurnal,15,43,Action-specific one-sided,5244,4522,64,58,6
+pems,Diurnal,15,44,Action-specific one-sided,5244,4386,30,20,10
+pems,Diurnal,15,35,Equal-tail joint,5244,4484,33,30,3
+pems,Diurnal,15,36,Equal-tail joint,5244,4443,28,21,7
+pems,Diurnal,15,37,Equal-tail joint,5244,4502,26,21,5
+pems,Diurnal,15,38,Equal-tail joint,5244,4404,25,23,2
+pems,Diurnal,15,39,Equal-tail joint,5244,4340,30,25,5
+pems,Diurnal,15,40,Equal-tail joint,5244,4477,37,17,20
+pems,Diurnal,15,41,Equal-tail joint,5244,4489,36,28,8
+pems,Diurnal,15,42,Equal-tail joint,5244,4305,27,23,4
+pems,Diurnal,15,43,Equal-tail joint,5244,4280,28,27,1
+pems,Diurnal,15,44,Equal-tail joint,5244,4230,9,6,3
+pems,Graph reference,15,35,Signed reference + budget,5244,4622,46,37,9
+pems,Graph reference,15,36,Signed reference + budget,5244,4600,31,23,8
+pems,Graph reference,15,37,Signed reference + budget,5244,4669,32,22,10
+pems,Graph reference,15,38,Signed reference + budget,5244,4655,37,33,4
+pems,Graph reference,15,39,Signed reference + budget,5244,4591,33,31,2
+pems,Graph reference,15,40,Signed reference + budget,5244,4581,55,31,24
+pems,Graph reference,15,41,Signed reference + budget,5244,4595,45,31,14
+pems,Graph reference,15,42,Signed reference + budget,5244,4455,45,29,16
+pems,Graph reference,15,43,Signed reference + budget,5244,4460,51,40,11
+pems,Graph reference,15,44,Signed reference + budget,5244,4497,20,9,11
+pems,Graph reference,15,35,Action-specific one-sided,5244,4862,68,43,25
+pems,Graph reference,15,36,Action-specific one-sided,5244,4856,66,34,32
+pems,Graph reference,15,37,Action-specific one-sided,5244,4882,60,33,27
+pems,Graph reference,15,38,Action-specific one-sided,5244,4874,68,48,20
+pems,Graph reference,15,39,Action-specific one-sided,5244,4841,63,46,17
+pems,Graph reference,15,40,Action-specific one-sided,5244,4810,89,40,49
+pems,Graph reference,15,41,Action-specific one-sided,5244,4819,91,44,47
+pems,Graph reference,15,42,Action-specific one-sided,5244,4767,85,41,44
+pems,Graph reference,15,43,Action-specific one-sided,5244,4764,100,65,35
+pems,Graph reference,15,44,Action-specific one-sided,5244,4756,53,21,32
+pems,Graph reference,15,35,Equal-tail joint,5244,4604,43,30,13
+pems,Graph reference,15,36,Equal-tail joint,5244,4582,35,21,14
+pems,Graph reference,15,37,Equal-tail joint,5244,4657,33,21,12
+pems,Graph reference,15,38,Equal-tail joint,5244,4598,32,26,6
+pems,Graph reference,15,39,Equal-tail joint,5244,4596,39,25,14
+pems,Graph reference,15,40,Equal-tail joint,5244,4561,57,24,33
+pems,Graph reference,15,41,Equal-tail joint,5244,4571,48,29,19
+pems,Graph reference,15,42,Equal-tail joint,5244,4465,49,26,23
+pems,Graph reference,15,43,Equal-tail joint,5244,4435,41,30,11
+pems,Graph reference,15,44,Equal-tail joint,5244,4511,20,7,13
+pems,Local neural,15,35,Signed reference + budget,5244,4620,44,37,7
+pems,Local neural,15,36,Signed reference + budget,5244,4600,31,23,8
+pems,Local neural,15,37,Signed reference + budget,5244,4669,32,22,10
+pems,Local neural,15,38,Signed reference + budget,5244,4654,36,33,3
+pems,Local neural,15,39,Signed reference + budget,5244,4591,33,31,2
+pems,Local neural,15,40,Signed reference + budget,5244,4580,55,31,24
+pems,Local neural,15,41,Signed reference + budget,5244,4595,45,31,14
+pems,Local neural,15,42,Signed reference + budget,5244,4450,43,29,14
+pems,Local neural,15,43,Signed reference + budget,5244,4460,51,40,11
+pems,Local neural,15,44,Signed reference + budget,5244,4495,18,9,9
+pems,Local neural,15,35,Action-specific one-sided,5244,4836,57,43,14
+pems,Local neural,15,36,Action-specific one-sided,5244,4844,61,34,27
+pems,Local neural,15,37,Action-specific one-sided,5244,4875,56,33,23
+pems,Local neural,15,38,Action-specific one-sided,5244,4866,60,48,12
+pems,Local neural,15,39,Action-specific one-sided,5244,4831,63,46,17
+pems,Local neural,15,40,Action-specific one-sided,5244,4797,87,40,47
+pems,Local neural,15,41,Action-specific one-sided,5244,4798,76,44,32
+pems,Local neural,15,42,Action-specific one-sided,5244,4720,71,41,30
+pems,Local neural,15,43,Action-specific one-sided,5244,4727,93,65,28
+pems,Local neural,15,44,Action-specific one-sided,5244,4731,43,21,22
+pems,Local neural,15,35,Equal-tail joint,5244,4602,41,30,11
+pems,Local neural,15,36,Equal-tail joint,5244,4581,35,21,14
+pems,Local neural,15,37,Equal-tail joint,5244,4657,33,21,12
+pems,Local neural,15,38,Equal-tail joint,5244,4597,31,26,5
+pems,Local neural,15,39,Equal-tail joint,5244,4596,39,25,14
+pems,Local neural,15,40,Equal-tail joint,5244,4556,55,24,31
+pems,Local neural,15,41,Equal-tail joint,5244,4569,46,29,17
+pems,Local neural,15,42,Equal-tail joint,5244,4452,44,26,18
+pems,Local neural,15,43,Equal-tail joint,5244,4431,41,30,11
+pems,Local neural,15,44,Equal-tail joint,5244,4506,16,7,9
+pems,Persistence,15,35,Signed reference + budget,5244,4622,46,37,9
+pems,Persistence,15,36,Signed reference + budget,5244,4600,31,23,8
+pems,Persistence,15,37,Signed reference + budget,5244,4669,32,22,10
+pems,Persistence,15,38,Signed reference + budget,5244,4655,37,33,4
+pems,Persistence,15,39,Signed reference + budget,5244,4591,33,31,2
+pems,Persistence,15,40,Signed reference + budget,5244,4581,55,31,24
+pems,Persistence,15,41,Signed reference + budget,5244,4595,45,31,14
+pems,Persistence,15,42,Signed reference + budget,5244,4455,45,29,16
+pems,Persistence,15,43,Signed reference + budget,5244,4460,51,40,11
+pems,Persistence,15,44,Signed reference + budget,5244,4497,20,9,11
+pems,Persistence,15,35,Action-specific one-sided,5244,4862,68,43,25
+pems,Persistence,15,36,Action-specific one-sided,5244,4856,66,34,32
+pems,Persistence,15,37,Action-specific one-sided,5244,4882,60,33,27
+pems,Persistence,15,38,Action-specific one-sided,5244,4874,68,48,20
+pems,Persistence,15,39,Action-specific one-sided,5244,4841,63,46,17
+pems,Persistence,15,40,Action-specific one-sided,5244,4808,88,40,48
+pems,Persistence,15,41,Action-specific one-sided,5244,4818,91,44,47
+pems,Persistence,15,42,Action-specific one-sided,5244,4767,85,41,44
+pems,Persistence,15,43,Action-specific one-sided,5244,4764,100,65,35
+pems,Persistence,15,44,Action-specific one-sided,5244,4756,53,21,32
+pems,Persistence,15,35,Equal-tail joint,5244,4604,43,30,13
+pems,Persistence,15,36,Equal-tail joint,5244,4582,35,21,14
+pems,Persistence,15,37,Equal-tail joint,5244,4657,33,21,12
+pems,Persistence,15,38,Equal-tail joint,5244,4598,32,26,6
+pems,Persistence,15,39,Equal-tail joint,5244,4596,39,25,14
+pems,Persistence,15,40,Equal-tail joint,5244,4561,57,24,33
+pems,Persistence,15,41,Equal-tail joint,5244,4571,48,29,19
+pems,Persistence,15,42,Equal-tail joint,5244,4465,49,26,23
+pems,Persistence,15,43,Equal-tail joint,5244,4435,41,30,11
+pems,Persistence,15,44,Equal-tail joint,5244,4511,20,7,13
+pems,Diurnal,30,35,Signed reference + budget,5244,4211,40,38,2
+pems,Diurnal,30,36,Signed reference + budget,5244,4170,37,37,0
+pems,Diurnal,30,37,Signed reference + budget,5244,4276,44,41,3
+pems,Diurnal,30,38,Signed reference + budget,5244,4206,39,39,0
+pems,Diurnal,30,39,Signed reference + budget,5244,4140,51,51,0
+pems,Diurnal,30,40,Signed reference + budget,5244,4252,47,33,14
+pems,Diurnal,30,41,Signed reference + budget,5244,4209,37,37,0
+pems,Diurnal,30,42,Signed reference + budget,5244,4061,55,52,3
+pems,Diurnal,30,43,Signed reference + budget,5244,4028,62,59,3
+pems,Diurnal,30,44,Signed reference + budget,5244,4052,47,35,12
+pems,Diurnal,30,35,Action-specific one-sided,5244,4484,59,50,9
+pems,Diurnal,30,36,Action-specific one-sided,5244,4444,64,53,11
+pems,Diurnal,30,37,Action-specific one-sided,5244,4512,71,59,12
+pems,Diurnal,30,38,Action-specific one-sided,5244,4456,60,55,5
+pems,Diurnal,30,39,Action-specific one-sided,5244,4370,70,68,2
+pems,Diurnal,30,40,Action-specific one-sided,5244,4512,76,38,38
+pems,Diurnal,30,41,Action-specific one-sided,5244,4488,65,47,18
+pems,Diurnal,30,42,Action-specific one-sided,5244,4316,67,60,7
+pems,Diurnal,30,43,Action-specific one-sided,5244,4304,83,77,6
+pems,Diurnal,30,44,Action-specific one-sided,5244,4278,77,53,24
+pems,Diurnal,30,35,Equal-tail joint,5244,4088,35,31,4
+pems,Diurnal,30,36,Equal-tail joint,5244,4051,28,28,0
+pems,Diurnal,30,37,Equal-tail joint,5244,4150,35,32,3
+pems,Diurnal,30,38,Equal-tail joint,5244,4086,35,35,0
+pems,Diurnal,30,39,Equal-tail joint,5244,4056,41,40,1
+pems,Diurnal,30,40,Equal-tail joint,5244,4137,48,26,22
+pems,Diurnal,30,41,Equal-tail joint,5244,4091,33,26,7
+pems,Diurnal,30,42,Equal-tail joint,5244,3916,35,31,4
+pems,Diurnal,30,43,Equal-tail joint,5244,3899,56,51,5
+pems,Diurnal,30,44,Equal-tail joint,5244,3965,34,20,14
+pems,Graph reference,30,35,Signed reference + budget,5244,4284,68,57,11
+pems,Graph reference,30,36,Signed reference + budget,5244,4281,73,61,12
+pems,Graph reference,30,37,Signed reference + budget,5244,4405,70,58,12
+pems,Graph reference,30,38,Signed reference + budget,5244,4343,69,53,16
+pems,Graph reference,30,39,Signed reference + budget,5244,4282,63,56,7
+pems,Graph reference,30,40,Signed reference + budget,5244,4314,71,56,15
+pems,Graph reference,30,41,Signed reference + budget,5244,4278,71,57,14
+pems,Graph reference,30,42,Signed reference + budget,5244,4134,80,75,5
+pems,Graph reference,30,43,Signed reference + budget,5244,4102,86,78,8
+pems,Graph reference,30,44,Signed reference + budget,5244,4188,64,44,20
+pems,Graph reference,30,35,Action-specific one-sided,5244,4647,120,80,40
+pems,Graph reference,30,36,Action-specific one-sided,5244,4626,133,83,50
+pems,Graph reference,30,37,Action-specific one-sided,5244,4696,113,78,35
+pems,Graph reference,30,38,Action-specific one-sided,5244,4660,108,74,34
+pems,Graph reference,30,39,Action-specific one-sided,5244,4608,112,74,38
+pems,Graph reference,30,40,Action-specific one-sided,5244,4618,119,67,52
+pems,Graph reference,30,41,Action-specific one-sided,5244,4626,122,73,49
+pems,Graph reference,30,42,Action-specific one-sided,5244,4505,130,94,36
+pems,Graph reference,30,43,Action-specific one-sided,5244,4479,130,100,30
+pems,Graph reference,30,44,Action-specific one-sided,5244,4546,117,62,55
+pems,Graph reference,30,35,Equal-tail joint,5244,4171,68,47,21
+pems,Graph reference,30,36,Equal-tail joint,5244,4186,69,46,23
+pems,Graph reference,30,37,Equal-tail joint,5244,4289,64,45,19
+pems,Graph reference,30,38,Equal-tail joint,5244,4233,66,45,21
+pems,Graph reference,30,39,Equal-tail joint,5244,4213,61,45,16
+pems,Graph reference,30,40,Equal-tail joint,5244,4200,76,49,27
+pems,Graph reference,30,41,Equal-tail joint,5244,4178,65,40,25
+pems,Graph reference,30,42,Equal-tail joint,5244,4009,62,48,14
+pems,Graph reference,30,43,Equal-tail joint,5244,4000,78,64,14
+pems,Graph reference,30,44,Equal-tail joint,5244,4123,60,29,31
+pems,Local neural,30,35,Signed reference + budget,5244,4284,68,57,11
+pems,Local neural,30,36,Signed reference + budget,5244,4280,73,61,12
+pems,Local neural,30,37,Signed reference + budget,5244,4405,70,58,12
+pems,Local neural,30,38,Signed reference + budget,5244,4338,67,53,14
+pems,Local neural,30,39,Signed reference + budget,5244,4282,63,56,7
+pems,Local neural,30,40,Signed reference + budget,5244,4313,70,56,14
+pems,Local neural,30,41,Signed reference + budget,5244,4277,71,57,14
+pems,Local neural,30,42,Signed reference + budget,5244,4132,79,75,4
+pems,Local neural,30,43,Signed reference + budget,5244,4099,83,78,5
+pems,Local neural,30,44,Signed reference + budget,5244,4185,63,44,19
+pems,Local neural,30,35,Action-specific one-sided,5244,4604,105,80,25
+pems,Local neural,30,36,Action-specific one-sided,5244,4585,106,83,23
+pems,Local neural,30,37,Action-specific one-sided,5244,4677,101,78,23
+pems,Local neural,30,38,Action-specific one-sided,5244,4622,93,74,19
+pems,Local neural,30,39,Action-specific one-sided,5244,4584,97,74,23
+pems,Local neural,30,40,Action-specific one-sided,5244,4584,110,67,43
+pems,Local neural,30,41,Action-specific one-sided,5244,4590,109,73,36
+pems,Local neural,30,42,Action-specific one-sided,5244,4442,108,94,14
+pems,Local neural,30,43,Action-specific one-sided,5244,4425,111,100,11
+pems,Local neural,30,44,Action-specific one-sided,5244,4492,105,62,43
+pems,Local neural,30,35,Equal-tail joint,5244,4160,62,47,15
+pems,Local neural,30,36,Equal-tail joint,5244,4174,62,46,16
+pems,Local neural,30,37,Equal-tail joint,5244,4284,62,45,17
+pems,Local neural,30,38,Equal-tail joint,5244,4221,62,45,17
+pems,Local neural,30,39,Equal-tail joint,5244,4207,58,45,13
+pems,Local neural,30,40,Equal-tail joint,5244,4192,71,49,22
+pems,Local neural,30,41,Equal-tail joint,5244,4166,63,40,23
+pems,Local neural,30,42,Equal-tail joint,5244,3998,58,48,10
+pems,Local neural,30,43,Equal-tail joint,5244,3990,72,64,8
+pems,Local neural,30,44,Equal-tail joint,5244,4114,56,29,27
+pems,Persistence,30,35,Signed reference + budget,5244,4284,68,57,11
+pems,Persistence,30,36,Signed reference + budget,5244,4281,73,61,12
+pems,Persistence,30,37,Signed reference + budget,5244,4405,70,58,12
+pems,Persistence,30,38,Signed reference + budget,5244,4343,69,53,16
+pems,Persistence,30,39,Signed reference + budget,5244,4282,63,56,7
+pems,Persistence,30,40,Signed reference + budget,5244,4314,71,56,15
+pems,Persistence,30,41,Signed reference + budget,5244,4278,71,57,14
+pems,Persistence,30,42,Signed reference + budget,5244,4134,80,75,5
+pems,Persistence,30,43,Signed reference + budget,5244,4102,86,78,8
+pems,Persistence,30,44,Signed reference + budget,5244,4188,64,44,20
+pems,Persistence,30,35,Action-specific one-sided,5244,4646,120,80,40
+pems,Persistence,30,36,Action-specific one-sided,5244,4626,133,83,50
+pems,Persistence,30,37,Action-specific one-sided,5244,4693,113,78,35
+pems,Persistence,30,38,Action-specific one-sided,5244,4660,108,74,34
+pems,Persistence,30,39,Action-specific one-sided,5244,4608,112,74,38
+pems,Persistence,30,40,Action-specific one-sided,5244,4612,117,67,50
+pems,Persistence,30,41,Action-specific one-sided,5244,4622,122,73,49
+pems,Persistence,30,42,Action-specific one-sided,5244,4503,130,94,36
+pems,Persistence,30,43,Action-specific one-sided,5244,4478,129,100,29
+pems,Persistence,30,44,Action-specific one-sided,5244,4543,116,62,54
+pems,Persistence,30,35,Equal-tail joint,5244,4171,68,47,21
+pems,Persistence,30,36,Equal-tail joint,5244,4186,69,46,23
+pems,Persistence,30,37,Equal-tail joint,5244,4289,64,45,19
+pems,Persistence,30,38,Equal-tail joint,5244,4233,66,45,21
+pems,Persistence,30,39,Equal-tail joint,5244,4213,61,45,16
+pems,Persistence,30,40,Equal-tail joint,5244,4198,75,49,26
+pems,Persistence,30,41,Equal-tail joint,5244,4177,65,40,25
+pems,Persistence,30,42,Equal-tail joint,5244,4009,62,48,14
+pems,Persistence,30,43,Equal-tail joint,5244,4000,78,64,14
+pems,Persistence,30,44,Equal-tail joint,5244,4123,60,29,31
+pems,Diurnal,60,35,Signed reference + budget,5244,3716,26,22,4
+pems,Diurnal,60,36,Signed reference + budget,5244,3750,61,60,1
+pems,Diurnal,60,37,Signed reference + budget,5244,3821,63,56,7
+pems,Diurnal,60,38,Signed reference + budget,5244,3754,66,56,10
+pems,Diurnal,60,39,Signed reference + budget,5244,3775,80,74,6
+pems,Diurnal,60,40,Signed reference + budget,5244,3809,39,26,13
+pems,Diurnal,60,41,Signed reference + budget,5244,3759,28,22,6
+pems,Diurnal,60,42,Signed reference + budget,5244,3631,31,30,1
+pems,Diurnal,60,43,Signed reference + budget,5244,3606,58,51,7
+pems,Diurnal,60,44,Signed reference + budget,5244,3670,88,73,15
+pems,Diurnal,60,35,Action-specific one-sided,5244,4194,48,39,9
+pems,Diurnal,60,36,Action-specific one-sided,5244,4154,86,79,7
+pems,Diurnal,60,37,Action-specific one-sided,5244,4212,92,84,8
+pems,Diurnal,60,38,Action-specific one-sided,5244,4180,102,88,14
+pems,Diurnal,60,39,Action-specific one-sided,5244,4203,158,140,18
+pems,Diurnal,60,40,Action-specific one-sided,5244,4231,79,41,38
+pems,Diurnal,60,41,Action-specific one-sided,5244,4158,53,42,11
+pems,Diurnal,60,42,Action-specific one-sided,5244,4023,62,56,6
+pems,Diurnal,60,43,Action-specific one-sided,5244,4047,101,92,9
+pems,Diurnal,60,44,Action-specific one-sided,5244,4117,154,129,25
+pems,Diurnal,60,35,Equal-tail joint,5244,3496,16,10,6
+pems,Diurnal,60,36,Equal-tail joint,5244,3596,45,43,2
+pems,Diurnal,60,37,Equal-tail joint,5244,3663,44,37,7
+pems,Diurnal,60,38,Equal-tail joint,5244,3591,53,42,11
+pems,Diurnal,60,39,Equal-tail joint,5244,3646,67,56,11
+pems,Diurnal,60,40,Equal-tail joint,5244,3639,37,15,22
+pems,Diurnal,60,41,Equal-tail joint,5244,3611,21,15,6
+pems,Diurnal,60,42,Equal-tail joint,5244,3522,17,15,2
+pems,Diurnal,60,43,Equal-tail joint,5244,3446,45,38,7
+pems,Diurnal,60,44,Equal-tail joint,5244,3537,75,57,18
+pems,Graph reference,60,35,Signed reference + budget,5244,3752,43,26,17
+pems,Graph reference,60,36,Signed reference + budget,5244,3817,76,72,4
+pems,Graph reference,60,37,Signed reference + budget,5244,3877,77,65,12
+pems,Graph reference,60,38,Signed reference + budget,5244,3819,77,63,14
+pems,Graph reference,60,39,Signed reference + budget,5244,3831,92,78,14
+pems,Graph reference,60,40,Signed reference + budget,5244,3844,57,40,17
+pems,Graph reference,60,41,Signed reference + budget,5244,3802,52,35,17
+pems,Graph reference,60,42,Signed reference + budget,5244,3687,58,47,11
+pems,Graph reference,60,43,Signed reference + budget,5244,3659,94,67,27
+pems,Graph reference,60,44,Signed reference + budget,5244,3714,97,77,20
+pems,Graph reference,60,35,Action-specific one-sided,5244,4302,109,61,48
+pems,Graph reference,60,36,Action-specific one-sided,5244,4283,127,102,25
+pems,Graph reference,60,37,Action-specific one-sided,5244,4358,161,114,47
+pems,Graph reference,60,38,Action-specific one-sided,5244,4327,146,106,40
+pems,Graph reference,60,39,Action-specific one-sided,5244,4333,201,156,45
+pems,Graph reference,60,40,Action-specific one-sided,5244,4337,137,67,70
+pems,Graph reference,60,41,Action-specific one-sided,5244,4286,129,71,58
+pems,Graph reference,60,42,Action-specific one-sided,5244,4147,117,84,33
+pems,Graph reference,60,43,Action-specific one-sided,5244,4183,188,131,57
+pems,Graph reference,60,44,Action-specific one-sided,5244,4252,208,147,61
+pems,Graph reference,60,35,Equal-tail joint,5244,3546,42,12,30
+pems,Graph reference,60,36,Equal-tail joint,5244,3666,52,47,5
+pems,Graph reference,60,37,Equal-tail joint,5244,3726,67,45,22
+pems,Graph reference,60,38,Equal-tail joint,5244,3658,61,42,19
+pems,Graph reference,60,39,Equal-tail joint,5244,3703,82,59,23
+pems,Graph reference,60,40,Equal-tail joint,5244,3668,49,18,31
+pems,Graph reference,60,41,Equal-tail joint,5244,3649,36,19,17
+pems,Graph reference,60,42,Equal-tail joint,5244,3578,38,20,18
+pems,Graph reference,60,43,Equal-tail joint,5244,3511,82,48,34
+pems,Graph reference,60,44,Equal-tail joint,5244,3584,88,57,31
+pems,Local neural,60,35,Signed reference + budget,5244,3752,43,26,17
+pems,Local neural,60,36,Signed reference + budget,5244,3817,76,72,4
+pems,Local neural,60,37,Signed reference + budget,5244,3877,77,65,12
+pems,Local neural,60,38,Signed reference + budget,5244,3818,76,63,13
+pems,Local neural,60,39,Signed reference + budget,5244,3831,92,78,14
+pems,Local neural,60,40,Signed reference + budget,5244,3844,57,40,17
+pems,Local neural,60,41,Signed reference + budget,5244,3802,52,35,17
+pems,Local neural,60,42,Signed reference + budget,5244,3686,57,47,10
+pems,Local neural,60,43,Signed reference + budget,5244,3658,94,67,27
+pems,Local neural,60,44,Signed reference + budget,5244,3714,97,77,20
+pems,Local neural,60,35,Action-specific one-sided,5244,4281,99,61,38
+pems,Local neural,60,36,Action-specific one-sided,5244,4255,113,102,11
+pems,Local neural,60,37,Action-specific one-sided,5244,4330,136,114,22
+pems,Local neural,60,38,Action-specific one-sided,5244,4304,131,106,25
+pems,Local neural,60,39,Action-specific one-sided,5244,4320,191,154,37
+pems,Local neural,60,40,Action-specific one-sided,5244,4318,130,67,63
+pems,Local neural,60,41,Action-specific one-sided,5244,4263,114,71,43
+pems,Local neural,60,42,Action-specific one-sided,5244,4123,109,84,25
+pems,Local neural,60,43,Action-specific one-sided,5244,4148,170,131,39
+pems,Local neural,60,44,Action-specific one-sided,5244,4231,198,145,53
+pems,Local neural,60,35,Equal-tail joint,5244,3544,42,12,30
+pems,Local neural,60,36,Equal-tail joint,5244,3660,52,47,5
+pems,Local neural,60,37,Equal-tail joint,5244,3719,60,45,15
+pems,Local neural,60,38,Equal-tail joint,5244,3655,58,42,16
+pems,Local neural,60,39,Equal-tail joint,5244,3703,82,59,23
+pems,Local neural,60,40,Equal-tail joint,5244,3668,49,18,31
+pems,Local neural,60,41,Equal-tail joint,5244,3649,36,19,17
+pems,Local neural,60,42,Equal-tail joint,5244,3575,35,20,15
+pems,Local neural,60,43,Equal-tail joint,5244,3503,80,48,32
+pems,Local neural,60,44,Equal-tail joint,5244,3581,85,57,28
+pems,Persistence,60,35,Signed reference + budget,5244,3752,43,26,17
+pems,Persistence,60,36,Signed reference + budget,5244,3817,76,72,4
+pems,Persistence,60,37,Signed reference + budget,5244,3877,77,65,12
+pems,Persistence,60,38,Signed reference + budget,5244,3819,77,63,14
+pems,Persistence,60,39,Signed reference + budget,5244,3831,92,78,14
+pems,Persistence,60,40,Signed reference + budget,5244,3843,56,40,16
+pems,Persistence,60,41,Signed reference + budget,5244,3801,52,35,17
+pems,Persistence,60,42,Signed reference + budget,5244,3687,58,47,11
+pems,Persistence,60,43,Signed reference + budget,5244,3659,94,67,27
+pems,Persistence,60,44,Signed reference + budget,5244,3714,97,77,20
+pems,Persistence,60,35,Action-specific one-sided,5244,4286,106,58,48
+pems,Persistence,60,36,Action-specific one-sided,5244,4276,127,102,25
+pems,Persistence,60,37,Action-specific one-sided,5244,4343,158,111,47
+pems,Persistence,60,38,Action-specific one-sided,5244,4321,146,106,40
+pems,Persistence,60,39,Action-specific one-sided,5244,4324,197,152,45
+pems,Persistence,60,40,Action-specific one-sided,5244,4319,135,67,68
+pems,Persistence,60,41,Action-specific one-sided,5244,4270,129,71,58
+pems,Persistence,60,42,Action-specific one-sided,5244,4131,117,84,33
+pems,Persistence,60,43,Action-specific one-sided,5244,4168,181,124,57
+pems,Persistence,60,44,Action-specific one-sided,5244,4233,198,139,59
+pems,Persistence,60,35,Equal-tail joint,5244,3546,42,12,30
+pems,Persistence,60,36,Equal-tail joint,5244,3666,52,47,5
+pems,Persistence,60,37,Equal-tail joint,5244,3726,67,45,22
+pems,Persistence,60,38,Equal-tail joint,5244,3658,61,42,19
+pems,Persistence,60,39,Equal-tail joint,5244,3703,82,59,23
+pems,Persistence,60,40,Equal-tail joint,5244,3663,47,18,29
+pems,Persistence,60,41,Equal-tail joint,5244,3647,36,19,17
+pems,Persistence,60,42,Equal-tail joint,5244,3578,38,20,18
+pems,Persistence,60,43,Equal-tail joint,5244,3510,82,48,34
+pems,Persistence,60,44,Equal-tail joint,5244,3584,88,57,31
+bay,Diurnal,15,145,Signed reference + budget,2600,2430,14,8,6
+bay,Diurnal,15,146,Signed reference + budget,2600,2522,0,0,0
+bay,Diurnal,15,147,Signed reference + budget,2600,2520,1,1,0
+bay,Diurnal,15,148,Signed reference + budget,2600,2522,0,0,0
+bay,Diurnal,15,149,Signed reference + budget,2600,2397,19,19,0
+bay,Diurnal,15,150,Signed reference + budget,2600,2272,20,20,0
+bay,Diurnal,15,151,Signed reference + budget,2600,2304,7,7,0
+bay,Diurnal,15,152,Signed reference + budget,2600,2413,25,25,0
+bay,Diurnal,15,153,Signed reference + budget,2600,2522,5,5,0
+bay,Diurnal,15,154,Signed reference + budget,2600,2520,0,0,0
+bay,Diurnal,15,155,Signed reference + budget,2600,2294,8,7,1
+bay,Diurnal,15,156,Signed reference + budget,2600,2267,8,6,2
+bay,Diurnal,15,157,Signed reference + budget,2600,2241,20,20,0
+bay,Diurnal,15,158,Signed reference + budget,2600,2383,10,3,7
+bay,Diurnal,15,159,Signed reference + budget,2600,2401,24,12,12
+bay,Diurnal,15,160,Signed reference + budget,2600,2515,4,4,0
+bay,Diurnal,15,161,Signed reference + budget,2600,2522,0,0,0
+bay,Diurnal,15,162,Signed reference + budget,2600,2369,6,4,2
+bay,Diurnal,15,163,Signed reference + budget,2600,2311,13,13,0
+bay,Diurnal,15,164,Signed reference + budget,2600,2314,6,5,1
+bay,Diurnal,15,165,Signed reference + budget,2600,2235,14,14,0
+bay,Diurnal,15,166,Signed reference + budget,2600,2433,12,11,1
+bay,Diurnal,15,167,Signed reference + budget,2600,2512,5,5,0
+bay,Diurnal,15,168,Signed reference + budget,2600,2520,1,1,0
+bay,Diurnal,15,169,Signed reference + budget,2600,2346,9,7,2
+bay,Diurnal,15,170,Signed reference + budget,2600,2270,18,16,2
+bay,Diurnal,15,171,Signed reference + budget,2600,2310,4,3,1
+bay,Diurnal,15,172,Signed reference + budget,2600,2300,23,21,2
+bay,Diurnal,15,173,Signed reference + budget,2600,2339,11,8,3
+bay,Diurnal,15,174,Signed reference + budget,2600,2518,2,2,0
+bay,Diurnal,15,175,Signed reference + budget,2600,2520,0,0,0
+bay,Diurnal,15,176,Signed reference + budget,2600,2373,18,16,2
+bay,Diurnal,15,177,Signed reference + budget,2600,2305,16,16,0
+bay,Diurnal,15,178,Signed reference + budget,2600,2300,18,13,5
+bay,Diurnal,15,179,Signed reference + budget,2600,2346,13,11,2
+bay,Diurnal,15,180,Signed reference + budget,2600,2456,7,5,2
+bay,Diurnal,15,145,Action-specific one-sided,2600,2455,25,16,9
+bay,Diurnal,15,146,Action-specific one-sided,2600,2522,0,0,0
+bay,Diurnal,15,147,Action-specific one-sided,2600,2520,1,1,0
+bay,Diurnal,15,148,Action-specific one-sided,2600,2522,0,0,0
+bay,Diurnal,15,149,Action-specific one-sided,2600,2426,22,20,2
+bay,Diurnal,15,150,Action-specific one-sided,2600,2318,24,24,0
+bay,Diurnal,15,151,Action-specific one-sided,2600,2332,10,10,0
+bay,Diurnal,15,152,Action-specific one-sided,2600,2438,29,29,0
+bay,Diurnal,15,153,Action-specific one-sided,2600,2522,5,5,0
+bay,Diurnal,15,154,Action-specific one-sided,2600,2520,0,0,0
+bay,Diurnal,15,155,Action-specific one-sided,2600,2330,19,17,2
+bay,Diurnal,15,156,Action-specific one-sided,2600,2303,9,7,2
+bay,Diurnal,15,157,Action-specific one-sided,2600,2278,30,28,2
+bay,Diurnal,15,158,Action-specific one-sided,2600,2425,14,7,7
+bay,Diurnal,15,159,Action-specific one-sided,2600,2442,37,21,16
+bay,Diurnal,15,160,Action-specific one-sided,2600,2516,4,4,0
+bay,Diurnal,15,161,Action-specific one-sided,2600,2522,0,0,0
+bay,Diurnal,15,162,Action-specific one-sided,2600,2400,8,4,4
+bay,Diurnal,15,163,Action-specific one-sided,2600,2344,20,20,0
+bay,Diurnal,15,164,Action-specific one-sided,2600,2342,6,5,1
+bay,Diurnal,15,165,Action-specific one-sided,2600,2281,16,16,0
+bay,Diurnal,15,166,Action-specific one-sided,2600,2453,15,14,1
+bay,Diurnal,15,167,Action-specific one-sided,2600,2517,7,7,0
+bay,Diurnal,15,168,Action-specific one-sided,2600,2520,1,1,0
+bay,Diurnal,15,169,Action-specific one-sided,2600,2374,11,9,2
+bay,Diurnal,15,170,Action-specific one-sided,2600,2313,24,20,4
+bay,Diurnal,15,171,Action-specific one-sided,2600,2342,5,4,1
+bay,Diurnal,15,172,Action-specific one-sided,2600,2342,36,29,7
+bay,Diurnal,15,173,Action-specific one-sided,2600,2389,27,22,5
+bay,Diurnal,15,174,Action-specific one-sided,2600,2518,2,2,0
+bay,Diurnal,15,175,Action-specific one-sided,2600,2520,0,0,0
+bay,Diurnal,15,176,Action-specific one-sided,2600,2415,23,17,6
+bay,Diurnal,15,177,Action-specific one-sided,2600,2341,22,20,2
+bay,Diurnal,15,178,Action-specific one-sided,2600,2333,21,16,5
+bay,Diurnal,15,179,Action-specific one-sided,2600,2382,21,15,6
+bay,Diurnal,15,180,Action-specific one-sided,2600,2474,10,7,3
+bay,Diurnal,15,145,Equal-tail joint,2600,2430,15,7,8
+bay,Diurnal,15,146,Equal-tail joint,2600,2522,0,0,0
+bay,Diurnal,15,147,Equal-tail joint,2600,2520,1,1,0
+bay,Diurnal,15,148,Equal-tail joint,2600,2522,0,0,0
+bay,Diurnal,15,149,Equal-tail joint,2600,2391,19,19,0
+bay,Diurnal,15,150,Equal-tail joint,2600,2269,19,19,0
+bay,Diurnal,15,151,Equal-tail joint,2600,2297,4,4,0
+bay,Diurnal,15,152,Equal-tail joint,2600,2400,25,25,0
+bay,Diurnal,15,153,Equal-tail joint,2600,2522,5,5,0
+bay,Diurnal,15,154,Equal-tail joint,2600,2520,0,0,0
+bay,Diurnal,15,155,Equal-tail joint,2600,2290,9,7,2
+bay,Diurnal,15,156,Equal-tail joint,2600,2264,8,6,2
+bay,Diurnal,15,157,Equal-tail joint,2600,2238,20,20,0
+bay,Diurnal,15,158,Equal-tail joint,2600,2382,10,3,7
+bay,Diurnal,15,159,Equal-tail joint,2600,2405,25,12,13
+bay,Diurnal,15,160,Equal-tail joint,2600,2515,4,4,0
+bay,Diurnal,15,161,Equal-tail joint,2600,2522,0,0,0
+bay,Diurnal,15,162,Equal-tail joint,2600,2364,6,4,2
+bay,Diurnal,15,163,Equal-tail joint,2600,2298,13,13,0
+bay,Diurnal,15,164,Equal-tail joint,2600,2305,6,5,1
+bay,Diurnal,15,165,Equal-tail joint,2600,2229,13,13,0
+bay,Diurnal,15,166,Equal-tail joint,2600,2430,12,11,1
+bay,Diurnal,15,167,Equal-tail joint,2600,2511,5,5,0
+bay,Diurnal,15,168,Equal-tail joint,2600,2520,1,1,0
+bay,Diurnal,15,169,Equal-tail joint,2600,2340,7,5,2
+bay,Diurnal,15,170,Equal-tail joint,2600,2265,17,15,2
+bay,Diurnal,15,171,Equal-tail joint,2600,2309,4,3,1
+bay,Diurnal,15,172,Equal-tail joint,2600,2302,25,21,4
+bay,Diurnal,15,173,Equal-tail joint,2600,2333,11,8,3
+bay,Diurnal,15,174,Equal-tail joint,2600,2518,2,2,0
+bay,Diurnal,15,175,Equal-tail joint,2600,2520,0,0,0
+bay,Diurnal,15,176,Equal-tail joint,2600,2363,18,16,2
+bay,Diurnal,15,177,Equal-tail joint,2600,2293,14,14,0
+bay,Diurnal,15,178,Equal-tail joint,2600,2298,18,13,5
+bay,Diurnal,15,179,Equal-tail joint,2600,2340,12,10,2
+bay,Diurnal,15,180,Equal-tail joint,2600,2453,7,5,2
+bay,Graph reference,15,145,Signed reference + budget,2600,2486,20,8,12
+bay,Graph reference,15,146,Signed reference + budget,2600,2600,0,0,0
+bay,Graph reference,15,147,Signed reference + budget,2600,2598,1,1,0
+bay,Graph reference,15,148,Signed reference + budget,2600,2600,0,0,0
+bay,Graph reference,15,149,Signed reference + budget,2600,2472,36,19,17
+bay,Graph reference,15,150,Signed reference + budget,2600,2406,32,22,10
+bay,Graph reference,15,151,Signed reference + budget,2600,2420,16,8,8
+bay,Graph reference,15,152,Signed reference + budget,2600,2461,30,25,5
+bay,Graph reference,15,153,Signed reference + budget,2600,2600,5,5,0
+bay,Graph reference,15,154,Signed reference + budget,2600,2598,0,0,0
+bay,Graph reference,15,155,Signed reference + budget,2600,2411,19,7,12
+bay,Graph reference,15,156,Signed reference + budget,2600,2394,14,6,8
+bay,Graph reference,15,157,Signed reference + budget,2600,2410,37,20,17
+bay,Graph reference,15,158,Signed reference + budget,2600,2450,30,10,20
+bay,Graph reference,15,159,Signed reference + budget,2600,2445,31,12,19
+bay,Graph reference,15,160,Signed reference + budget,2600,2595,4,4,0
+bay,Graph reference,15,161,Signed reference + budget,2600,2600,0,0,0
+bay,Graph reference,15,162,Signed reference + budget,2600,2442,26,4,22
+bay,Graph reference,15,163,Signed reference + budget,2600,2442,17,15,2
+bay,Graph reference,15,164,Signed reference + budget,2600,2430,21,5,16
+bay,Graph reference,15,165,Signed reference + budget,2600,2415,21,14,7
+bay,Graph reference,15,166,Signed reference + budget,2600,2477,18,13,5
+bay,Graph reference,15,167,Signed reference + budget,2600,2592,5,5,0
+bay,Graph reference,15,168,Signed reference + budget,2600,2598,1,1,0
+bay,Graph reference,15,169,Signed reference + budget,2600,2444,16,7,9
+bay,Graph reference,15,170,Signed reference + budget,2600,2408,30,16,14
+bay,Graph reference,15,171,Signed reference + budget,2600,2457,14,3,11
+bay,Graph reference,15,172,Signed reference + budget,2600,2402,28,21,7
+bay,Graph reference,15,173,Signed reference + budget,2600,2404,13,8,5
+bay,Graph reference,15,174,Signed reference + budget,2600,2596,2,2,0
+bay,Graph reference,15,175,Signed reference + budget,2600,2598,0,0,0
+bay,Graph reference,15,176,Signed reference + budget,2600,2438,21,16,5
+bay,Graph reference,15,177,Signed reference + budget,2600,2430,26,16,10
+bay,Graph reference,15,178,Signed reference + budget,2600,2419,28,13,15
+bay,Graph reference,15,179,Signed reference + budget,2600,2450,24,11,13
+bay,Graph reference,15,180,Signed reference + budget,2600,2487,8,5,3
+bay,Graph reference,15,145,Action-specific one-sided,2600,2530,40,18,22
+bay,Graph reference,15,146,Action-specific one-sided,2600,2600,0,0,0
+bay,Graph reference,15,147,Action-specific one-sided,2600,2598,1,1,0
+bay,Graph reference,15,148,Action-specific one-sided,2600,2600,0,0,0
+bay,Graph reference,15,149,Action-specific one-sided,2600,2521,43,20,23
+bay,Graph reference,15,150,Action-specific one-sided,2600,2483,43,26,17
+bay,Graph reference,15,151,Action-specific one-sided,2600,2489,30,11,19
+bay,Graph reference,15,152,Action-specific one-sided,2600,2503,38,29,9
+bay,Graph reference,15,153,Action-specific one-sided,2600,2600,5,5,0
+bay,Graph reference,15,154,Action-specific one-sided,2600,2599,0,0,0
+bay,Graph reference,15,155,Action-specific one-sided,2600,2468,37,17,20
+bay,Graph reference,15,156,Action-specific one-sided,2600,2466,24,8,16
+bay,Graph reference,15,157,Action-specific one-sided,2600,2483,55,28,27
+bay,Graph reference,15,158,Action-specific one-sided,2600,2510,44,14,30
+bay,Graph reference,15,159,Action-specific one-sided,2600,2519,53,21,32
+bay,Graph reference,15,160,Action-specific one-sided,2600,2597,4,4,0
+bay,Graph reference,15,161,Action-specific one-sided,2600,2600,0,0,0
+bay,Graph reference,15,162,Action-specific one-sided,2600,2491,40,4,36
+bay,Graph reference,15,163,Action-specific one-sided,2600,2504,31,22,9
+bay,Graph reference,15,164,Action-specific one-sided,2600,2492,30,5,25
+bay,Graph reference,15,165,Action-specific one-sided,2600,2488,25,16,9
+bay,Graph reference,15,166,Action-specific one-sided,2600,2513,22,16,6
+bay,Graph reference,15,167,Action-specific one-sided,2600,2599,7,7,0
+bay,Graph reference,15,168,Action-specific one-sided,2600,2598,1,1,0
+bay,Graph reference,15,169,Action-specific one-sided,2600,2490,24,9,15
+bay,Graph reference,15,170,Action-specific one-sided,2600,2494,48,20,28
+bay,Graph reference,15,171,Action-specific one-sided,2600,2511,21,4,17
+bay,Graph reference,15,172,Action-specific one-sided,2600,2480,47,29,18
+bay,Graph reference,15,173,Action-specific one-sided,2600,2476,34,22,12
+bay,Graph reference,15,174,Action-specific one-sided,2600,2596,2,2,0
+bay,Graph reference,15,175,Action-specific one-sided,2600,2598,0,0,0
+bay,Graph reference,15,176,Action-specific one-sided,2600,2494,26,17,9
+bay,Graph reference,15,177,Action-specific one-sided,2600,2497,37,20,17
+bay,Graph reference,15,178,Action-specific one-sided,2600,2493,35,16,19
+bay,Graph reference,15,179,Action-specific one-sided,2600,2498,35,15,20
+bay,Graph reference,15,180,Action-specific one-sided,2600,2514,14,7,7
+bay,Graph reference,15,145,Equal-tail joint,2600,2486,21,7,14
+bay,Graph reference,15,146,Equal-tail joint,2600,2600,0,0,0
+bay,Graph reference,15,147,Equal-tail joint,2600,2598,1,1,0
+bay,Graph reference,15,148,Equal-tail joint,2600,2600,0,0,0
+bay,Graph reference,15,149,Equal-tail joint,2600,2468,37,19,18
+bay,Graph reference,15,150,Equal-tail joint,2600,2404,31,21,10
+bay,Graph reference,15,151,Equal-tail joint,2600,2417,14,5,9
+bay,Graph reference,15,152,Equal-tail joint,2600,2453,31,25,6
+bay,Graph reference,15,153,Equal-tail joint,2600,2600,5,5,0
+bay,Graph reference,15,154,Equal-tail joint,2600,2598,0,0,0
+bay,Graph reference,15,155,Equal-tail joint,2600,2408,20,7,13
+bay,Graph reference,15,156,Equal-tail joint,2600,2396,16,6,10
+bay,Graph reference,15,157,Equal-tail joint,2600,2410,37,20,17
+bay,Graph reference,15,158,Equal-tail joint,2600,2452,33,8,25
+bay,Graph reference,15,159,Equal-tail joint,2600,2451,32,12,20
+bay,Graph reference,15,160,Equal-tail joint,2600,2595,4,4,0
+bay,Graph reference,15,161,Equal-tail joint,2600,2600,0,0,0
+bay,Graph reference,15,162,Equal-tail joint,2600,2440,29,4,25
+bay,Graph reference,15,163,Equal-tail joint,2600,2437,17,15,2
+bay,Graph reference,15,164,Equal-tail joint,2600,2427,21,5,16
+bay,Graph reference,15,165,Equal-tail joint,2600,2412,22,13,9
+bay,Graph reference,15,166,Equal-tail joint,2600,2474,19,13,6
+bay,Graph reference,15,167,Equal-tail joint,2600,2591,5,5,0
+bay,Graph reference,15,168,Equal-tail joint,2600,2598,1,1,0
+bay,Graph reference,15,169,Equal-tail joint,2600,2439,14,5,9
+bay,Graph reference,15,170,Equal-tail joint,2600,2406,31,15,16
+bay,Graph reference,15,171,Equal-tail joint,2600,2460,15,3,12
+bay,Graph reference,15,172,Equal-tail joint,2600,2406,32,21,11
+bay,Graph reference,15,173,Equal-tail joint,2600,2403,14,8,6
+bay,Graph reference,15,174,Equal-tail joint,2600,2596,2,2,0
+bay,Graph reference,15,175,Equal-tail joint,2600,2598,0,0,0
+bay,Graph reference,15,176,Equal-tail joint,2600,2428,21,16,5
+bay,Graph reference,15,177,Equal-tail joint,2600,2424,25,14,11
+bay,Graph reference,15,178,Equal-tail joint,2600,2423,28,13,15
+bay,Graph reference,15,179,Equal-tail joint,2600,2444,23,10,13
+bay,Graph reference,15,180,Equal-tail joint,2600,2486,10,5,5
+bay,Local neural,15,145,Signed reference + budget,2600,2486,20,8,12
+bay,Local neural,15,146,Signed reference + budget,2600,2600,0,0,0
+bay,Local neural,15,147,Signed reference + budget,2600,2598,1,1,0
+bay,Local neural,15,148,Signed reference + budget,2600,2600,0,0,0
+bay,Local neural,15,149,Signed reference + budget,2600,2468,33,17,16
+bay,Local neural,15,150,Signed reference + budget,2600,2406,32,22,10
+bay,Local neural,15,151,Signed reference + budget,2600,2417,13,5,8
+bay,Local neural,15,152,Signed reference + budget,2600,2461,30,25,5
+bay,Local neural,15,153,Signed reference + budget,2600,2600,5,5,0
+bay,Local neural,15,154,Signed reference + budget,2600,2598,0,0,0
+bay,Local neural,15,155,Signed reference + budget,2600,2410,19,7,12
+bay,Local neural,15,156,Signed reference + budget,2600,2393,13,6,7
+bay,Local neural,15,157,Signed reference + budget,2600,2409,36,19,17
+bay,Local neural,15,158,Signed reference + budget,2600,2449,30,10,20
+bay,Local neural,15,159,Signed reference + budget,2600,2444,31,12,19
+bay,Local neural,15,160,Signed reference + budget,2600,2595,4,4,0
+bay,Local neural,15,161,Signed reference + budget,2600,2600,0,0,0
+bay,Local neural,15,162,Signed reference + budget,2600,2439,23,4,19
+bay,Local neural,15,163,Signed reference + budget,2600,2442,17,15,2
+bay,Local neural,15,164,Signed reference + budget,2600,2430,21,5,16
+bay,Local neural,15,165,Signed reference + budget,2600,2412,19,12,7
+bay,Local neural,15,166,Signed reference + budget,2600,2473,14,13,1
+bay,Local neural,15,167,Signed reference + budget,2600,2592,5,5,0
+bay,Local neural,15,168,Signed reference + budget,2600,2598,1,1,0
+bay,Local neural,15,169,Signed reference + budget,2600,2444,16,7,9
+bay,Local neural,15,170,Signed reference + budget,2600,2408,30,16,14
+bay,Local neural,15,171,Signed reference + budget,2600,2457,14,3,11
+bay,Local neural,15,172,Signed reference + budget,2600,2402,28,21,7
+bay,Local neural,15,173,Signed reference + budget,2600,2402,11,6,5
+bay,Local neural,15,174,Signed reference + budget,2600,2596,2,2,0
+bay,Local neural,15,175,Signed reference + budget,2600,2598,0,0,0
+bay,Local neural,15,176,Signed reference + budget,2600,2438,21,16,5
+bay,Local neural,15,177,Signed reference + budget,2600,2424,26,16,10
+bay,Local neural,15,178,Signed reference + budget,2600,2419,28,13,15
+bay,Local neural,15,179,Signed reference + budget,2600,2446,20,11,9
+bay,Local neural,15,180,Signed reference + budget,2600,2487,8,5,3
+bay,Local neural,15,145,Action-specific one-sided,2600,2527,38,16,22
+bay,Local neural,15,146,Action-specific one-sided,2600,2600,0,0,0
+bay,Local neural,15,147,Action-specific one-sided,2600,2598,1,1,0
+bay,Local neural,15,148,Action-specific one-sided,2600,2600,0,0,0
+bay,Local neural,15,149,Action-specific one-sided,2600,2515,40,18,22
+bay,Local neural,15,150,Action-specific one-sided,2600,2473,39,26,13
+bay,Local neural,15,151,Action-specific one-sided,2600,2485,26,8,18
+bay,Local neural,15,152,Action-specific one-sided,2600,2503,38,29,9
+bay,Local neural,15,153,Action-specific one-sided,2600,2600,5,5,0
+bay,Local neural,15,154,Action-specific one-sided,2600,2599,0,0,0
+bay,Local neural,15,155,Action-specific one-sided,2600,2459,35,16,19
+bay,Local neural,15,156,Action-specific one-sided,2600,2458,17,8,9
+bay,Local neural,15,157,Action-specific one-sided,2600,2478,52,27,25
+bay,Local neural,15,158,Action-specific one-sided,2600,2502,38,14,24
+bay,Local neural,15,159,Action-specific one-sided,2600,2512,47,20,27
+bay,Local neural,15,160,Action-specific one-sided,2600,2597,4,4,0
+bay,Local neural,15,161,Action-specific one-sided,2600,2600,0,0,0
+bay,Local neural,15,162,Action-specific one-sided,2600,2477,30,4,26
+bay,Local neural,15,163,Action-specific one-sided,2600,2499,28,19,9
+bay,Local neural,15,164,Action-specific one-sided,2600,2491,30,5,25
+bay,Local neural,15,165,Action-specific one-sided,2600,2484,23,14,9
+bay,Local neural,15,166,Action-specific one-sided,2600,2509,18,16,2
+bay,Local neural,15,167,Action-specific one-sided,2600,2599,7,7,0
+bay,Local neural,15,168,Action-specific one-sided,2600,2598,1,1,0
+bay,Local neural,15,169,Action-specific one-sided,2600,2486,20,9,11
+bay,Local neural,15,170,Action-specific one-sided,2600,2489,48,20,28
+bay,Local neural,15,171,Action-specific one-sided,2600,2509,19,4,15
+bay,Local neural,15,172,Action-specific one-sided,2600,2474,41,28,13
+bay,Local neural,15,173,Action-specific one-sided,2600,2468,28,16,12
+bay,Local neural,15,174,Action-specific one-sided,2600,2596,2,2,0
+bay,Local neural,15,175,Action-specific one-sided,2600,2598,0,0,0
+bay,Local neural,15,176,Action-specific one-sided,2600,2487,23,17,6
+bay,Local neural,15,177,Action-specific one-sided,2600,2488,36,20,16
+bay,Local neural,15,178,Action-specific one-sided,2600,2485,32,16,16
+bay,Local neural,15,179,Action-specific one-sided,2600,2490,28,14,14
+bay,Local neural,15,180,Action-specific one-sided,2600,2514,14,7,7
+bay,Local neural,15,145,Equal-tail joint,2600,2486,21,7,14
+bay,Local neural,15,146,Equal-tail joint,2600,2600,0,0,0
+bay,Local neural,15,147,Equal-tail joint,2600,2598,1,1,0
+bay,Local neural,15,148,Equal-tail joint,2600,2600,0,0,0
+bay,Local neural,15,149,Equal-tail joint,2600,2465,34,17,17
+bay,Local neural,15,150,Equal-tail joint,2600,2404,31,21,10
+bay,Local neural,15,151,Equal-tail joint,2600,2417,14,5,9
+bay,Local neural,15,152,Equal-tail joint,2600,2453,31,25,6
+bay,Local neural,15,153,Equal-tail joint,2600,2600,5,5,0
+bay,Local neural,15,154,Equal-tail joint,2600,2598,0,0,0
+bay,Local neural,15,155,Equal-tail joint,2600,2407,20,7,13
+bay,Local neural,15,156,Equal-tail joint,2600,2395,15,6,9
+bay,Local neural,15,157,Equal-tail joint,2600,2409,36,19,17
+bay,Local neural,15,158,Equal-tail joint,2600,2448,30,8,22
+bay,Local neural,15,159,Equal-tail joint,2600,2450,32,12,20
+bay,Local neural,15,160,Equal-tail joint,2600,2595,4,4,0
+bay,Local neural,15,161,Equal-tail joint,2600,2600,0,0,0
+bay,Local neural,15,162,Equal-tail joint,2600,2435,24,4,20
+bay,Local neural,15,163,Equal-tail joint,2600,2437,17,15,2
+bay,Local neural,15,164,Equal-tail joint,2600,2427,21,5,16
+bay,Local neural,15,165,Equal-tail joint,2600,2410,20,11,9
+bay,Local neural,15,166,Equal-tail joint,2600,2470,15,13,2
+bay,Local neural,15,167,Equal-tail joint,2600,2591,5,5,0
+bay,Local neural,15,168,Equal-tail joint,2600,2598,1,1,0
+bay,Local neural,15,169,Equal-tail joint,2600,2439,14,5,9
+bay,Local neural,15,170,Equal-tail joint,2600,2406,31,15,16
+bay,Local neural,15,171,Equal-tail joint,2600,2460,15,3,12
+bay,Local neural,15,172,Equal-tail joint,2600,2404,30,21,9
+bay,Local neural,15,173,Equal-tail joint,2600,2401,12,6,6
+bay,Local neural,15,174,Equal-tail joint,2600,2596,2,2,0
+bay,Local neural,15,175,Equal-tail joint,2600,2598,0,0,0
+bay,Local neural,15,176,Equal-tail joint,2600,2428,21,16,5
+bay,Local neural,15,177,Equal-tail joint,2600,2418,25,14,11
+bay,Local neural,15,178,Equal-tail joint,2600,2423,28,13,15
+bay,Local neural,15,179,Equal-tail joint,2600,2440,19,10,9
+bay,Local neural,15,180,Equal-tail joint,2600,2486,10,5,5
+bay,Persistence,15,145,Signed reference + budget,2600,2486,20,8,12
+bay,Persistence,15,146,Signed reference + budget,2600,2600,0,0,0
+bay,Persistence,15,147,Signed reference + budget,2600,2598,1,1,0
+bay,Persistence,15,148,Signed reference + budget,2600,2600,0,0,0
+bay,Persistence,15,149,Signed reference + budget,2600,2472,36,19,17
+bay,Persistence,15,150,Signed reference + budget,2600,2406,32,22,10
+bay,Persistence,15,151,Signed reference + budget,2600,2420,16,8,8
+bay,Persistence,15,152,Signed reference + budget,2600,2461,30,25,5
+bay,Persistence,15,153,Signed reference + budget,2600,2600,5,5,0
+bay,Persistence,15,154,Signed reference + budget,2600,2598,0,0,0
+bay,Persistence,15,155,Signed reference + budget,2600,2411,19,7,12
+bay,Persistence,15,156,Signed reference + budget,2600,2394,14,6,8
+bay,Persistence,15,157,Signed reference + budget,2600,2410,37,20,17
+bay,Persistence,15,158,Signed reference + budget,2600,2450,30,10,20
+bay,Persistence,15,159,Signed reference + budget,2600,2445,31,12,19
+bay,Persistence,15,160,Signed reference + budget,2600,2595,4,4,0
+bay,Persistence,15,161,Signed reference + budget,2600,2600,0,0,0
+bay,Persistence,15,162,Signed reference + budget,2600,2442,26,4,22
+bay,Persistence,15,163,Signed reference + budget,2600,2442,17,15,2
+bay,Persistence,15,164,Signed reference + budget,2600,2430,21,5,16
+bay,Persistence,15,165,Signed reference + budget,2600,2415,21,14,7
+bay,Persistence,15,166,Signed reference + budget,2600,2477,18,13,5
+bay,Persistence,15,167,Signed reference + budget,2600,2592,5,5,0
+bay,Persistence,15,168,Signed reference + budget,2600,2598,1,1,0
+bay,Persistence,15,169,Signed reference + budget,2600,2444,16,7,9
+bay,Persistence,15,170,Signed reference + budget,2600,2408,30,16,14
+bay,Persistence,15,171,Signed reference + budget,2600,2457,14,3,11
+bay,Persistence,15,172,Signed reference + budget,2600,2402,28,21,7
+bay,Persistence,15,173,Signed reference + budget,2600,2404,13,8,5
+bay,Persistence,15,174,Signed reference + budget,2600,2596,2,2,0
+bay,Persistence,15,175,Signed reference + budget,2600,2598,0,0,0
+bay,Persistence,15,176,Signed reference + budget,2600,2438,21,16,5
+bay,Persistence,15,177,Signed reference + budget,2600,2430,26,16,10
+bay,Persistence,15,178,Signed reference + budget,2600,2419,28,13,15
+bay,Persistence,15,179,Signed reference + budget,2600,2450,24,11,13
+bay,Persistence,15,180,Signed reference + budget,2600,2487,8,5,3
+bay,Persistence,15,145,Action-specific one-sided,2600,2530,40,18,22
+bay,Persistence,15,146,Action-specific one-sided,2600,2600,0,0,0
+bay,Persistence,15,147,Action-specific one-sided,2600,2598,1,1,0
+bay,Persistence,15,148,Action-specific one-sided,2600,2600,0,0,0
+bay,Persistence,15,149,Action-specific one-sided,2600,2521,43,20,23
+bay,Persistence,15,150,Action-specific one-sided,2600,2483,43,26,17
+bay,Persistence,15,151,Action-specific one-sided,2600,2489,30,11,19
+bay,Persistence,15,152,Action-specific one-sided,2600,2503,38,29,9
+bay,Persistence,15,153,Action-specific one-sided,2600,2600,5,5,0
+bay,Persistence,15,154,Action-specific one-sided,2600,2599,0,0,0
+bay,Persistence,15,155,Action-specific one-sided,2600,2468,37,17,20
+bay,Persistence,15,156,Action-specific one-sided,2600,2466,24,8,16
+bay,Persistence,15,157,Action-specific one-sided,2600,2483,55,28,27
+bay,Persistence,15,158,Action-specific one-sided,2600,2510,44,14,30
+bay,Persistence,15,159,Action-specific one-sided,2600,2519,53,21,32
+bay,Persistence,15,160,Action-specific one-sided,2600,2597,4,4,0
+bay,Persistence,15,161,Action-specific one-sided,2600,2600,0,0,0
+bay,Persistence,15,162,Action-specific one-sided,2600,2491,40,4,36
+bay,Persistence,15,163,Action-specific one-sided,2600,2504,31,22,9
+bay,Persistence,15,164,Action-specific one-sided,2600,2492,30,5,25
+bay,Persistence,15,165,Action-specific one-sided,2600,2488,25,16,9
+bay,Persistence,15,166,Action-specific one-sided,2600,2513,22,16,6
+bay,Persistence,15,167,Action-specific one-sided,2600,2599,7,7,0
+bay,Persistence,15,168,Action-specific one-sided,2600,2598,1,1,0
+bay,Persistence,15,169,Action-specific one-sided,2600,2490,24,9,15
+bay,Persistence,15,170,Action-specific one-sided,2600,2494,48,20,28
+bay,Persistence,15,171,Action-specific one-sided,2600,2511,21,4,17
+bay,Persistence,15,172,Action-specific one-sided,2600,2480,47,29,18
+bay,Persistence,15,173,Action-specific one-sided,2600,2476,34,22,12
+bay,Persistence,15,174,Action-specific one-sided,2600,2596,2,2,0
+bay,Persistence,15,175,Action-specific one-sided,2600,2598,0,0,0
+bay,Persistence,15,176,Action-specific one-sided,2600,2494,26,17,9
+bay,Persistence,15,177,Action-specific one-sided,2600,2497,37,20,17
+bay,Persistence,15,178,Action-specific one-sided,2600,2493,35,16,19
+bay,Persistence,15,179,Action-specific one-sided,2600,2498,35,15,20
+bay,Persistence,15,180,Action-specific one-sided,2600,2514,14,7,7
+bay,Persistence,15,145,Equal-tail joint,2600,2486,21,7,14
+bay,Persistence,15,146,Equal-tail joint,2600,2600,0,0,0
+bay,Persistence,15,147,Equal-tail joint,2600,2598,1,1,0
+bay,Persistence,15,148,Equal-tail joint,2600,2600,0,0,0
+bay,Persistence,15,149,Equal-tail joint,2600,2468,37,19,18
+bay,Persistence,15,150,Equal-tail joint,2600,2404,31,21,10
+bay,Persistence,15,151,Equal-tail joint,2600,2417,14,5,9
+bay,Persistence,15,152,Equal-tail joint,2600,2453,31,25,6
+bay,Persistence,15,153,Equal-tail joint,2600,2600,5,5,0
+bay,Persistence,15,154,Equal-tail joint,2600,2598,0,0,0
+bay,Persistence,15,155,Equal-tail joint,2600,2408,20,7,13
+bay,Persistence,15,156,Equal-tail joint,2600,2396,16,6,10
+bay,Persistence,15,157,Equal-tail joint,2600,2410,37,20,17
+bay,Persistence,15,158,Equal-tail joint,2600,2452,33,8,25
+bay,Persistence,15,159,Equal-tail joint,2600,2451,32,12,20
+bay,Persistence,15,160,Equal-tail joint,2600,2595,4,4,0
+bay,Persistence,15,161,Equal-tail joint,2600,2600,0,0,0
+bay,Persistence,15,162,Equal-tail joint,2600,2440,29,4,25
+bay,Persistence,15,163,Equal-tail joint,2600,2437,17,15,2
+bay,Persistence,15,164,Equal-tail joint,2600,2427,21,5,16
+bay,Persistence,15,165,Equal-tail joint,2600,2412,22,13,9
+bay,Persistence,15,166,Equal-tail joint,2600,2474,19,13,6
+bay,Persistence,15,167,Equal-tail joint,2600,2591,5,5,0
+bay,Persistence,15,168,Equal-tail joint,2600,2598,1,1,0
+bay,Persistence,15,169,Equal-tail joint,2600,2439,14,5,9
+bay,Persistence,15,170,Equal-tail joint,2600,2406,31,15,16
+bay,Persistence,15,171,Equal-tail joint,2600,2460,15,3,12
+bay,Persistence,15,172,Equal-tail joint,2600,2406,32,21,11
+bay,Persistence,15,173,Equal-tail joint,2600,2403,14,8,6
+bay,Persistence,15,174,Equal-tail joint,2600,2596,2,2,0
+bay,Persistence,15,175,Equal-tail joint,2600,2598,0,0,0
+bay,Persistence,15,176,Equal-tail joint,2600,2428,21,16,5
+bay,Persistence,15,177,Equal-tail joint,2600,2424,25,14,11
+bay,Persistence,15,178,Equal-tail joint,2600,2423,28,13,15
+bay,Persistence,15,179,Equal-tail joint,2600,2444,23,10,13
+bay,Persistence,15,180,Equal-tail joint,2600,2486,10,5,5
+bay,Diurnal,30,145,Signed reference + budget,2600,2402,19,17,2
+bay,Diurnal,30,146,Signed reference + budget,2600,2553,1,1,0
+bay,Diurnal,30,147,Signed reference + budget,2600,2551,1,1,0
+bay,Diurnal,30,148,Signed reference + budget,2600,2553,1,1,0
+bay,Diurnal,30,149,Signed reference + budget,2600,2327,31,31,0
+bay,Diurnal,30,150,Signed reference + budget,2600,2216,14,14,0
+bay,Diurnal,30,151,Signed reference + budget,2600,2250,15,15,0
+bay,Diurnal,30,152,Signed reference + budget,2600,2345,38,38,0
+bay,Diurnal,30,153,Signed reference + budget,2600,2551,6,6,0
+bay,Diurnal,30,154,Signed reference + budget,2600,2544,3,3,0
+bay,Diurnal,30,155,Signed reference + budget,2600,2245,31,26,5
+bay,Diurnal,30,156,Signed reference + budget,2600,2226,16,16,0
+bay,Diurnal,30,157,Signed reference + budget,2600,2205,24,24,0
+bay,Diurnal,30,158,Signed reference + budget,2600,2330,15,13,2
+bay,Diurnal,30,159,Signed reference + budget,2600,2365,21,17,4
+bay,Diurnal,30,160,Signed reference + budget,2600,2545,5,5,0
+bay,Diurnal,30,161,Signed reference + budget,2600,2553,0,0,0
+bay,Diurnal,30,162,Signed reference + budget,2600,2316,12,10,2
+bay,Diurnal,30,163,Signed reference + budget,2600,2247,35,35,0
+bay,Diurnal,30,164,Signed reference + budget,2600,2259,7,7,0
+bay,Diurnal,30,165,Signed reference + budget,2600,2191,17,17,0
+bay,Diurnal,30,166,Signed reference + budget,2600,2395,19,18,1
+bay,Diurnal,30,167,Signed reference + budget,2600,2540,0,0,0
+bay,Diurnal,30,168,Signed reference + budget,2600,2550,3,3,0
+bay,Diurnal,30,169,Signed reference + budget,2600,2290,16,11,5
+bay,Diurnal,30,170,Signed reference + budget,2600,2221,28,28,0
+bay,Diurnal,30,171,Signed reference + budget,2600,2269,14,14,0
+bay,Diurnal,30,172,Signed reference + budget,2600,2258,40,40,0
+bay,Diurnal,30,173,Signed reference + budget,2600,2296,19,17,2
+bay,Diurnal,30,174,Signed reference + budget,2600,2547,2,2,0
+bay,Diurnal,30,175,Signed reference + budget,2600,2551,0,0,0
+bay,Diurnal,30,176,Signed reference + budget,2600,2325,30,28,2
+bay,Diurnal,30,177,Signed reference + budget,2600,2257,24,24,0
+bay,Diurnal,30,178,Signed reference + budget,2600,2247,38,38,0
+bay,Diurnal,30,179,Signed reference + budget,2600,2302,33,31,2
+bay,Diurnal,30,180,Signed reference + budget,2600,2414,16,12,4
+bay,Diurnal,30,145,Action-specific one-sided,2600,2441,22,20,2
+bay,Diurnal,30,146,Action-specific one-sided,2600,2553,1,1,0
+bay,Diurnal,30,147,Action-specific one-sided,2600,2551,1,1,0
+bay,Diurnal,30,148,Action-specific one-sided,2600,2553,1,1,0
+bay,Diurnal,30,149,Action-specific one-sided,2600,2402,39,37,2
+bay,Diurnal,30,150,Action-specific one-sided,2600,2297,23,20,3
+bay,Diurnal,30,151,Action-specific one-sided,2600,2307,20,20,0
+bay,Diurnal,30,152,Action-specific one-sided,2600,2414,50,48,2
+bay,Diurnal,30,153,Action-specific one-sided,2600,2553,6,6,0
+bay,Diurnal,30,154,Action-specific one-sided,2600,2545,3,3,0
+bay,Diurnal,30,155,Action-specific one-sided,2600,2310,40,34,6
+bay,Diurnal,30,156,Action-specific one-sided,2600,2297,27,27,0
+bay,Diurnal,30,157,Action-specific one-sided,2600,2252,32,32,0
+bay,Diurnal,30,158,Action-specific one-sided,2600,2400,23,18,5
+bay,Diurnal,30,159,Action-specific one-sided,2600,2413,34,25,9
+bay,Diurnal,30,160,Action-specific one-sided,2600,2548,6,6,0
+bay,Diurnal,30,161,Action-specific one-sided,2600,2553,0,0,0
+bay,Diurnal,30,162,Action-specific one-sided,2600,2374,15,13,2
+bay,Diurnal,30,163,Action-specific one-sided,2600,2311,45,45,0
+bay,Diurnal,30,164,Action-specific one-sided,2600,2313,7,7,0
+bay,Diurnal,30,165,Action-specific one-sided,2600,2256,31,31,0
+bay,Diurnal,30,166,Action-specific one-sided,2600,2441,23,21,2
+bay,Diurnal,30,167,Action-specific one-sided,2600,2548,2,2,0
+bay,Diurnal,30,168,Action-specific one-sided,2600,2551,3,3,0
+bay,Diurnal,30,169,Action-specific one-sided,2600,2348,32,27,5
+bay,Diurnal,30,170,Action-specific one-sided,2600,2281,42,42,0
+bay,Diurnal,30,171,Action-specific one-sided,2600,2311,23,20,3
+bay,Diurnal,30,172,Action-specific one-sided,2600,2321,53,51,2
+bay,Diurnal,30,173,Action-specific one-sided,2600,2364,37,35,2
+bay,Diurnal,30,174,Action-specific one-sided,2600,2549,2,2,0
+bay,Diurnal,30,175,Action-specific one-sided,2600,2551,0,0,0
+bay,Diurnal,30,176,Action-specific one-sided,2600,2389,42,39,3
+bay,Diurnal,30,177,Action-specific one-sided,2600,2315,27,27,0
+bay,Diurnal,30,178,Action-specific one-sided,2600,2307,42,42,0
+bay,Diurnal,30,179,Action-specific one-sided,2600,2354,41,39,2
+bay,Diurnal,30,180,Action-specific one-sided,2600,2454,19,14,5
+bay,Diurnal,30,145,Equal-tail joint,2600,2395,16,14,2
+bay,Diurnal,30,146,Equal-tail joint,2600,2552,1,1,0
+bay,Diurnal,30,147,Equal-tail joint,2600,2551,1,1,0
+bay,Diurnal,30,148,Equal-tail joint,2600,2553,1,1,0
+bay,Diurnal,30,149,Equal-tail joint,2600,2318,29,29,0
+bay,Diurnal,30,150,Equal-tail joint,2600,2207,14,14,0
+bay,Diurnal,30,151,Equal-tail joint,2600,2244,15,15,0
+bay,Diurnal,30,152,Equal-tail joint,2600,2334,36,36,0
+bay,Diurnal,30,153,Equal-tail joint,2600,2551,6,6,0
+bay,Diurnal,30,154,Equal-tail joint,2600,2544,3,3,0
+bay,Diurnal,30,155,Equal-tail joint,2600,2232,29,24,5
+bay,Diurnal,30,156,Equal-tail joint,2600,2218,16,16,0
+bay,Diurnal,30,157,Equal-tail joint,2600,2193,24,24,0
+bay,Diurnal,30,158,Equal-tail joint,2600,2323,15,13,2
+bay,Diurnal,30,159,Equal-tail joint,2600,2361,21,17,4
+bay,Diurnal,30,160,Equal-tail joint,2600,2544,5,5,0
+bay,Diurnal,30,161,Equal-tail joint,2600,2553,0,0,0
+bay,Diurnal,30,162,Equal-tail joint,2600,2311,12,10,2
+bay,Diurnal,30,163,Equal-tail joint,2600,2243,33,33,0
+bay,Diurnal,30,164,Equal-tail joint,2600,2251,7,7,0
+bay,Diurnal,30,165,Equal-tail joint,2600,2185,17,17,0
+bay,Diurnal,30,166,Equal-tail joint,2600,2387,20,18,2
+bay,Diurnal,30,167,Equal-tail joint,2600,2540,0,0,0
+bay,Diurnal,30,168,Equal-tail joint,2600,2550,3,3,0
+bay,Diurnal,30,169,Equal-tail joint,2600,2281,15,10,5
+bay,Diurnal,30,170,Equal-tail joint,2600,2214,28,28,0
+bay,Diurnal,30,171,Equal-tail joint,2600,2261,14,14,0
+bay,Diurnal,30,172,Equal-tail joint,2600,2254,40,40,0
+bay,Diurnal,30,173,Equal-tail joint,2600,2285,19,17,2
+bay,Diurnal,30,174,Equal-tail joint,2600,2547,2,2,0
+bay,Diurnal,30,175,Equal-tail joint,2600,2551,0,0,0
+bay,Diurnal,30,176,Equal-tail joint,2600,2316,29,27,2
+bay,Diurnal,30,177,Equal-tail joint,2600,2253,24,24,0
+bay,Diurnal,30,178,Equal-tail joint,2600,2238,37,37,0
+bay,Diurnal,30,179,Equal-tail joint,2600,2296,32,30,2
+bay,Diurnal,30,180,Equal-tail joint,2600,2407,16,12,4
+bay,Graph reference,30,145,Signed reference + budget,2600,2435,28,17,11
+bay,Graph reference,30,146,Signed reference + budget,2600,2600,1,1,0
+bay,Graph reference,30,147,Signed reference + budget,2600,2598,1,1,0
+bay,Graph reference,30,148,Signed reference + budget,2600,2600,1,1,0
+bay,Graph reference,30,149,Signed reference + budget,2600,2377,47,34,13
+bay,Graph reference,30,150,Signed reference + budget,2600,2290,26,14,12
+bay,Graph reference,30,151,Signed reference + budget,2600,2332,29,15,14
+bay,Graph reference,30,152,Signed reference + budget,2600,2366,44,39,5
+bay,Graph reference,30,153,Signed reference + budget,2600,2598,6,6,0
+bay,Graph reference,30,154,Signed reference + budget,2600,2593,3,3,0
+bay,Graph reference,30,155,Signed reference + budget,2600,2326,60,28,32
+bay,Graph reference,30,156,Signed reference + budget,2600,2301,24,16,8
+bay,Graph reference,30,157,Signed reference + budget,2600,2298,28,24,4
+bay,Graph reference,30,158,Signed reference + budget,2600,2368,32,13,19
+bay,Graph reference,30,159,Signed reference + budget,2600,2393,27,20,7
+bay,Graph reference,30,160,Signed reference + budget,2600,2592,5,5,0
+bay,Graph reference,30,161,Signed reference + budget,2600,2600,0,0,0
+bay,Graph reference,30,162,Signed reference + budget,2600,2374,43,12,31
+bay,Graph reference,30,163,Signed reference + budget,2600,2329,41,35,6
+bay,Graph reference,30,164,Signed reference + budget,2600,2333,12,7,5
+bay,Graph reference,30,165,Signed reference + budget,2600,2300,33,17,16
+bay,Graph reference,30,166,Signed reference + budget,2600,2423,25,18,7
+bay,Graph reference,30,167,Signed reference + budget,2600,2587,0,0,0
+bay,Graph reference,30,168,Signed reference + budget,2600,2597,3,3,0
+bay,Graph reference,30,169,Signed reference + budget,2600,2366,28,13,15
+bay,Graph reference,30,170,Signed reference + budget,2600,2311,33,30,3
+bay,Graph reference,30,171,Signed reference + budget,2600,2367,32,14,18
+bay,Graph reference,30,172,Signed reference + budget,2600,2322,47,40,7
+bay,Graph reference,30,173,Signed reference + budget,2600,2329,27,17,10
+bay,Graph reference,30,174,Signed reference + budget,2600,2594,2,2,0
+bay,Graph reference,30,175,Signed reference + budget,2600,2598,0,0,0
+bay,Graph reference,30,176,Signed reference + budget,2600,2376,58,28,30
+bay,Graph reference,30,177,Signed reference + budget,2600,2328,42,24,18
+bay,Graph reference,30,178,Signed reference + budget,2600,2331,65,38,27
+bay,Graph reference,30,179,Signed reference + budget,2600,2364,46,31,15
+bay,Graph reference,30,180,Signed reference + budget,2600,2435,21,12,9
+bay,Graph reference,30,145,Action-specific one-sided,2600,2485,39,20,19
+bay,Graph reference,30,146,Action-specific one-sided,2600,2600,1,1,0
+bay,Graph reference,30,147,Action-specific one-sided,2600,2598,1,1,0
+bay,Graph reference,30,148,Action-specific one-sided,2600,2600,1,1,0
+bay,Graph reference,30,149,Action-specific one-sided,2600,2481,72,40,32
+bay,Graph reference,30,150,Action-specific one-sided,2600,2418,43,21,22
+bay,Graph reference,30,151,Action-specific one-sided,2600,2433,55,20,35
+bay,Graph reference,30,152,Action-specific one-sided,2600,2467,70,49,21
+bay,Graph reference,30,153,Action-specific one-sided,2600,2600,6,6,0
+bay,Graph reference,30,154,Action-specific one-sided,2600,2597,3,3,0
+bay,Graph reference,30,155,Action-specific one-sided,2600,2436,79,36,43
+bay,Graph reference,30,156,Action-specific one-sided,2600,2424,47,27,20
+bay,Graph reference,30,157,Action-specific one-sided,2600,2406,52,32,20
+bay,Graph reference,30,158,Action-specific one-sided,2600,2455,46,18,28
+bay,Graph reference,30,159,Action-specific one-sided,2600,2464,54,28,26
+bay,Graph reference,30,160,Action-specific one-sided,2600,2597,8,6,2
+bay,Graph reference,30,161,Action-specific one-sided,2600,2600,0,0,0
+bay,Graph reference,30,162,Action-specific one-sided,2600,2451,59,15,44
+bay,Graph reference,30,163,Action-specific one-sided,2600,2445,68,48,20
+bay,Graph reference,30,164,Action-specific one-sided,2600,2424,19,7,12
+bay,Graph reference,30,165,Action-specific one-sided,2600,2438,60,31,29
+bay,Graph reference,30,166,Action-specific one-sided,2600,2476,31,21,10
+bay,Graph reference,30,167,Action-specific one-sided,2600,2595,2,2,0
+bay,Graph reference,30,168,Action-specific one-sided,2600,2598,3,3,0
+bay,Graph reference,30,169,Action-specific one-sided,2600,2454,51,29,22
+bay,Graph reference,30,170,Action-specific one-sided,2600,2416,57,44,13
+bay,Graph reference,30,171,Action-specific one-sided,2600,2463,51,20,31
+bay,Graph reference,30,172,Action-specific one-sided,2600,2425,69,51,18
+bay,Graph reference,30,173,Action-specific one-sided,2600,2430,60,35,25
+bay,Graph reference,30,174,Action-specific one-sided,2600,2596,2,2,0
+bay,Graph reference,30,175,Action-specific one-sided,2600,2598,0,0,0
+bay,Graph reference,30,176,Action-specific one-sided,2600,2466,76,40,36
+bay,Graph reference,30,177,Action-specific one-sided,2600,2431,57,27,30
+bay,Graph reference,30,178,Action-specific one-sided,2600,2430,80,42,38
+bay,Graph reference,30,179,Action-specific one-sided,2600,2448,63,39,24
+bay,Graph reference,30,180,Action-specific one-sided,2600,2493,28,14,14
+bay,Graph reference,30,145,Equal-tail joint,2600,2431,28,14,14
+bay,Graph reference,30,146,Equal-tail joint,2600,2599,1,1,0
+bay,Graph reference,30,147,Equal-tail joint,2600,2596,1,1,0
+bay,Graph reference,30,148,Equal-tail joint,2600,2600,1,1,0
+bay,Graph reference,30,149,Equal-tail joint,2600,2374,47,32,15
+bay,Graph reference,30,150,Equal-tail joint,2600,2284,26,14,12
+bay,Graph reference,30,151,Equal-tail joint,2600,2330,30,15,15
+bay,Graph reference,30,152,Equal-tail joint,2600,2363,45,37,8
+bay,Graph reference,30,153,Equal-tail joint,2600,2598,6,6,0
+bay,Graph reference,30,154,Equal-tail joint,2600,2593,3,3,0
+bay,Graph reference,30,155,Equal-tail joint,2600,2320,58,26,32
+bay,Graph reference,30,156,Equal-tail joint,2600,2295,24,16,8
+bay,Graph reference,30,157,Equal-tail joint,2600,2293,28,24,4
+bay,Graph reference,30,158,Equal-tail joint,2600,2358,32,13,19
+bay,Graph reference,30,159,Equal-tail joint,2600,2390,26,19,7
+bay,Graph reference,30,160,Equal-tail joint,2600,2592,6,5,1
+bay,Graph reference,30,161,Equal-tail joint,2600,2600,0,0,0
+bay,Graph reference,30,162,Equal-tail joint,2600,2374,48,12,36
+bay,Graph reference,30,163,Equal-tail joint,2600,2336,44,33,11
+bay,Graph reference,30,164,Equal-tail joint,2600,2328,12,7,5
+bay,Graph reference,30,165,Equal-tail joint,2600,2315,35,17,18
+bay,Graph reference,30,166,Equal-tail joint,2600,2418,27,18,9
+bay,Graph reference,30,167,Equal-tail joint,2600,2587,0,0,0
+bay,Graph reference,30,168,Equal-tail joint,2600,2597,3,3,0
+bay,Graph reference,30,169,Equal-tail joint,2600,2359,27,12,15
+bay,Graph reference,30,170,Equal-tail joint,2600,2308,33,30,3
+bay,Graph reference,30,171,Equal-tail joint,2600,2371,32,14,18
+bay,Graph reference,30,172,Equal-tail joint,2600,2327,48,40,8
+bay,Graph reference,30,173,Equal-tail joint,2600,2323,29,17,12
+bay,Graph reference,30,174,Equal-tail joint,2600,2594,2,2,0
+bay,Graph reference,30,175,Equal-tail joint,2600,2598,0,0,0
+bay,Graph reference,30,176,Equal-tail joint,2600,2371,57,27,30
+bay,Graph reference,30,177,Equal-tail joint,2600,2331,44,24,20
+bay,Graph reference,30,178,Equal-tail joint,2600,2327,66,37,29
+bay,Graph reference,30,179,Equal-tail joint,2600,2363,49,30,19
+bay,Graph reference,30,180,Equal-tail joint,2600,2430,22,12,10
+bay,Local neural,30,145,Signed reference + budget,2600,2432,28,17,11
+bay,Local neural,30,146,Signed reference + budget,2600,2600,1,1,0
+bay,Local neural,30,147,Signed reference + budget,2600,2598,1,1,0
+bay,Local neural,30,148,Signed reference + budget,2600,2600,1,1,0
+bay,Local neural,30,149,Signed reference + budget,2600,2375,45,34,11
+bay,Local neural,30,150,Signed reference + budget,2600,2288,26,14,12
+bay,Local neural,30,151,Signed reference + budget,2600,2331,29,15,14
+bay,Local neural,30,152,Signed reference + budget,2600,2366,44,39,5
+bay,Local neural,30,153,Signed reference + budget,2600,2598,6,6,0
+bay,Local neural,30,154,Signed reference + budget,2600,2593,3,3,0
+bay,Local neural,30,155,Signed reference + budget,2600,2325,60,28,32
+bay,Local neural,30,156,Signed reference + budget,2600,2295,21,16,5
+bay,Local neural,30,157,Signed reference + budget,2600,2295,27,24,3
+bay,Local neural,30,158,Signed reference + budget,2600,2363,30,13,17
+bay,Local neural,30,159,Signed reference + budget,2600,2393,27,20,7
+bay,Local neural,30,160,Signed reference + budget,2600,2592,5,5,0
+bay,Local neural,30,161,Signed reference + budget,2600,2600,0,0,0
+bay,Local neural,30,162,Signed reference + budget,2600,2374,43,12,31
+bay,Local neural,30,163,Signed reference + budget,2600,2329,41,35,6
+bay,Local neural,30,164,Signed reference + budget,2600,2332,12,7,5
+bay,Local neural,30,165,Signed reference + budget,2600,2294,33,17,16
+bay,Local neural,30,166,Signed reference + budget,2600,2423,25,18,7
+bay,Local neural,30,167,Signed reference + budget,2600,2587,0,0,0
+bay,Local neural,30,168,Signed reference + budget,2600,2597,3,3,0
+bay,Local neural,30,169,Signed reference + budget,2600,2359,26,13,13
+bay,Local neural,30,170,Signed reference + budget,2600,2309,33,30,3
+bay,Local neural,30,171,Signed reference + budget,2600,2365,30,14,16
+bay,Local neural,30,172,Signed reference + budget,2600,2322,47,40,7
+bay,Local neural,30,173,Signed reference + budget,2600,2328,26,17,9
+bay,Local neural,30,174,Signed reference + budget,2600,2594,2,2,0
+bay,Local neural,30,175,Signed reference + budget,2600,2598,0,0,0
+bay,Local neural,30,176,Signed reference + budget,2600,2375,57,28,29
+bay,Local neural,30,177,Signed reference + budget,2600,2325,41,24,17
+bay,Local neural,30,178,Signed reference + budget,2600,2330,65,38,27
+bay,Local neural,30,179,Signed reference + budget,2600,2361,43,31,12
+bay,Local neural,30,180,Signed reference + budget,2600,2435,21,12,9
+bay,Local neural,30,145,Action-specific one-sided,2600,2475,34,20,14
+bay,Local neural,30,146,Action-specific one-sided,2600,2600,1,1,0
+bay,Local neural,30,147,Action-specific one-sided,2600,2598,1,1,0
+bay,Local neural,30,148,Action-specific one-sided,2600,2600,1,1,0
+bay,Local neural,30,149,Action-specific one-sided,2600,2468,63,40,23
+bay,Local neural,30,150,Action-specific one-sided,2600,2404,38,17,21
+bay,Local neural,30,151,Action-specific one-sided,2600,2413,41,16,25
+bay,Local neural,30,152,Action-specific one-sided,2600,2460,66,46,20
+bay,Local neural,30,153,Action-specific one-sided,2600,2600,6,6,0
+bay,Local neural,30,154,Action-specific one-sided,2600,2597,3,3,0
+bay,Local neural,30,155,Action-specific one-sided,2600,2420,73,33,40
+bay,Local neural,30,156,Action-specific one-sided,2600,2402,35,27,8
+bay,Local neural,30,157,Action-specific one-sided,2600,2384,48,32,16
+bay,Local neural,30,158,Action-specific one-sided,2600,2445,42,18,24
+bay,Local neural,30,159,Action-specific one-sided,2600,2445,36,27,9
+bay,Local neural,30,160,Action-specific one-sided,2600,2597,8,6,2
+bay,Local neural,30,161,Action-specific one-sided,2600,2600,0,0,0
+bay,Local neural,30,162,Action-specific one-sided,2600,2439,50,12,38
+bay,Local neural,30,163,Action-specific one-sided,2600,2436,62,44,18
+bay,Local neural,30,164,Action-specific one-sided,2600,2411,18,7,11
+bay,Local neural,30,165,Action-specific one-sided,2600,2416,57,31,26
+bay,Local neural,30,166,Action-specific one-sided,2600,2475,30,21,9
+bay,Local neural,30,167,Action-specific one-sided,2600,2595,2,2,0
+bay,Local neural,30,168,Action-specific one-sided,2600,2598,3,3,0
+bay,Local neural,30,169,Action-specific one-sided,2600,2434,40,25,15
+bay,Local neural,30,170,Action-specific one-sided,2600,2401,49,42,7
+bay,Local neural,30,171,Action-specific one-sided,2600,2445,38,17,21
+bay,Local neural,30,172,Action-specific one-sided,2600,2414,64,50,14
+bay,Local neural,30,173,Action-specific one-sided,2600,2415,48,29,19
+bay,Local neural,30,174,Action-specific one-sided,2600,2596,2,2,0
+bay,Local neural,30,175,Action-specific one-sided,2600,2598,0,0,0
+bay,Local neural,30,176,Action-specific one-sided,2600,2459,72,40,32
+bay,Local neural,30,177,Action-specific one-sided,2600,2415,53,27,26
+bay,Local neural,30,178,Action-specific one-sided,2600,2420,75,42,33
+bay,Local neural,30,179,Action-specific one-sided,2600,2431,51,39,12
+bay,Local neural,30,180,Action-specific one-sided,2600,2491,27,14,13
+bay,Local neural,30,145,Equal-tail joint,2600,2425,25,14,11
+bay,Local neural,30,146,Equal-tail joint,2600,2599,1,1,0
+bay,Local neural,30,147,Equal-tail joint,2600,2596,1,1,0
+bay,Local neural,30,148,Equal-tail joint,2600,2600,1,1,0
+bay,Local neural,30,149,Equal-tail joint,2600,2371,44,32,12
+bay,Local neural,30,150,Equal-tail joint,2600,2282,26,14,12
+bay,Local neural,30,151,Equal-tail joint,2600,2329,30,15,15
+bay,Local neural,30,152,Equal-tail joint,2600,2363,45,37,8
+bay,Local neural,30,153,Equal-tail joint,2600,2598,6,6,0
+bay,Local neural,30,154,Equal-tail joint,2600,2593,3,3,0
+bay,Local neural,30,155,Equal-tail joint,2600,2319,58,26,32
+bay,Local neural,30,156,Equal-tail joint,2600,2292,21,16,5
+bay,Local neural,30,157,Equal-tail joint,2600,2289,27,24,3
+bay,Local neural,30,158,Equal-tail joint,2600,2353,30,13,17
+bay,Local neural,30,159,Equal-tail joint,2600,2390,26,19,7
+bay,Local neural,30,160,Equal-tail joint,2600,2592,6,5,1
+bay,Local neural,30,161,Equal-tail joint,2600,2600,0,0,0
+bay,Local neural,30,162,Equal-tail joint,2600,2371,45,12,33
+bay,Local neural,30,163,Equal-tail joint,2600,2336,44,33,11
+bay,Local neural,30,164,Equal-tail joint,2600,2327,12,7,5
+bay,Local neural,30,165,Equal-tail joint,2600,2304,35,17,18
+bay,Local neural,30,166,Equal-tail joint,2600,2418,27,18,9
+bay,Local neural,30,167,Equal-tail joint,2600,2587,0,0,0
+bay,Local neural,30,168,Equal-tail joint,2600,2597,3,3,0
+bay,Local neural,30,169,Equal-tail joint,2600,2352,25,12,13
+bay,Local neural,30,170,Equal-tail joint,2600,2307,33,30,3
+bay,Local neural,30,171,Equal-tail joint,2600,2367,30,14,16
+bay,Local neural,30,172,Equal-tail joint,2600,2327,48,40,8
+bay,Local neural,30,173,Equal-tail joint,2600,2320,26,17,9
+bay,Local neural,30,174,Equal-tail joint,2600,2594,2,2,0
+bay,Local neural,30,175,Equal-tail joint,2600,2598,0,0,0
+bay,Local neural,30,176,Equal-tail joint,2600,2370,56,27,29
+bay,Local neural,30,177,Equal-tail joint,2600,2326,42,24,18
+bay,Local neural,30,178,Equal-tail joint,2600,2326,66,37,29
+bay,Local neural,30,179,Equal-tail joint,2600,2356,42,30,12
+bay,Local neural,30,180,Equal-tail joint,2600,2430,22,12,10
+bay,Persistence,30,145,Signed reference + budget,2600,2435,28,17,11
+bay,Persistence,30,146,Signed reference + budget,2600,2600,1,1,0
+bay,Persistence,30,147,Signed reference + budget,2600,2598,1,1,0
+bay,Persistence,30,148,Signed reference + budget,2600,2600,1,1,0
+bay,Persistence,30,149,Signed reference + budget,2600,2377,47,34,13
+bay,Persistence,30,150,Signed reference + budget,2600,2290,26,14,12
+bay,Persistence,30,151,Signed reference + budget,2600,2332,29,15,14
+bay,Persistence,30,152,Signed reference + budget,2600,2366,44,39,5
+bay,Persistence,30,153,Signed reference + budget,2600,2598,6,6,0
+bay,Persistence,30,154,Signed reference + budget,2600,2593,3,3,0
+bay,Persistence,30,155,Signed reference + budget,2600,2326,60,28,32
+bay,Persistence,30,156,Signed reference + budget,2600,2301,24,16,8
+bay,Persistence,30,157,Signed reference + budget,2600,2298,28,24,4
+bay,Persistence,30,158,Signed reference + budget,2600,2368,32,13,19
+bay,Persistence,30,159,Signed reference + budget,2600,2393,27,20,7
+bay,Persistence,30,160,Signed reference + budget,2600,2592,5,5,0
+bay,Persistence,30,161,Signed reference + budget,2600,2600,0,0,0
+bay,Persistence,30,162,Signed reference + budget,2600,2374,43,12,31
+bay,Persistence,30,163,Signed reference + budget,2600,2329,41,35,6
+bay,Persistence,30,164,Signed reference + budget,2600,2333,12,7,5
+bay,Persistence,30,165,Signed reference + budget,2600,2300,33,17,16
+bay,Persistence,30,166,Signed reference + budget,2600,2423,25,18,7
+bay,Persistence,30,167,Signed reference + budget,2600,2587,0,0,0
+bay,Persistence,30,168,Signed reference + budget,2600,2597,3,3,0
+bay,Persistence,30,169,Signed reference + budget,2600,2366,28,13,15
+bay,Persistence,30,170,Signed reference + budget,2600,2311,33,30,3
+bay,Persistence,30,171,Signed reference + budget,2600,2367,32,14,18
+bay,Persistence,30,172,Signed reference + budget,2600,2322,47,40,7
+bay,Persistence,30,173,Signed reference + budget,2600,2329,27,17,10
+bay,Persistence,30,174,Signed reference + budget,2600,2594,2,2,0
+bay,Persistence,30,175,Signed reference + budget,2600,2598,0,0,0
+bay,Persistence,30,176,Signed reference + budget,2600,2376,58,28,30
+bay,Persistence,30,177,Signed reference + budget,2600,2328,42,24,18
+bay,Persistence,30,178,Signed reference + budget,2600,2331,65,38,27
+bay,Persistence,30,179,Signed reference + budget,2600,2364,46,31,15
+bay,Persistence,30,180,Signed reference + budget,2600,2435,21,12,9
+bay,Persistence,30,145,Action-specific one-sided,2600,2485,39,20,19
+bay,Persistence,30,146,Action-specific one-sided,2600,2600,1,1,0
+bay,Persistence,30,147,Action-specific one-sided,2600,2598,1,1,0
+bay,Persistence,30,148,Action-specific one-sided,2600,2600,1,1,0
+bay,Persistence,30,149,Action-specific one-sided,2600,2481,72,40,32
+bay,Persistence,30,150,Action-specific one-sided,2600,2409,43,21,22
+bay,Persistence,30,151,Action-specific one-sided,2600,2428,55,20,35
+bay,Persistence,30,152,Action-specific one-sided,2600,2466,70,49,21
+bay,Persistence,30,153,Action-specific one-sided,2600,2600,6,6,0
+bay,Persistence,30,154,Action-specific one-sided,2600,2597,3,3,0
+bay,Persistence,30,155,Action-specific one-sided,2600,2424,78,35,43
+bay,Persistence,30,156,Action-specific one-sided,2600,2414,40,20,20
+bay,Persistence,30,157,Action-specific one-sided,2600,2405,51,31,20
+bay,Persistence,30,158,Action-specific one-sided,2600,2454,46,18,28
+bay,Persistence,30,159,Action-specific one-sided,2600,2464,54,28,26
+bay,Persistence,30,160,Action-specific one-sided,2600,2597,8,6,2
+bay,Persistence,30,161,Action-specific one-sided,2600,2600,0,0,0
+bay,Persistence,30,162,Action-specific one-sided,2600,2449,59,15,44
+bay,Persistence,30,163,Action-specific one-sided,2600,2444,68,48,20
+bay,Persistence,30,164,Action-specific one-sided,2600,2422,19,7,12
+bay,Persistence,30,165,Action-specific one-sided,2600,2434,60,31,29
+bay,Persistence,30,166,Action-specific one-sided,2600,2476,31,21,10
+bay,Persistence,30,167,Action-specific one-sided,2600,2595,2,2,0
+bay,Persistence,30,168,Action-specific one-sided,2600,2598,3,3,0
+bay,Persistence,30,169,Action-specific one-sided,2600,2452,49,27,22
+bay,Persistence,30,170,Action-specific one-sided,2600,2414,55,42,13
+bay,Persistence,30,171,Action-specific one-sided,2600,2462,51,20,31
+bay,Persistence,30,172,Action-specific one-sided,2600,2422,67,49,18
+bay,Persistence,30,173,Action-specific one-sided,2600,2426,57,32,25
+bay,Persistence,30,174,Action-specific one-sided,2600,2596,2,2,0
+bay,Persistence,30,175,Action-specific one-sided,2600,2598,0,0,0
+bay,Persistence,30,176,Action-specific one-sided,2600,2462,72,36,36
+bay,Persistence,30,177,Action-specific one-sided,2600,2431,57,27,30
+bay,Persistence,30,178,Action-specific one-sided,2600,2427,80,42,38
+bay,Persistence,30,179,Action-specific one-sided,2600,2448,63,39,24
+bay,Persistence,30,180,Action-specific one-sided,2600,2492,27,13,14
+bay,Persistence,30,145,Equal-tail joint,2600,2431,28,14,14
+bay,Persistence,30,146,Equal-tail joint,2600,2599,1,1,0
+bay,Persistence,30,147,Equal-tail joint,2600,2596,1,1,0
+bay,Persistence,30,148,Equal-tail joint,2600,2600,1,1,0
+bay,Persistence,30,149,Equal-tail joint,2600,2374,47,32,15
+bay,Persistence,30,150,Equal-tail joint,2600,2284,26,14,12
+bay,Persistence,30,151,Equal-tail joint,2600,2330,30,15,15
+bay,Persistence,30,152,Equal-tail joint,2600,2363,45,37,8
+bay,Persistence,30,153,Equal-tail joint,2600,2598,6,6,0
+bay,Persistence,30,154,Equal-tail joint,2600,2593,3,3,0
+bay,Persistence,30,155,Equal-tail joint,2600,2320,58,26,32
+bay,Persistence,30,156,Equal-tail joint,2600,2295,24,16,8
+bay,Persistence,30,157,Equal-tail joint,2600,2293,28,24,4
+bay,Persistence,30,158,Equal-tail joint,2600,2358,32,13,19
+bay,Persistence,30,159,Equal-tail joint,2600,2390,26,19,7
+bay,Persistence,30,160,Equal-tail joint,2600,2592,6,5,1
+bay,Persistence,30,161,Equal-tail joint,2600,2600,0,0,0
+bay,Persistence,30,162,Equal-tail joint,2600,2374,48,12,36
+bay,Persistence,30,163,Equal-tail joint,2600,2336,44,33,11
+bay,Persistence,30,164,Equal-tail joint,2600,2328,12,7,5
+bay,Persistence,30,165,Equal-tail joint,2600,2315,35,17,18
+bay,Persistence,30,166,Equal-tail joint,2600,2418,27,18,9
+bay,Persistence,30,167,Equal-tail joint,2600,2587,0,0,0
+bay,Persistence,30,168,Equal-tail joint,2600,2597,3,3,0
+bay,Persistence,30,169,Equal-tail joint,2600,2359,27,12,15
+bay,Persistence,30,170,Equal-tail joint,2600,2308,33,30,3
+bay,Persistence,30,171,Equal-tail joint,2600,2371,32,14,18
+bay,Persistence,30,172,Equal-tail joint,2600,2327,48,40,8
+bay,Persistence,30,173,Equal-tail joint,2600,2323,29,17,12
+bay,Persistence,30,174,Equal-tail joint,2600,2594,2,2,0
+bay,Persistence,30,175,Equal-tail joint,2600,2598,0,0,0
+bay,Persistence,30,176,Equal-tail joint,2600,2371,57,27,30
+bay,Persistence,30,177,Equal-tail joint,2600,2331,44,24,20
+bay,Persistence,30,178,Equal-tail joint,2600,2327,66,37,29
+bay,Persistence,30,179,Equal-tail joint,2600,2363,49,30,19
+bay,Persistence,30,180,Equal-tail joint,2600,2430,22,12,10
+bay,Diurnal,60,145,Signed reference + budget,2600,2309,6,6,0
+bay,Diurnal,60,146,Signed reference + budget,2600,2556,0,0,0
+bay,Diurnal,60,147,Signed reference + budget,2600,2556,2,2,0
+bay,Diurnal,60,148,Signed reference + budget,2600,2568,0,0,0
+bay,Diurnal,60,149,Signed reference + budget,2600,2215,42,42,0
+bay,Diurnal,60,150,Signed reference + budget,2600,2119,24,23,1
+bay,Diurnal,60,151,Signed reference + budget,2600,2134,60,60,0
+bay,Diurnal,60,152,Signed reference + budget,2600,2216,39,39,0
+bay,Diurnal,60,153,Signed reference + budget,2600,2546,27,27,0
+bay,Diurnal,60,154,Signed reference + budget,2600,2549,2,2,0
+bay,Diurnal,60,155,Signed reference + budget,2600,2132,51,51,0
+bay,Diurnal,60,156,Signed reference + budget,2600,2111,50,50,0
+bay,Diurnal,60,157,Signed reference + budget,2600,2093,48,48,0
+bay,Diurnal,60,158,Signed reference + budget,2600,2213,45,45,0
+bay,Diurnal,60,159,Signed reference + budget,2600,2280,30,28,2
+bay,Diurnal,60,160,Signed reference + budget,2600,2549,1,1,0
+bay,Diurnal,60,161,Signed reference + budget,2600,2570,6,6,0
+bay,Diurnal,60,162,Signed reference + budget,2600,2217,27,27,0
+bay,Diurnal,60,163,Signed reference + budget,2600,2116,40,40,0
+bay,Diurnal,60,164,Signed reference + budget,2600,2174,42,42,0
+bay,Diurnal,60,165,Signed reference + budget,2600,2083,36,36,0
+bay,Diurnal,60,166,Signed reference + budget,2600,2286,20,18,2
+bay,Diurnal,60,167,Signed reference + budget,2600,2543,0,0,0
+bay,Diurnal,60,168,Signed reference + budget,2600,2553,5,5,0
+bay,Diurnal,60,169,Signed reference + budget,2600,2173,20,20,0
+bay,Diurnal,60,170,Signed reference + budget,2600,2111,54,54,0
+bay,Diurnal,60,171,Signed reference + budget,2600,2131,34,34,0
+bay,Diurnal,60,172,Signed reference + budget,2600,2158,47,47,0
+bay,Diurnal,60,173,Signed reference + budget,2600,2168,25,23,2
+bay,Diurnal,60,174,Signed reference + budget,2600,2553,6,6,0
+bay,Diurnal,60,175,Signed reference + budget,2600,2563,0,0,0
+bay,Diurnal,60,176,Signed reference + budget,2600,2210,23,23,0
+bay,Diurnal,60,177,Signed reference + budget,2600,2152,22,22,0
+bay,Diurnal,60,178,Signed reference + budget,2600,2129,51,51,0
+bay,Diurnal,60,179,Signed reference + budget,2600,2185,59,59,0
+bay,Diurnal,60,180,Signed reference + budget,2600,2331,5,5,0
+bay,Diurnal,60,145,Action-specific one-sided,2600,2440,27,26,1
+bay,Diurnal,60,146,Action-specific one-sided,2600,2570,0,0,0
+bay,Diurnal,60,147,Action-specific one-sided,2600,2570,2,2,0
+bay,Diurnal,60,148,Action-specific one-sided,2600,2570,0,0,0
+bay,Diurnal,60,149,Action-specific one-sided,2600,2375,60,60,0
+bay,Diurnal,60,150,Action-specific one-sided,2600,2271,36,31,5
+bay,Diurnal,60,151,Action-specific one-sided,2600,2280,68,68,0
+bay,Diurnal,60,152,Action-specific one-sided,2600,2371,51,51,0
+bay,Diurnal,60,153,Action-specific one-sided,2600,2568,27,27,0
+bay,Diurnal,60,154,Action-specific one-sided,2600,2562,2,2,0
+bay,Diurnal,60,155,Action-specific one-sided,2600,2288,63,63,0
+bay,Diurnal,60,156,Action-specific one-sided,2600,2275,58,58,0
+bay,Diurnal,60,157,Action-specific one-sided,2600,2230,69,69,0
+bay,Diurnal,60,158,Action-specific one-sided,2600,2372,49,49,0
+bay,Diurnal,60,159,Action-specific one-sided,2600,2398,44,42,2
+bay,Diurnal,60,160,Action-specific one-sided,2600,2565,3,3,0
+bay,Diurnal,60,161,Action-specific one-sided,2600,2570,6,6,0
+bay,Diurnal,60,162,Action-specific one-sided,2600,2347,34,34,0
+bay,Diurnal,60,163,Action-specific one-sided,2600,2283,54,54,0
+bay,Diurnal,60,164,Action-specific one-sided,2600,2291,47,47,0
+bay,Diurnal,60,165,Action-specific one-sided,2600,2232,46,46,0
+bay,Diurnal,60,166,Action-specific one-sided,2600,2415,29,27,2
+bay,Diurnal,60,167,Action-specific one-sided,2600,2563,2,2,0
+bay,Diurnal,60,168,Action-specific one-sided,2600,2570,9,9,0
+bay,Diurnal,60,169,Action-specific one-sided,2600,2316,43,43,0
+bay,Diurnal,60,170,Action-specific one-sided,2600,2260,68,68,0
+bay,Diurnal,60,171,Action-specific one-sided,2600,2289,55,54,1
+bay,Diurnal,60,172,Action-specific one-sided,2600,2301,72,72,0
+bay,Diurnal,60,173,Action-specific one-sided,2600,2362,40,38,2
+bay,Diurnal,60,174,Action-specific one-sided,2600,2567,10,10,0
+bay,Diurnal,60,175,Action-specific one-sided,2600,2570,2,2,0
+bay,Diurnal,60,176,Action-specific one-sided,2600,2358,35,34,1
+bay,Diurnal,60,177,Action-specific one-sided,2600,2296,41,41,0
+bay,Diurnal,60,178,Action-specific one-sided,2600,2281,66,66,0
+bay,Diurnal,60,179,Action-specific one-sided,2600,2323,77,77,0
+bay,Diurnal,60,180,Action-specific one-sided,2600,2428,13,11,2
+bay,Diurnal,60,145,Equal-tail joint,2600,2329,9,9,0
+bay,Diurnal,60,146,Equal-tail joint,2600,2561,0,0,0
+bay,Diurnal,60,147,Equal-tail joint,2600,2558,2,2,0
+bay,Diurnal,60,148,Equal-tail joint,2600,2568,0,0,0
+bay,Diurnal,60,149,Equal-tail joint,2600,2240,48,48,0
+bay,Diurnal,60,150,Equal-tail joint,2600,2127,24,23,1
+bay,Diurnal,60,151,Equal-tail joint,2600,2153,60,60,0
+bay,Diurnal,60,152,Equal-tail joint,2600,2233,39,39,0
+bay,Diurnal,60,153,Equal-tail joint,2600,2552,27,27,0
+bay,Diurnal,60,154,Equal-tail joint,2600,2552,2,2,0
+bay,Diurnal,60,155,Equal-tail joint,2600,2151,51,51,0
+bay,Diurnal,60,156,Equal-tail joint,2600,2129,50,50,0
+bay,Diurnal,60,157,Equal-tail joint,2600,2112,50,50,0
+bay,Diurnal,60,158,Equal-tail joint,2600,2236,45,45,0
+bay,Diurnal,60,159,Equal-tail joint,2600,2298,33,31,2
+bay,Diurnal,60,160,Equal-tail joint,2600,2555,1,1,0
+bay,Diurnal,60,161,Equal-tail joint,2600,2570,6,6,0
+bay,Diurnal,60,162,Equal-tail joint,2600,2224,27,27,0
+bay,Diurnal,60,163,Equal-tail joint,2600,2141,43,43,0
+bay,Diurnal,60,164,Equal-tail joint,2600,2191,43,43,0
+bay,Diurnal,60,165,Equal-tail joint,2600,2105,37,37,0
+bay,Diurnal,60,166,Equal-tail joint,2600,2303,20,18,2
+bay,Diurnal,60,167,Equal-tail joint,2600,2546,0,0,0
+bay,Diurnal,60,168,Equal-tail joint,2600,2564,7,7,0
+bay,Diurnal,60,169,Equal-tail joint,2600,2198,25,25,0
+bay,Diurnal,60,170,Equal-tail joint,2600,2134,58,58,0
+bay,Diurnal,60,171,Equal-tail joint,2600,2153,36,36,0
+bay,Diurnal,60,172,Equal-tail joint,2600,2174,48,48,0
+bay,Diurnal,60,173,Equal-tail joint,2600,2190,25,23,2
+bay,Diurnal,60,174,Equal-tail joint,2600,2557,6,6,0
+bay,Diurnal,60,175,Equal-tail joint,2600,2568,0,0,0
+bay,Diurnal,60,176,Equal-tail joint,2600,2232,25,25,0
+bay,Diurnal,60,177,Equal-tail joint,2600,2169,22,22,0
+bay,Diurnal,60,178,Equal-tail joint,2600,2150,52,52,0
+bay,Diurnal,60,179,Equal-tail joint,2600,2208,60,60,0
+bay,Diurnal,60,180,Equal-tail joint,2600,2346,7,7,0
+bay,Graph reference,60,145,Signed reference + budget,2600,2314,8,6,2
+bay,Graph reference,60,146,Signed reference + budget,2600,2586,0,0,0
+bay,Graph reference,60,147,Signed reference + budget,2600,2586,2,2,0
+bay,Graph reference,60,148,Signed reference + budget,2600,2598,0,0,0
+bay,Graph reference,60,149,Signed reference + budget,2600,2234,56,51,5
+bay,Graph reference,60,150,Signed reference + budget,2600,2127,32,26,6
+bay,Graph reference,60,151,Signed reference + budget,2600,2148,74,64,10
+bay,Graph reference,60,152,Signed reference + budget,2600,2222,43,41,2
+bay,Graph reference,60,153,Signed reference + budget,2600,2575,27,27,0
+bay,Graph reference,60,154,Signed reference + budget,2600,2579,2,2,0
+bay,Graph reference,60,155,Signed reference + budget,2600,2149,63,61,2
+bay,Graph reference,60,156,Signed reference + budget,2600,2122,58,55,3
+bay,Graph reference,60,157,Signed reference + budget,2600,2114,60,51,9
+bay,Graph reference,60,158,Signed reference + budget,2600,2224,53,48,5
+bay,Graph reference,60,159,Signed reference + budget,2600,2286,33,31,2
+bay,Graph reference,60,160,Signed reference + budget,2600,2577,1,1,0
+bay,Graph reference,60,161,Signed reference + budget,2600,2600,6,6,0
+bay,Graph reference,60,162,Signed reference + budget,2600,2226,36,34,2
+bay,Graph reference,60,163,Signed reference + budget,2600,2126,45,43,2
+bay,Graph reference,60,164,Signed reference + budget,2600,2182,47,45,2
+bay,Graph reference,60,165,Signed reference + budget,2600,2098,39,37,2
+bay,Graph reference,60,166,Signed reference + budget,2600,2291,23,19,4
+bay,Graph reference,60,167,Signed reference + budget,2600,2572,0,0,0
+bay,Graph reference,60,168,Signed reference + budget,2600,2583,5,5,0
+bay,Graph reference,60,169,Signed reference + budget,2600,2193,30,28,2
+bay,Graph reference,60,170,Signed reference + budget,2600,2132,65,60,5
+bay,Graph reference,60,171,Signed reference + budget,2600,2145,43,37,6
+bay,Graph reference,60,172,Signed reference + budget,2600,2171,53,50,3
+bay,Graph reference,60,173,Signed reference + budget,2600,2173,30,26,4
+bay,Graph reference,60,174,Signed reference + budget,2600,2582,6,6,0
+bay,Graph reference,60,175,Signed reference + budget,2600,2593,0,0,0
+bay,Graph reference,60,176,Signed reference + budget,2600,2219,32,26,6
+bay,Graph reference,60,177,Signed reference + budget,2600,2165,25,25,0
+bay,Graph reference,60,178,Signed reference + budget,2600,2147,59,54,5
+bay,Graph reference,60,179,Signed reference + budget,2600,2194,66,62,4
+bay,Graph reference,60,180,Signed reference + budget,2600,2336,7,5,2
+bay,Graph reference,60,145,Action-specific one-sided,2600,2453,32,27,5
+bay,Graph reference,60,146,Action-specific one-sided,2600,2600,0,0,0
+bay,Graph reference,60,147,Action-specific one-sided,2600,2600,2,2,0
+bay,Graph reference,60,148,Action-specific one-sided,2600,2600,0,0,0
+bay,Graph reference,60,149,Action-specific one-sided,2600,2414,89,76,13
+bay,Graph reference,60,150,Action-specific one-sided,2600,2321,61,34,27
+bay,Graph reference,60,151,Action-specific one-sided,2600,2325,103,72,31
+bay,Graph reference,60,152,Action-specific one-sided,2600,2388,63,53,10
+bay,Graph reference,60,153,Action-specific one-sided,2600,2598,27,27,0
+bay,Graph reference,60,154,Action-specific one-sided,2600,2592,2,2,0
+bay,Graph reference,60,155,Action-specific one-sided,2600,2343,99,74,25
+bay,Graph reference,60,156,Action-specific one-sided,2600,2312,76,63,13
+bay,Graph reference,60,157,Action-specific one-sided,2600,2292,106,72,34
+bay,Graph reference,60,158,Action-specific one-sided,2600,2387,61,52,9
+bay,Graph reference,60,159,Action-specific one-sided,2600,2418,56,45,11
+bay,Graph reference,60,160,Action-specific one-sided,2600,2595,3,3,0
+bay,Graph reference,60,161,Action-specific one-sided,2600,2600,6,6,0
+bay,Graph reference,60,162,Action-specific one-sided,2600,2388,70,44,26
+bay,Graph reference,60,163,Action-specific one-sided,2600,2346,77,62,15
+bay,Graph reference,60,164,Action-specific one-sided,2600,2324,60,51,9
+bay,Graph reference,60,165,Action-specific one-sided,2600,2286,58,47,11
+bay,Graph reference,60,166,Action-specific one-sided,2600,2435,45,28,17
+bay,Graph reference,60,167,Action-specific one-sided,2600,2593,2,2,0
+bay,Graph reference,60,168,Action-specific one-sided,2600,2600,9,9,0
+bay,Graph reference,60,169,Action-specific one-sided,2600,2378,64,53,11
+bay,Graph reference,60,170,Action-specific one-sided,2600,2325,98,77,21
+bay,Graph reference,60,171,Action-specific one-sided,2600,2348,67,57,10
+bay,Graph reference,60,172,Action-specific one-sided,2600,2342,89,75,14
+bay,Graph reference,60,173,Action-specific one-sided,2600,2385,56,41,15
+bay,Graph reference,60,174,Action-specific one-sided,2600,2597,10,10,0
+bay,Graph reference,60,175,Action-specific one-sided,2600,2600,2,2,0
+bay,Graph reference,60,176,Action-specific one-sided,2600,2398,63,43,20
+bay,Graph reference,60,177,Action-specific one-sided,2600,2337,57,44,13
+bay,Graph reference,60,178,Action-specific one-sided,2600,2330,86,70,16
+bay,Graph reference,60,179,Action-specific one-sided,2600,2364,100,82,18
+bay,Graph reference,60,180,Action-specific one-sided,2600,2441,20,11,9
+bay,Graph reference,60,145,Equal-tail joint,2600,2334,11,9,2
+bay,Graph reference,60,146,Equal-tail joint,2600,2591,0,0,0
+bay,Graph reference,60,147,Equal-tail joint,2600,2588,2,2,0
+bay,Graph reference,60,148,Equal-tail joint,2600,2598,0,0,0
+bay,Graph reference,60,149,Equal-tail joint,2600,2259,62,57,5
+bay,Graph reference,60,150,Equal-tail joint,2600,2135,32,26,6
+bay,Graph reference,60,151,Equal-tail joint,2600,2164,71,64,7
+bay,Graph reference,60,152,Equal-tail joint,2600,2239,43,41,2
+bay,Graph reference,60,153,Equal-tail joint,2600,2581,27,27,0
+bay,Graph reference,60,154,Equal-tail joint,2600,2582,2,2,0
+bay,Graph reference,60,155,Equal-tail joint,2600,2168,63,61,2
+bay,Graph reference,60,156,Equal-tail joint,2600,2140,58,55,3
+bay,Graph reference,60,157,Equal-tail joint,2600,2131,61,53,8
+bay,Graph reference,60,158,Equal-tail joint,2600,2244,50,48,2
+bay,Graph reference,60,159,Equal-tail joint,2600,2304,36,34,2
+bay,Graph reference,60,160,Equal-tail joint,2600,2583,1,1,0
+bay,Graph reference,60,161,Equal-tail joint,2600,2600,6,6,0
+bay,Graph reference,60,162,Equal-tail joint,2600,2234,37,35,2
+bay,Graph reference,60,163,Equal-tail joint,2600,2151,48,46,2
+bay,Graph reference,60,164,Equal-tail joint,2600,2199,48,46,2
+bay,Graph reference,60,165,Equal-tail joint,2600,2118,39,38,1
+bay,Graph reference,60,166,Equal-tail joint,2600,2308,23,19,4
+bay,Graph reference,60,167,Equal-tail joint,2600,2575,0,0,0
+bay,Graph reference,60,168,Equal-tail joint,2600,2594,7,7,0
+bay,Graph reference,60,169,Equal-tail joint,2600,2217,34,33,1
+bay,Graph reference,60,170,Equal-tail joint,2600,2149,67,64,3
+bay,Graph reference,60,171,Equal-tail joint,2600,2161,42,39,3
+bay,Graph reference,60,172,Equal-tail joint,2600,2187,54,51,3
+bay,Graph reference,60,173,Equal-tail joint,2600,2195,30,26,4
+bay,Graph reference,60,174,Equal-tail joint,2600,2586,6,6,0
+bay,Graph reference,60,175,Equal-tail joint,2600,2598,0,0,0
+bay,Graph reference,60,176,Equal-tail joint,2600,2242,35,29,6
+bay,Graph reference,60,177,Equal-tail joint,2600,2176,25,25,0
+bay,Graph reference,60,178,Equal-tail joint,2600,2162,59,55,4
+bay,Graph reference,60,179,Equal-tail joint,2600,2218,68,64,4
+bay,Graph reference,60,180,Equal-tail joint,2600,2351,9,7,2
+bay,Local neural,60,145,Signed reference + budget,2600,2314,8,6,2
+bay,Local neural,60,146,Signed reference + budget,2600,2586,0,0,0
+bay,Local neural,60,147,Signed reference + budget,2600,2586,2,2,0
+bay,Local neural,60,148,Signed reference + budget,2600,2598,0,0,0
+bay,Local neural,60,149,Signed reference + budget,2600,2231,53,51,2
+bay,Local neural,60,150,Signed reference + budget,2600,2127,32,26,6
+bay,Local neural,60,151,Signed reference + budget,2600,2144,71,64,7
+bay,Local neural,60,152,Signed reference + budget,2600,2222,43,41,2
+bay,Local neural,60,153,Signed reference + budget,2600,2575,27,27,0
+bay,Local neural,60,154,Signed reference + budget,2600,2579,2,2,0
+bay,Local neural,60,155,Signed reference + budget,2600,2149,63,61,2
+bay,Local neural,60,156,Signed reference + budget,2600,2122,58,55,3
+bay,Local neural,60,157,Signed reference + budget,2600,2109,58,51,7
+bay,Local neural,60,158,Signed reference + budget,2600,2224,53,48,5
+bay,Local neural,60,159,Signed reference + budget,2600,2286,33,31,2
+bay,Local neural,60,160,Signed reference + budget,2600,2577,1,1,0
+bay,Local neural,60,161,Signed reference + budget,2600,2600,6,6,0
+bay,Local neural,60,162,Signed reference + budget,2600,2226,36,34,2
+bay,Local neural,60,163,Signed reference + budget,2600,2126,45,43,2
+bay,Local neural,60,164,Signed reference + budget,2600,2179,47,45,2
+bay,Local neural,60,165,Signed reference + budget,2600,2093,37,37,0
+bay,Local neural,60,166,Signed reference + budget,2600,2291,23,19,4
+bay,Local neural,60,167,Signed reference + budget,2600,2572,0,0,0
+bay,Local neural,60,168,Signed reference + budget,2600,2583,5,5,0
+bay,Local neural,60,169,Signed reference + budget,2600,2184,28,28,0
+bay,Local neural,60,170,Signed reference + budget,2600,2125,62,60,2
+bay,Local neural,60,171,Signed reference + budget,2600,2145,43,37,6
+bay,Local neural,60,172,Signed reference + budget,2600,2171,53,50,3
+bay,Local neural,60,173,Signed reference + budget,2600,2173,30,26,4
+bay,Local neural,60,174,Signed reference + budget,2600,2582,6,6,0
+bay,Local neural,60,175,Signed reference + budget,2600,2593,0,0,0
+bay,Local neural,60,176,Signed reference + budget,2600,2216,29,26,3
+bay,Local neural,60,177,Signed reference + budget,2600,2165,25,25,0
+bay,Local neural,60,178,Signed reference + budget,2600,2145,57,54,3
+bay,Local neural,60,179,Signed reference + budget,2600,2192,64,62,2
+bay,Local neural,60,180,Signed reference + budget,2600,2336,7,5,2
+bay,Local neural,60,145,Action-specific one-sided,2600,2452,32,27,5
+bay,Local neural,60,146,Action-specific one-sided,2600,2600,0,0,0
+bay,Local neural,60,147,Action-specific one-sided,2600,2600,2,2,0
+bay,Local neural,60,148,Action-specific one-sided,2600,2600,0,0,0
+bay,Local neural,60,149,Action-specific one-sided,2600,2407,83,76,7
+bay,Local neural,60,150,Action-specific one-sided,2600,2304,50,34,16
+bay,Local neural,60,151,Action-specific one-sided,2600,2306,86,71,15
+bay,Local neural,60,152,Action-specific one-sided,2600,2384,62,52,10
+bay,Local neural,60,153,Action-specific one-sided,2600,2598,27,27,0
+bay,Local neural,60,154,Action-specific one-sided,2600,2592,2,2,0
+bay,Local neural,60,155,Action-specific one-sided,2600,2327,84,73,11
+bay,Local neural,60,156,Action-specific one-sided,2600,2302,69,62,7
+bay,Local neural,60,157,Action-specific one-sided,2600,2268,89,70,19
+bay,Local neural,60,158,Action-specific one-sided,2600,2380,55,48,7
+bay,Local neural,60,159,Action-specific one-sided,2600,2415,55,45,10
+bay,Local neural,60,160,Action-specific one-sided,2600,2595,3,3,0
+bay,Local neural,60,161,Action-specific one-sided,2600,2600,6,6,0
+bay,Local neural,60,162,Action-specific one-sided,2600,2363,53,44,9
+bay,Local neural,60,163,Action-specific one-sided,2600,2330,70,62,8
+bay,Local neural,60,164,Action-specific one-sided,2600,2317,59,51,8
+bay,Local neural,60,165,Action-specific one-sided,2600,2260,49,46,3
+bay,Local neural,60,166,Action-specific one-sided,2600,2430,44,27,17
+bay,Local neural,60,167,Action-specific one-sided,2600,2593,2,2,0
+bay,Local neural,60,168,Action-specific one-sided,2600,2600,9,9,0
+bay,Local neural,60,169,Action-specific one-sided,2600,2357,54,49,5
+bay,Local neural,60,170,Action-specific one-sided,2600,2300,80,77,3
+bay,Local neural,60,171,Action-specific one-sided,2600,2322,61,52,9
+bay,Local neural,60,172,Action-specific one-sided,2600,2331,81,72,9
+bay,Local neural,60,173,Action-specific one-sided,2600,2380,51,41,10
+bay,Local neural,60,174,Action-specific one-sided,2600,2597,10,10,0
+bay,Local neural,60,175,Action-specific one-sided,2600,2600,2,2,0
+bay,Local neural,60,176,Action-specific one-sided,2600,2387,55,43,12
+bay,Local neural,60,177,Action-specific one-sided,2600,2323,46,40,6
+bay,Local neural,60,178,Action-specific one-sided,2600,2312,73,67,6
+bay,Local neural,60,179,Action-specific one-sided,2600,2348,88,78,10
+bay,Local neural,60,180,Action-specific one-sided,2600,2441,20,11,9
+bay,Local neural,60,145,Equal-tail joint,2600,2334,11,9,2
+bay,Local neural,60,146,Equal-tail joint,2600,2591,0,0,0
+bay,Local neural,60,147,Equal-tail joint,2600,2588,2,2,0
+bay,Local neural,60,148,Equal-tail joint,2600,2598,0,0,0
+bay,Local neural,60,149,Equal-tail joint,2600,2256,59,57,2
+bay,Local neural,60,150,Equal-tail joint,2600,2134,32,26,6
+bay,Local neural,60,151,Equal-tail joint,2600,2163,71,64,7
+bay,Local neural,60,152,Equal-tail joint,2600,2239,43,41,2
+bay,Local neural,60,153,Equal-tail joint,2600,2581,27,27,0
+bay,Local neural,60,154,Equal-tail joint,2600,2582,2,2,0
+bay,Local neural,60,155,Equal-tail joint,2600,2168,63,61,2
+bay,Local neural,60,156,Equal-tail joint,2600,2140,58,55,3
+bay,Local neural,60,157,Equal-tail joint,2600,2127,60,53,7
+bay,Local neural,60,158,Equal-tail joint,2600,2244,50,48,2
+bay,Local neural,60,159,Equal-tail joint,2600,2304,36,34,2
+bay,Local neural,60,160,Equal-tail joint,2600,2583,1,1,0
+bay,Local neural,60,161,Equal-tail joint,2600,2600,6,6,0
+bay,Local neural,60,162,Equal-tail joint,2600,2234,37,35,2
+bay,Local neural,60,163,Equal-tail joint,2600,2151,48,46,2
+bay,Local neural,60,164,Equal-tail joint,2600,2196,48,46,2
+bay,Local neural,60,165,Equal-tail joint,2600,2115,38,38,0
+bay,Local neural,60,166,Equal-tail joint,2600,2308,23,19,4
+bay,Local neural,60,167,Equal-tail joint,2600,2575,0,0,0
+bay,Local neural,60,168,Equal-tail joint,2600,2594,7,7,0
+bay,Local neural,60,169,Equal-tail joint,2600,2209,33,33,0
+bay,Local neural,60,170,Equal-tail joint,2600,2146,64,64,0
+bay,Local neural,60,171,Equal-tail joint,2600,2161,42,39,3
+bay,Local neural,60,172,Equal-tail joint,2600,2187,54,51,3
+bay,Local neural,60,173,Equal-tail joint,2600,2195,30,26,4
+bay,Local neural,60,174,Equal-tail joint,2600,2586,6,6,0
+bay,Local neural,60,175,Equal-tail joint,2600,2598,0,0,0
+bay,Local neural,60,176,Equal-tail joint,2600,2239,32,29,3
+bay,Local neural,60,177,Equal-tail joint,2600,2176,25,25,0
+bay,Local neural,60,178,Equal-tail joint,2600,2161,58,55,3
+bay,Local neural,60,179,Equal-tail joint,2600,2215,66,64,2
+bay,Local neural,60,180,Equal-tail joint,2600,2351,9,7,2
+bay,Persistence,60,145,Signed reference + budget,2600,2314,8,6,2
+bay,Persistence,60,146,Signed reference + budget,2600,2586,0,0,0
+bay,Persistence,60,147,Signed reference + budget,2600,2586,2,2,0
+bay,Persistence,60,148,Signed reference + budget,2600,2598,0,0,0
+bay,Persistence,60,149,Signed reference + budget,2600,2234,56,51,5
+bay,Persistence,60,150,Signed reference + budget,2600,2127,32,26,6
+bay,Persistence,60,151,Signed reference + budget,2600,2148,74,64,10
+bay,Persistence,60,152,Signed reference + budget,2600,2222,43,41,2
+bay,Persistence,60,153,Signed reference + budget,2600,2575,27,27,0
+bay,Persistence,60,154,Signed reference + budget,2600,2579,2,2,0
+bay,Persistence,60,155,Signed reference + budget,2600,2149,63,61,2
+bay,Persistence,60,156,Signed reference + budget,2600,2122,58,55,3
+bay,Persistence,60,157,Signed reference + budget,2600,2114,60,51,9
+bay,Persistence,60,158,Signed reference + budget,2600,2224,53,48,5
+bay,Persistence,60,159,Signed reference + budget,2600,2286,33,31,2
+bay,Persistence,60,160,Signed reference + budget,2600,2577,1,1,0
+bay,Persistence,60,161,Signed reference + budget,2600,2600,6,6,0
+bay,Persistence,60,162,Signed reference + budget,2600,2226,36,34,2
+bay,Persistence,60,163,Signed reference + budget,2600,2126,45,43,2
+bay,Persistence,60,164,Signed reference + budget,2600,2182,47,45,2
+bay,Persistence,60,165,Signed reference + budget,2600,2098,39,37,2
+bay,Persistence,60,166,Signed reference + budget,2600,2291,23,19,4
+bay,Persistence,60,167,Signed reference + budget,2600,2572,0,0,0
+bay,Persistence,60,168,Signed reference + budget,2600,2583,5,5,0
+bay,Persistence,60,169,Signed reference + budget,2600,2193,30,28,2
+bay,Persistence,60,170,Signed reference + budget,2600,2132,65,60,5
+bay,Persistence,60,171,Signed reference + budget,2600,2145,43,37,6
+bay,Persistence,60,172,Signed reference + budget,2600,2171,53,50,3
+bay,Persistence,60,173,Signed reference + budget,2600,2173,30,26,4
+bay,Persistence,60,174,Signed reference + budget,2600,2582,6,6,0
+bay,Persistence,60,175,Signed reference + budget,2600,2593,0,0,0
+bay,Persistence,60,176,Signed reference + budget,2600,2219,32,26,6
+bay,Persistence,60,177,Signed reference + budget,2600,2165,25,25,0
+bay,Persistence,60,178,Signed reference + budget,2600,2147,59,54,5
+bay,Persistence,60,179,Signed reference + budget,2600,2194,66,62,4
+bay,Persistence,60,180,Signed reference + budget,2600,2336,7,5,2
+bay,Persistence,60,145,Action-specific one-sided,2600,2444,28,23,5
+bay,Persistence,60,146,Action-specific one-sided,2600,2600,0,0,0
+bay,Persistence,60,147,Action-specific one-sided,2600,2598,2,2,0
+bay,Persistence,60,148,Action-specific one-sided,2600,2600,0,0,0
+bay,Persistence,60,149,Action-specific one-sided,2600,2406,89,76,13
+bay,Persistence,60,150,Action-specific one-sided,2600,2294,61,34,27
+bay,Persistence,60,151,Action-specific one-sided,2600,2302,103,72,31
+bay,Persistence,60,152,Action-specific one-sided,2600,2384,63,53,10
+bay,Persistence,60,153,Action-specific one-sided,2600,2598,27,27,0
+bay,Persistence,60,154,Action-specific one-sided,2600,2592,2,2,0
+bay,Persistence,60,155,Action-specific one-sided,2600,2320,96,71,25
+bay,Persistence,60,156,Action-specific one-sided,2600,2281,73,60,13
+bay,Persistence,60,157,Action-specific one-sided,2600,2284,101,67,34
+bay,Persistence,60,158,Action-specific one-sided,2600,2376,61,52,9
+bay,Persistence,60,159,Action-specific one-sided,2600,2411,53,42,11
+bay,Persistence,60,160,Action-specific one-sided,2600,2594,3,3,0
+bay,Persistence,60,161,Action-specific one-sided,2600,2600,6,6,0
+bay,Persistence,60,162,Action-specific one-sided,2600,2375,70,44,26
+bay,Persistence,60,163,Action-specific one-sided,2600,2321,70,55,15
+bay,Persistence,60,164,Action-specific one-sided,2600,2313,60,51,9
+bay,Persistence,60,165,Action-specific one-sided,2600,2261,53,42,11
+bay,Persistence,60,166,Action-specific one-sided,2600,2434,45,28,17
+bay,Persistence,60,167,Action-specific one-sided,2600,2593,2,2,0
+bay,Persistence,60,168,Action-specific one-sided,2600,2598,7,7,0
+bay,Persistence,60,169,Action-specific one-sided,2600,2366,61,50,11
+bay,Persistence,60,170,Action-specific one-sided,2600,2308,98,77,21
+bay,Persistence,60,171,Action-specific one-sided,2600,2329,66,56,10
+bay,Persistence,60,172,Action-specific one-sided,2600,2322,81,67,14
+bay,Persistence,60,173,Action-specific one-sided,2600,2349,50,35,15
+bay,Persistence,60,174,Action-specific one-sided,2600,2595,8,8,0
+bay,Persistence,60,175,Action-specific one-sided,2600,2598,0,0,0
+bay,Persistence,60,176,Action-specific one-sided,2600,2385,63,43,20
+bay,Persistence,60,177,Action-specific one-sided,2600,2319,57,44,13
+bay,Persistence,60,178,Action-specific one-sided,2600,2311,86,70,16
+bay,Persistence,60,179,Action-specific one-sided,2600,2354,99,81,18
+bay,Persistence,60,180,Action-specific one-sided,2600,2441,20,11,9
+bay,Persistence,60,145,Equal-tail joint,2600,2334,11,9,2
+bay,Persistence,60,146,Equal-tail joint,2600,2591,0,0,0
+bay,Persistence,60,147,Equal-tail joint,2600,2588,2,2,0
+bay,Persistence,60,148,Equal-tail joint,2600,2598,0,0,0
+bay,Persistence,60,149,Equal-tail joint,2600,2259,62,57,5
+bay,Persistence,60,150,Equal-tail joint,2600,2135,32,26,6
+bay,Persistence,60,151,Equal-tail joint,2600,2164,71,64,7
+bay,Persistence,60,152,Equal-tail joint,2600,2239,43,41,2
+bay,Persistence,60,153,Equal-tail joint,2600,2581,27,27,0
+bay,Persistence,60,154,Equal-tail joint,2600,2582,2,2,0
+bay,Persistence,60,155,Equal-tail joint,2600,2168,63,61,2
+bay,Persistence,60,156,Equal-tail joint,2600,2140,58,55,3
+bay,Persistence,60,157,Equal-tail joint,2600,2131,61,53,8
+bay,Persistence,60,158,Equal-tail joint,2600,2244,50,48,2
+bay,Persistence,60,159,Equal-tail joint,2600,2304,36,34,2
+bay,Persistence,60,160,Equal-tail joint,2600,2583,1,1,0
+bay,Persistence,60,161,Equal-tail joint,2600,2600,6,6,0
+bay,Persistence,60,162,Equal-tail joint,2600,2234,37,35,2
+bay,Persistence,60,163,Equal-tail joint,2600,2151,48,46,2
+bay,Persistence,60,164,Equal-tail joint,2600,2199,48,46,2
+bay,Persistence,60,165,Equal-tail joint,2600,2118,39,38,1
+bay,Persistence,60,166,Equal-tail joint,2600,2308,23,19,4
+bay,Persistence,60,167,Equal-tail joint,2600,2575,0,0,0
+bay,Persistence,60,168,Equal-tail joint,2600,2594,7,7,0
+bay,Persistence,60,169,Equal-tail joint,2600,2217,34,33,1
+bay,Persistence,60,170,Equal-tail joint,2600,2149,67,64,3
+bay,Persistence,60,171,Equal-tail joint,2600,2161,42,39,3
+bay,Persistence,60,172,Equal-tail joint,2600,2187,54,51,3
+bay,Persistence,60,173,Equal-tail joint,2600,2195,30,26,4
+bay,Persistence,60,174,Equal-tail joint,2600,2586,6,6,0
+bay,Persistence,60,175,Equal-tail joint,2600,2598,0,0,0
+bay,Persistence,60,176,Equal-tail joint,2600,2242,35,29,6
+bay,Persistence,60,177,Equal-tail joint,2600,2176,25,25,0
+bay,Persistence,60,178,Equal-tail joint,2600,2162,59,55,4
+bay,Persistence,60,179,Equal-tail joint,2600,2218,68,64,4
+bay,Persistence,60,180,Equal-tail joint,2600,2351,9,7,2

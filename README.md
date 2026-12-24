@@ -1,49 +1,34 @@
-# When Residual Consistency Is Not Enough
-**Localized Decision Audits for Traffic Forecasts under Model Discrepancy** — research code and reproducibility companion (R04).
+# Traffic decision audit — R05
 
-[Interactive research explorer](https://shaikhamalkawi-ux.github.io/traffic-decision-audit/) · [Source benchmarks](https://github.com/lehaifeng/T-GCN)
+**Research-review draft (25 December 2026), not submitted or published.** The published IEEE Access Residual Verification Cards paper remains a separate study: https://doi.org/10.1109/ACCESS.2026.3742656. R05 extends, rather than replaces, R04 and the frozen journal research.
 
-The experiment distinguishes a numerical residual bound relative to a declared graph reference from a historically calibrated observational model-discrepancy budget. It compares seven decision rules on held-out Shenzhen, Los-loop and PeMSD7(M) speed data across four forecasters and three horizons.
+[Interactive research application](https://shaikhamalkawi-ux.github.io/traffic-decision-audit/) · [R04 frozen commit](https://github.com/shaikhamalkawi-ux/traffic-decision-audit/commit/0d38dc1959b6a32965c5e249e4835643256e7d89)
+
+## Scientific contribution
+A positive graph reference gives an exact signed defect propagation identity and a sharp local box bound. Numerical consistency and observational discrepancy are different. The signed reference interval supports the original predicted label only if all admissible observations agree. R05 proves that a label-preserving action-specific one-sided endpoint guard is maximal under the declared directional constraint. Empirical one-sided radii at q are no greater than the symmetric q radius, so the signed symmetric release set is nested in the action-specific set. Each one-sided calibration constraint covers at least q historically, but joint empirical coverage is only bounded by max(0,2q-1). Equal-tail calibration at (1+q)/2 per tail targets the same nominal joint fraction as the symmetric baseline. These are conditional arithmetic/historical calibration results, **not predictions, conformal coverage or future road-safety guarantees.**
+
+## Actual R05 results
+Four measured-speed benchmarks from three releases: Shenzhen, Los-loop (T-GCN); PeMSD7(M) (STGCN); and new PEMS-BAY (DCRNN), 325 stations, 180 complete days, 108/36/36 chronological split. PEMS-BAY's 52,116 rows are from January–June 2017; March 12 has 276 rows and is excluded by the complete-day rule. Fixed 3-hour origins, four forecast families, three horizons. Source graph is derived from coordinate proximity; not actual physical connectivity.
+
+- Total 2,091,552 attempted, 2,068,520 eligible field queries; PEMS-BAY adds 1,123,200 eligible.
+- Zero-defect graph reference makes 29,925 incorrect threshold decisions at threshold .70.
+- At q=.90, threshold .70, action-specific adds 167,434 decisions without losing any signed symmetric releases; 1,647,817 releases satisfying the realized relevant one-sided condition are correct; 34,412 wrong decisions occur outside the condition. Across 37,233,360 dependent query/settings combinations, zero nesting and conditional-correctness failures; 2,000 endpoint checks; all 36 prior signed R04 groups reproduced.
+- PEMS-BAY neural: signed symmetric 259,848 releases / 2,580 wrong (92.54% / 0.99%); action-specific 267,565 / 3,657 (95.29% / 1.37%); equal-tail joint 260,225 / 2,633 (92.67% / 1.01%). More release does not guarantee lower empirical risk. Wrong CLEAR and ALERT are separated.
+- Historical quantiles are not predictive coverage; origins, zones and horizons are dependent. Additional geographic benchmark is not independent third-party replication.
 
 ## Reproduce
+Use Python 3.12 with requirements.txt. Download the official upstream datasets; their existing terms apply. The public repository contains aggregate evidence and original research code, not raw third-party datasets or individual query records. Use source manifests to validate all bytes. For PEMS-BAY download the exact HDF5 file from the official DCRNN folder in r05_bay_source_manifest.json to R05_data/pems-bay.h5. Run:
 
-Use Python 3.12 and the pinned requirements.
+1. python src/fetch_field_data.py
+2. python src/run_field_experiment.py
+3. python src/compare_exact_and_verify.py
+4. python src/fetch_pems.py
+5. python src/run_pems_external.py
+6. python src/verify_directional.py
+7. python src/verify_bay_source.py
+8. python src/run_bay_r05.py
+9. python src/audit_r05.py
+10. python src/build_app_data.py
+11. node tests/test_app.js
 
-```sh
-python -m venv .venv
-# Activate .venv in your operating system.
-python -m pip install -r requirements.txt
-python src/fetch_field_data.py
-python src/run_field_experiment.py
-python src/compare_exact_and_verify.py
-python src/fetch_pems.py
-python src/run_pems_external.py
-python src/verify_directional.py
-python src/run_experiment.py
-python src/audit_card.py
-python src/build_app_data.py
-node tests/test_app.js
-```
-
-Open `docs/index.html` locally to use the static application. It uses only the exported aggregate metrics, not live traffic APIs. The tests verify aggregate cells, filter selections, primary manuscript counts, and abstention-rule boundaries. Scripts regenerate query-level outputs and model parameters locally. This public snapshot holds the executed aggregate evidence, configuration, verification outputs, and checksums, not the original third-party source CSVs, query-level field records, or numerical model parameter archives. The original data are obtained from `source_data_manifest.json` and `pems_source_manifest.json`. PeMSD7 excludes cross-day transitions and resets at day boundaries; its 44 weekdays are split 24/10/10. Geographic overlap with Los-loop may exist; independent sensor identity is not established.
-
-## Evidence and limitations
-
-- 968,352 attempted field queries, 945,320 eligible targets; overlapping zones and times are not independent trials.
-- Observed error rates and coverage must be read together; they are not future reliability guarantees.
-- At the primary setting, a zero-defect graph reference has 21,569 wrong observed labels across three benchmarks. The local+budget rule for the neural forecast yields 4,525 releases / 57 wrong in Shenzhen and 18,760 / 39 in Los-loop.
-- Actual sensor records contain source preprocessing limitations, including upstream Los-loop interpolation and Shenzhen zero coding. The app is for research exploration, not operational use.
-- The signed guard preserves the original forecast label only when the entire reference-centered interval supports it. At the primary setting it adds 36,958 releases versus the symmetric exact-difference rule; 583,703 within-budget releases have zero wrong labels. Across 17,015,760 dependent query/threshold/quantile combinations the numerical release nesting and conditional implication have no violations. Empirical risk can increase: on PeMSD7 neural risk is 1.44% signed versus 0.84% local (coverage 80.16% vs 76.29%).
-- The nonlinear synthetic control is separate from measured-speed validation.
-
-## Citation and upstream attribution
-
-Use the repository's **Cite this repository** information for the software. The manuscript is a research draft; no conference acceptance or publication is claimed. The earlier, distinct RVC journal article is [Residual Verification Cards](https://doi.org/10.1109/ACCESS.2026.3742656), with its own [frozen repository snapshot](https://github.com/shaikhamalkawi-ux/residual-verification-cards/commit/17b40bbe268219f03e010cbed4583b4878dd204e).
-
-T-GCN benchmark source: L. Zhao et al., “T-GCN: A Temporal Graph Convolutional Network for Traffic Prediction,” IEEE Transactions on Intelligent Transportation Systems, 21(9), 3848–3858, DOI: [10.1109/TITS.2019.2935152](https://doi.org/10.1109/TITS.2019.2935152).
-
-STGCN source: B. Yu, H. Yin, Z. Zhu, IJCAI 2018, [DOI 10.24963/ijcai.2018/505](https://doi.org/10.24963/ijcai.2018/505). [Pinned upstream source](https://github.com/VeritasYin/STGCN_IJCAI-18/tree/26308e61a5c61609577c31f39bd432f1768ceacc/dataset).
-
-## Licensing
-
-CC0-1.0 applies to the original research software and original application code only. Third-party materials and source benchmarks retain their upstream terms; no blanket redistribution right is asserted. No raw third-party data are redistributed here.
+The R04 synthetic control can be rerun with python src/run_experiment.py; python src/audit_card.py. Static app works offline through docs/index.html. The app tests all 6,336 aggregate cells and 1,152 filter combinations, paper counts, boundaries and direction-specific accounting. It is not connected to live traffic systems. Code: CC0-1.0 for original materials only; upstream rights are unchanged.

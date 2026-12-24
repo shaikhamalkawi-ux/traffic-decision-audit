@@ -1,0 +1,67 @@
+{
+  "source": "PEMS-BAY official DCRNN",
+  "shape": [
+    52116,
+    325
+  ],
+  "time_first": "2017-01-01 00:00:00",
+  "time_last": "2017-06-30 23:55:00",
+  "complete_days": 180,
+  "excluded": [
+    {
+      "date": "2017-03-12",
+      "rows": 276
+    }
+  ],
+  "split_days": [
+    108,
+    36,
+    36
+  ],
+  "train_dates": [
+    "2017-01-01",
+    "2017-04-19"
+  ],
+  "cal_dates": [
+    "2017-04-20",
+    "2017-05-25"
+  ],
+  "test_dates": [
+    "2017-05-26",
+    "2017-06-30"
+  ],
+  "retained_nodes": 325,
+  "edges": 806,
+  "zone_size": [
+    5,
+    5.0,
+    11
+  ],
+  "source_sha256": "65d69fb0a2323dba9867179eb7af47c8b814186bc459ff0a4937d21614153c8f",
+  "locations_git_blob": "b3e2471001f719e805ed4bae8d5d5e6262a1006a",
+  "locations_sha256": "276ee01059610774d4e59572507f7e32eaac21f1f5882fcd9e3d7d426a4b7a6c",
+  "reference_training_targets": 10038600,
+  "neural_training_targets": 90000,
+  "neural_iterations": 56,
+  "alpha": 0.9587588958028066,
+  "beta": 0.007840313468069092,
+  "calibration": {
+    "origins": 288,
+    "attempted": 1123200,
+    "eligible": 1123200,
+    "identity_max_gap": 1.3825746103535153e-15,
+    "max_bound_violation": 1.1362438767648086e-15,
+    "max_triangle_violation": 5.342948306008566e-16
+  },
+  "test": {
+    "origins": 288,
+    "attempted": 1123200,
+    "eligible": 1123200,
+    "identity_max_gap": 1.3409412469300719e-15,
+    "max_bound_violation": 6.800116025829084e-16,
+    "max_triangle_violation": 6.661338147750939e-16
+  },
+  "zero_defect_reference_wrong": 8356,
+  "graph": "four nearest coordinate stations per row, symmetric union; geographic proximity, not road connectivity",
+  "stride_minutes": 180
+}

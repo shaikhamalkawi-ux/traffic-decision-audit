@@ -3,3 +3,6 @@ scikit-learn==1.8.0
 matplotlib==3.10.8
 scipy==1.17.0
 pandas==2.2.3
+
+h5py==3.16.0
+pyarrow==25.0.1
