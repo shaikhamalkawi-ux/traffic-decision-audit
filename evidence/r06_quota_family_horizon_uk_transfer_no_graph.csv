@@ -1,0 +1,577 @@
+source,model,horizon,mode,target,rule,eligible,released,held,wrong,false_clear,false_alert,cost,coverage,risk,miss_per_1000_eligible,cost_per_1000_eligible
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.5,Action-specific,1122,416,706,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.5,Cost minimax,1122,416,706,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.5,Direct empirical,1122,416,706,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.5,Equal-tail joint,1122,416,706,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.5,Forecast margin,1122,416,706,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.5,Signed symmetric,1122,416,706,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.7,Action-specific,1122,575,547,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.7,Cost minimax,1122,575,547,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.7,Direct empirical,1122,575,547,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.7,Equal-tail joint,1122,575,547,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.7,Forecast margin,1122,575,547,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.7,Signed symmetric,1122,575,547,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.9,Action-specific,1122,765,357,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.9,Cost minimax,1122,765,357,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.9,Direct empirical,1122,765,357,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.9,Equal-tail joint,1122,765,357,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.9,Forecast margin,1122,765,357,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.9,Signed symmetric,1122,765,357,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.95,Action-specific,1122,830,292,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.95,Cost minimax,1122,830,292,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.95,Direct empirical,1122,830,292,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.95,Equal-tail joint,1122,833,289,3,0,3,3,0.7424242424242424,0.003601440576230492,0.0,2.6737967914438503
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.95,Forecast margin,1122,830,292,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,calibrated_target,0.95,Signed symmetric,1122,830,292,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,matched_day,0.5,Action-specific,1122,561,561,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,matched_day,0.5,Cost minimax,1122,561,561,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,matched_day,0.5,Direct empirical,1122,561,561,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,matched_day,0.5,Equal-tail joint,1122,561,561,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,matched_day,0.5,Forecast margin,1122,561,561,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,matched_day,0.5,Signed symmetric,1122,561,561,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,15,matched_day,0.7,Action-specific,1122,780,342,11,8,3,43,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Graph reference,15,matched_day,0.7,Cost minimax,1122,780,342,11,8,3,43,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Graph reference,15,matched_day,0.7,Direct empirical,1122,780,342,11,8,3,43,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Graph reference,15,matched_day,0.7,Equal-tail joint,1122,780,342,11,8,3,43,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Graph reference,15,matched_day,0.7,Forecast margin,1122,780,342,11,8,3,43,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Graph reference,15,matched_day,0.7,Signed symmetric,1122,780,342,11,8,3,43,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Graph reference,15,matched_day,0.9,Action-specific,1122,1000,122,28,16,12,92,0.8912655971479501,0.028,14.260249554367201,81.99643493761141
+uk_transfer_no_graph,Graph reference,15,matched_day,0.9,Cost minimax,1122,1000,122,28,15,13,88,0.8912655971479501,0.028,13.368983957219251,78.43137254901961
+uk_transfer_no_graph,Graph reference,15,matched_day,0.9,Direct empirical,1122,1000,122,28,16,12,92,0.8912655971479501,0.028,14.260249554367201,81.99643493761141
+uk_transfer_no_graph,Graph reference,15,matched_day,0.9,Equal-tail joint,1122,1000,122,28,16,12,92,0.8912655971479501,0.028,14.260249554367201,81.99643493761141
+uk_transfer_no_graph,Graph reference,15,matched_day,0.9,Forecast margin,1122,1000,122,28,16,12,92,0.8912655971479501,0.028,14.260249554367201,81.99643493761141
+uk_transfer_no_graph,Graph reference,15,matched_day,0.9,Signed symmetric,1122,1000,122,28,16,12,92,0.8912655971479501,0.028,14.260249554367201,81.99643493761141
+uk_transfer_no_graph,Graph reference,15,matched_day,0.95,Action-specific,1122,1060,62,41,23,18,133,0.9447415329768271,0.038679245283018866,20.499108734402853,118.53832442067736
+uk_transfer_no_graph,Graph reference,15,matched_day,0.95,Cost minimax,1122,1060,62,40,21,19,124,0.9447415329768271,0.03773584905660377,18.71657754010695,110.51693404634581
+uk_transfer_no_graph,Graph reference,15,matched_day,0.95,Direct empirical,1122,1060,62,41,23,18,133,0.9447415329768271,0.038679245283018866,20.499108734402853,118.53832442067736
+uk_transfer_no_graph,Graph reference,15,matched_day,0.95,Equal-tail joint,1122,1060,62,41,23,18,133,0.9447415329768271,0.038679245283018866,20.499108734402853,118.53832442067736
+uk_transfer_no_graph,Graph reference,15,matched_day,0.95,Forecast margin,1122,1060,62,41,23,18,133,0.9447415329768271,0.038679245283018866,20.499108734402853,118.53832442067736
+uk_transfer_no_graph,Graph reference,15,matched_day,0.95,Signed symmetric,1122,1060,62,41,23,18,133,0.9447415329768271,0.038679245283018866,20.499108734402853,118.53832442067736
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.5,Action-specific,1115,412,703,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.5,Cost minimax,1115,412,703,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.5,Direct empirical,1115,412,703,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.5,Equal-tail joint,1115,412,703,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.5,Forecast margin,1115,412,703,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.5,Signed symmetric,1115,412,703,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.7,Action-specific,1115,600,515,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.7,Cost minimax,1115,600,515,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.7,Direct empirical,1115,600,515,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.7,Equal-tail joint,1115,600,515,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.7,Forecast margin,1115,600,515,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.7,Signed symmetric,1115,600,515,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.9,Action-specific,1115,756,359,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.9,Cost minimax,1115,756,359,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.9,Direct empirical,1115,756,359,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.9,Equal-tail joint,1115,756,359,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.9,Forecast margin,1115,756,359,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.9,Signed symmetric,1115,756,359,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.95,Action-specific,1115,827,288,2,2,0,10,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.95,Cost minimax,1115,827,288,2,2,0,10,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.95,Direct empirical,1115,827,288,2,2,0,10,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.95,Equal-tail joint,1115,827,288,2,2,0,10,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.95,Forecast margin,1115,827,288,2,2,0,10,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Graph reference,30,calibrated_target,0.95,Signed symmetric,1115,827,288,2,2,0,10,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Graph reference,30,matched_day,0.5,Action-specific,1115,557,558,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,matched_day,0.5,Cost minimax,1115,557,558,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,matched_day,0.5,Direct empirical,1115,557,558,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,matched_day,0.5,Equal-tail joint,1115,557,558,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,matched_day,0.5,Forecast margin,1115,557,558,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,matched_day,0.5,Signed symmetric,1115,557,558,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Graph reference,30,matched_day,0.7,Action-specific,1115,775,340,10,10,0,50,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Graph reference,30,matched_day,0.7,Cost minimax,1115,775,340,10,10,0,50,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Graph reference,30,matched_day,0.7,Direct empirical,1115,775,340,10,10,0,50,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Graph reference,30,matched_day,0.7,Equal-tail joint,1115,775,340,10,10,0,50,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Graph reference,30,matched_day,0.7,Forecast margin,1115,775,340,10,10,0,50,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Graph reference,30,matched_day,0.7,Signed symmetric,1115,775,340,10,10,0,50,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Graph reference,30,matched_day,0.9,Action-specific,1115,994,121,36,29,7,152,0.8914798206278027,0.03621730382293763,26.00896860986547,136.32286995515696
+uk_transfer_no_graph,Graph reference,30,matched_day,0.9,Cost minimax,1115,994,121,36,29,7,152,0.8914798206278027,0.03621730382293763,26.00896860986547,136.32286995515696
+uk_transfer_no_graph,Graph reference,30,matched_day,0.9,Direct empirical,1115,994,121,34,27,7,142,0.8914798206278027,0.03420523138832998,24.2152466367713,127.3542600896861
+uk_transfer_no_graph,Graph reference,30,matched_day,0.9,Equal-tail joint,1115,994,121,34,27,7,142,0.8914798206278027,0.03420523138832998,24.2152466367713,127.3542600896861
+uk_transfer_no_graph,Graph reference,30,matched_day,0.9,Forecast margin,1115,994,121,34,27,7,142,0.8914798206278027,0.03420523138832998,24.2152466367713,127.3542600896861
+uk_transfer_no_graph,Graph reference,30,matched_day,0.9,Signed symmetric,1115,994,121,34,27,7,142,0.8914798206278027,0.03420523138832998,24.2152466367713,127.3542600896861
+uk_transfer_no_graph,Graph reference,30,matched_day,0.95,Action-specific,1115,1053,62,54,37,17,202,0.9443946188340807,0.05128205128205128,33.18385650224215,181.1659192825112
+uk_transfer_no_graph,Graph reference,30,matched_day,0.95,Cost minimax,1115,1053,62,52,35,17,192,0.9443946188340807,0.04938271604938271,31.390134529147982,172.19730941704037
+uk_transfer_no_graph,Graph reference,30,matched_day,0.95,Direct empirical,1115,1053,62,52,35,17,192,0.9443946188340807,0.04938271604938271,31.390134529147982,172.19730941704037
+uk_transfer_no_graph,Graph reference,30,matched_day,0.95,Equal-tail joint,1115,1053,62,50,33,17,182,0.9443946188340807,0.04748338081671415,29.59641255605381,163.22869955156952
+uk_transfer_no_graph,Graph reference,30,matched_day,0.95,Forecast margin,1115,1053,62,52,35,17,192,0.9443946188340807,0.04938271604938271,31.390134529147982,172.19730941704037
+uk_transfer_no_graph,Graph reference,30,matched_day,0.95,Signed symmetric,1115,1053,62,52,35,17,192,0.9443946188340807,0.04938271604938271,31.390134529147982,172.19730941704037
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.5,Action-specific,1115,496,619,12,12,0,60,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.5,Cost minimax,1115,496,619,12,12,0,60,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.5,Direct empirical,1115,496,619,12,12,0,60,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.5,Equal-tail joint,1115,496,619,12,12,0,60,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.5,Forecast margin,1115,496,619,12,12,0,60,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.5,Signed symmetric,1115,496,619,12,12,0,60,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.7,Action-specific,1115,637,478,14,14,0,70,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.7,Cost minimax,1115,637,478,14,14,0,70,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.7,Direct empirical,1115,637,478,14,14,0,70,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.7,Equal-tail joint,1115,637,478,14,14,0,70,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.7,Forecast margin,1115,637,478,14,14,0,70,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.7,Signed symmetric,1115,637,478,14,14,0,70,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.9,Action-specific,1115,785,330,19,19,0,95,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.9,Cost minimax,1115,785,330,19,19,0,95,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.9,Direct empirical,1115,785,330,19,19,0,95,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.9,Equal-tail joint,1115,785,330,19,19,0,95,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.9,Forecast margin,1115,785,330,19,19,0,95,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.9,Signed symmetric,1115,785,330,19,19,0,95,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.95,Action-specific,1115,871,244,35,35,0,175,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.95,Cost minimax,1115,871,244,35,35,0,175,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.95,Direct empirical,1115,871,244,35,35,0,175,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.95,Equal-tail joint,1115,871,244,35,35,0,175,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.95,Forecast margin,1115,871,244,35,35,0,175,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Graph reference,60,calibrated_target,0.95,Signed symmetric,1115,871,244,35,35,0,175,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Graph reference,60,matched_day,0.5,Action-specific,1115,557,558,12,12,0,60,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,matched_day,0.5,Cost minimax,1115,557,558,12,12,0,60,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,matched_day,0.5,Direct empirical,1115,557,558,12,12,0,60,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,matched_day,0.5,Equal-tail joint,1115,557,558,12,12,0,60,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,matched_day,0.5,Forecast margin,1115,557,558,12,12,0,60,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,matched_day,0.5,Signed symmetric,1115,557,558,12,12,0,60,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Graph reference,60,matched_day,0.7,Action-specific,1115,775,340,33,33,0,165,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,Graph reference,60,matched_day,0.7,Cost minimax,1115,775,340,33,33,0,165,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,Graph reference,60,matched_day,0.7,Direct empirical,1115,775,340,33,33,0,165,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,Graph reference,60,matched_day,0.7,Equal-tail joint,1115,775,340,33,33,0,165,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,Graph reference,60,matched_day,0.7,Forecast margin,1115,775,340,33,33,0,165,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,Graph reference,60,matched_day,0.7,Signed symmetric,1115,775,340,33,33,0,165,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,Graph reference,60,matched_day,0.9,Action-specific,1115,994,121,75,69,6,351,0.8914798206278027,0.07545271629778671,61.88340807174888,314.7982062780269
+uk_transfer_no_graph,Graph reference,60,matched_day,0.9,Cost minimax,1115,994,121,75,69,6,351,0.8914798206278027,0.07545271629778671,61.88340807174888,314.7982062780269
+uk_transfer_no_graph,Graph reference,60,matched_day,0.9,Direct empirical,1115,994,121,75,69,6,351,0.8914798206278027,0.07545271629778671,61.88340807174888,314.7982062780269
+uk_transfer_no_graph,Graph reference,60,matched_day,0.9,Equal-tail joint,1115,994,121,75,69,6,351,0.8914798206278027,0.07545271629778671,61.88340807174888,314.7982062780269
+uk_transfer_no_graph,Graph reference,60,matched_day,0.9,Forecast margin,1115,994,121,75,69,6,351,0.8914798206278027,0.07545271629778671,61.88340807174888,314.7982062780269
+uk_transfer_no_graph,Graph reference,60,matched_day,0.9,Signed symmetric,1115,994,121,75,69,6,351,0.8914798206278027,0.07545271629778671,61.88340807174888,314.7982062780269
+uk_transfer_no_graph,Graph reference,60,matched_day,0.95,Action-specific,1115,1053,62,97,91,6,461,0.9443946188340807,0.09211775878442545,81.61434977578476,413.4529147982063
+uk_transfer_no_graph,Graph reference,60,matched_day,0.95,Cost minimax,1115,1053,62,97,91,6,461,0.9443946188340807,0.09211775878442545,81.61434977578476,413.4529147982063
+uk_transfer_no_graph,Graph reference,60,matched_day,0.95,Direct empirical,1115,1053,62,97,91,6,461,0.9443946188340807,0.09211775878442545,81.61434977578476,413.4529147982063
+uk_transfer_no_graph,Graph reference,60,matched_day,0.95,Equal-tail joint,1115,1053,62,97,91,6,461,0.9443946188340807,0.09211775878442545,81.61434977578476,413.4529147982063
+uk_transfer_no_graph,Graph reference,60,matched_day,0.95,Forecast margin,1115,1053,62,97,91,6,461,0.9443946188340807,0.09211775878442545,81.61434977578476,413.4529147982063
+uk_transfer_no_graph,Graph reference,60,matched_day,0.95,Signed symmetric,1115,1053,62,97,91,6,461,0.9443946188340807,0.09211775878442545,81.61434977578476,413.4529147982063
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.5,Action-specific,5610,2080,3530,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.5,Cost minimax,5610,2080,3530,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.5,Direct empirical,5610,1626,3984,3,0,3,3,0.2898395721925134,0.0018450184501845018,0.0,0.5347593582887701
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.5,Equal-tail joint,5610,2080,3530,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.5,Forecast margin,5610,1626,3984,3,0,3,3,0.2898395721925134,0.0018450184501845018,0.0,0.5347593582887701
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.5,Signed symmetric,5610,2080,3530,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.7,Action-specific,5610,2875,2735,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.7,Cost minimax,5610,2875,2735,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.7,Direct empirical,5610,2368,3242,6,0,6,6,0.4221033868092692,0.002533783783783784,0.0,1.0695187165775402
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.7,Equal-tail joint,5610,2875,2735,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.7,Forecast margin,5610,2368,3242,6,0,6,6,0.4221033868092692,0.002533783783783784,0.0,1.0695187165775402
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.7,Signed symmetric,5610,2875,2735,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.9,Action-specific,5610,3825,1785,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.9,Cost minimax,5610,3825,1785,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.9,Direct empirical,5610,3579,2031,6,0,6,6,0.6379679144385026,0.0016764459346186086,0.0,1.0695187165775402
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.9,Equal-tail joint,5610,3825,1785,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.9,Forecast margin,5610,3579,2031,6,0,6,6,0.6379679144385026,0.0016764459346186086,0.0,1.0695187165775402
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.9,Signed symmetric,5610,3825,1785,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.95,Action-specific,5610,4150,1460,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.95,Cost minimax,5610,4150,1460,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.95,Direct empirical,5610,4191,1419,12,0,12,12,0.7470588235294118,0.002863278453829635,0.0,2.1390374331550803
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.95,Equal-tail joint,5610,4165,1445,15,0,15,15,0.7424242424242424,0.003601440576230492,0.0,2.6737967914438503
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.95,Forecast margin,5610,4191,1419,12,0,12,12,0.7470588235294118,0.002863278453829635,0.0,2.1390374331550803
+uk_transfer_no_graph,Histogram GBDT,15,calibrated_target,0.95,Signed symmetric,5610,4150,1460,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.5,Action-specific,5610,2805,2805,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.5,Cost minimax,5610,2805,2805,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.5,Direct empirical,5610,2805,2805,6,0,6,6,0.5,0.0021390374331550803,0.0,1.0695187165775402
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.5,Equal-tail joint,5610,2805,2805,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.5,Forecast margin,5610,2805,2805,6,0,6,6,0.5,0.0021390374331550803,0.0,1.0695187165775402
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.5,Signed symmetric,5610,2805,2805,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.7,Action-specific,5610,3900,1710,55,40,15,215,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.7,Cost minimax,5610,3900,1710,55,40,15,215,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.7,Direct empirical,5610,3900,1710,35,20,15,115,0.6951871657754011,0.008974358974358974,3.5650623885918002,20.499108734402853
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.7,Equal-tail joint,5610,3900,1710,55,40,15,215,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.7,Forecast margin,5610,3900,1710,35,20,15,115,0.6951871657754011,0.008974358974358974,3.5650623885918002,20.499108734402853
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.7,Signed symmetric,5610,3900,1710,55,40,15,215,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.9,Action-specific,5610,5000,610,140,80,60,460,0.8912655971479501,0.028,14.260249554367201,81.99643493761141
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.9,Cost minimax,5610,5000,610,140,75,65,440,0.8912655971479501,0.028,13.368983957219251,78.43137254901961
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.9,Direct empirical,5610,5000,610,108,44,64,284,0.8912655971479501,0.0216,7.8431372549019605,50.623885918003566
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.9,Equal-tail joint,5610,5000,610,140,80,60,460,0.8912655971479501,0.028,14.260249554367201,81.99643493761141
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.9,Forecast margin,5610,5000,610,108,44,64,284,0.8912655971479501,0.0216,7.8431372549019605,50.623885918003566
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.9,Signed symmetric,5610,5000,610,140,80,60,460,0.8912655971479501,0.028,14.260249554367201,81.99643493761141
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.95,Action-specific,5610,5300,310,197,107,90,625,0.9447415329768271,0.03716981132075472,19.073083778966133,111.40819964349376
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.95,Cost minimax,5610,5300,310,194,99,95,590,0.9447415329768271,0.03660377358490566,17.647058823529413,105.16934046345811
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.95,Direct empirical,5610,5300,310,162,74,88,458,0.9447415329768271,0.030566037735849056,13.190730837789662,81.63992869875223
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.95,Equal-tail joint,5610,5300,310,197,107,90,625,0.9447415329768271,0.03716981132075472,19.073083778966133,111.40819964349376
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.95,Forecast margin,5610,5300,310,162,74,88,458,0.9447415329768271,0.030566037735849056,13.190730837789662,81.63992869875223
+uk_transfer_no_graph,Histogram GBDT,15,matched_day,0.95,Signed symmetric,5610,5300,310,197,107,90,625,0.9447415329768271,0.03716981132075472,19.073083778966133,111.40819964349376
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.5,Action-specific,5575,2060,3515,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.5,Cost minimax,5575,2060,3515,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.5,Direct empirical,5575,1714,3861,0,0,0,0,0.3074439461883408,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.5,Equal-tail joint,5575,2060,3515,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.5,Forecast margin,5575,1714,3861,0,0,0,0,0.3074439461883408,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.5,Signed symmetric,5575,2060,3515,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.7,Action-specific,5575,3000,2575,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.7,Cost minimax,5575,3000,2575,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.7,Direct empirical,5575,2517,3058,0,0,0,0,0.4514798206278027,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.7,Equal-tail joint,5575,3000,2575,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.7,Forecast margin,5575,2517,3058,0,0,0,0,0.4514798206278027,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.7,Signed symmetric,5575,3000,2575,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.9,Action-specific,5575,3780,1795,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.9,Cost minimax,5575,3780,1795,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.9,Direct empirical,5575,3412,2163,0,0,0,0,0.612017937219731,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.9,Equal-tail joint,5575,3780,1795,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.9,Forecast margin,5575,3412,2163,0,0,0,0,0.612017937219731,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.9,Signed symmetric,5575,3780,1795,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.95,Action-specific,5575,4135,1440,10,10,0,50,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.95,Cost minimax,5575,4135,1440,10,10,0,50,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.95,Direct empirical,5575,3793,1782,0,0,0,0,0.6803587443946189,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.95,Equal-tail joint,5575,4135,1440,10,10,0,50,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.95,Forecast margin,5575,3793,1782,0,0,0,0,0.6803587443946189,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,calibrated_target,0.95,Signed symmetric,5575,4135,1440,10,10,0,50,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.5,Action-specific,5575,2785,2790,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.5,Cost minimax,5575,2785,2790,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.5,Direct empirical,5575,2785,2790,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.5,Equal-tail joint,5575,2785,2790,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.5,Forecast margin,5575,2785,2790,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.5,Signed symmetric,5575,2785,2790,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.7,Action-specific,5575,3875,1700,50,50,0,250,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.7,Cost minimax,5575,3875,1700,50,50,0,250,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.7,Direct empirical,5575,3875,1700,10,10,0,50,0.695067264573991,0.0025806451612903226,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.7,Equal-tail joint,5575,3875,1700,50,50,0,250,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.7,Forecast margin,5575,3875,1700,10,10,0,50,0.695067264573991,0.0025806451612903226,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.7,Signed symmetric,5575,3875,1700,50,50,0,250,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.9,Action-specific,5575,4970,605,180,141,39,744,0.8914798206278027,0.03621730382293763,25.291479820627803,133.45291479820628
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.9,Cost minimax,5575,4970,605,180,138,42,732,0.8914798206278027,0.03621730382293763,24.753363228699552,131.30044843049328
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.9,Direct empirical,5575,4970,605,174,125,49,674,0.8914798206278027,0.03501006036217304,22.42152466367713,120.89686098654708
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.9,Equal-tail joint,5575,4970,605,176,137,39,724,0.8914798206278027,0.035412474849094565,24.573991031390136,129.86547085201795
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.9,Forecast margin,5575,4970,605,174,125,49,674,0.8914798206278027,0.03501006036217304,22.42152466367713,120.89686098654708
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.9,Signed symmetric,5575,4970,605,176,137,39,724,0.8914798206278027,0.035412474849094565,24.573991031390136,129.86547085201795
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.95,Action-specific,5575,5265,310,239,168,71,911,0.9443946188340807,0.04539411206077873,30.134529147982065,163.4080717488789
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.95,Cost minimax,5575,5265,310,241,162,79,889,0.9443946188340807,0.04577397910731244,29.05829596412556,159.46188340807174
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.95,Direct empirical,5575,5265,310,226,156,70,850,0.9443946188340807,0.04292497625830959,27.982062780269057,152.46636771300447
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.95,Equal-tail joint,5575,5265,310,235,164,71,891,0.9443946188340807,0.0446343779677113,29.417040358744394,159.82062780269058
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.95,Forecast margin,5575,5265,310,226,156,70,850,0.9443946188340807,0.04292497625830959,27.982062780269057,152.46636771300447
+uk_transfer_no_graph,Histogram GBDT,30,matched_day,0.95,Signed symmetric,5575,5265,310,235,164,71,891,0.9443946188340807,0.0446343779677113,29.417040358744394,159.82062780269058
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.5,Action-specific,5575,2480,3095,60,60,0,300,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.5,Cost minimax,5575,2480,3095,60,60,0,300,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.5,Direct empirical,5575,1936,3639,15,15,0,75,0.3472645739910314,0.007747933884297521,2.690582959641256,13.452914798206278
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.5,Equal-tail joint,5575,2480,3095,60,60,0,300,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.5,Forecast margin,5575,1936,3639,15,15,0,75,0.3472645739910314,0.007747933884297521,2.690582959641256,13.452914798206278
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.5,Signed symmetric,5575,2480,3095,60,60,0,300,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.7,Action-specific,5575,3185,2390,70,70,0,350,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.7,Cost minimax,5575,3185,2390,70,70,0,350,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.7,Direct empirical,5575,2504,3071,35,35,0,175,0.4491479820627803,0.013977635782747603,6.278026905829597,31.390134529147982
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.7,Equal-tail joint,5575,3185,2390,70,70,0,350,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.7,Forecast margin,5575,2504,3071,35,35,0,175,0.4491479820627803,0.013977635782747603,6.278026905829597,31.390134529147982
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.7,Signed symmetric,5575,3185,2390,70,70,0,350,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.9,Action-specific,5575,3923,1652,95,95,0,475,0.703677130044843,0.024216161101198064,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.9,Cost minimax,5575,3923,1652,95,95,0,475,0.703677130044843,0.024216161101198064,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.9,Direct empirical,5575,3467,2108,62,62,0,310,0.6218834080717489,0.017882895875396595,11.121076233183857,55.60538116591928
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.9,Equal-tail joint,5575,3923,1652,95,95,0,475,0.703677130044843,0.024216161101198064,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.9,Forecast margin,5575,3467,2108,62,62,0,310,0.6218834080717489,0.017882895875396595,11.121076233183857,55.60538116591928
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.9,Signed symmetric,5575,3923,1652,95,95,0,475,0.703677130044843,0.024216161101198064,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.95,Action-specific,5575,4353,1222,175,175,0,875,0.7808071748878924,0.04020215943027797,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.95,Cost minimax,5575,4353,1222,175,175,0,875,0.7808071748878924,0.04020215943027797,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.95,Direct empirical,5575,4097,1478,85,85,0,425,0.7348878923766816,0.02074688796680498,15.246636771300448,76.23318385650224
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.95,Equal-tail joint,5575,4353,1222,175,175,0,875,0.7808071748878924,0.04020215943027797,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.95,Forecast margin,5575,4097,1478,85,85,0,425,0.7348878923766816,0.02074688796680498,15.246636771300448,76.23318385650224
+uk_transfer_no_graph,Histogram GBDT,60,calibrated_target,0.95,Signed symmetric,5575,4353,1222,175,175,0,875,0.7808071748878924,0.04020215943027797,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.5,Action-specific,5575,2785,2790,60,60,0,300,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.5,Cost minimax,5575,2785,2790,60,60,0,300,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.5,Direct empirical,5575,2785,2790,49,49,0,245,0.49955156950672647,0.017594254937163375,8.789237668161435,43.946188340807176
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.5,Equal-tail joint,5575,2785,2790,60,60,0,300,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.5,Forecast margin,5575,2785,2790,49,49,0,245,0.49955156950672647,0.017594254937163375,8.789237668161435,43.946188340807176
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.5,Signed symmetric,5575,2785,2790,60,60,0,300,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.7,Action-specific,5575,3875,1700,149,149,0,745,0.695067264573991,0.03845161290322581,26.72645739910314,133.6322869955157
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.7,Cost minimax,5575,3875,1700,149,149,0,745,0.695067264573991,0.03845161290322581,26.72645739910314,133.6322869955157
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.7,Direct empirical,5575,3875,1700,71,71,0,355,0.695067264573991,0.01832258064516129,12.73542600896861,63.67713004484305
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.7,Equal-tail joint,5575,3875,1700,149,149,0,745,0.695067264573991,0.03845161290322581,26.72645739910314,133.6322869955157
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.7,Forecast margin,5575,3875,1700,71,71,0,355,0.695067264573991,0.01832258064516129,12.73542600896861,63.67713004484305
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.7,Signed symmetric,5575,3875,1700,149,149,0,745,0.695067264573991,0.03845161290322581,26.72645739910314,133.6322869955157
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.9,Action-specific,5575,4970,605,260,260,0,1300,0.8914798206278027,0.052313883299798795,46.63677130044843,233.18385650224215
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.9,Cost minimax,5575,4970,605,270,260,10,1310,0.8914798206278027,0.05432595573440644,46.63677130044843,234.97757847533632
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.9,Direct empirical,5575,4970,605,160,152,8,768,0.8914798206278027,0.03219315895372234,27.26457399103139,137.7578475336323
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.9,Equal-tail joint,5575,4970,605,260,260,0,1300,0.8914798206278027,0.052313883299798795,46.63677130044843,233.18385650224215
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.9,Forecast margin,5575,4970,605,160,152,8,768,0.8914798206278027,0.03219315895372234,27.26457399103139,137.7578475336323
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.9,Signed symmetric,5575,4970,605,260,260,0,1300,0.8914798206278027,0.052313883299798795,46.63677130044843,233.18385650224215
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.95,Action-specific,5575,5265,310,276,274,2,1372,0.9443946188340807,0.05242165242165242,49.14798206278027,246.09865470852017
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.95,Cost minimax,5575,5265,310,287,274,13,1383,0.9443946188340807,0.054510921177587844,49.14798206278027,248.07174887892376
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.95,Direct empirical,5575,5265,310,225,215,10,1085,0.9443946188340807,0.042735042735042736,38.56502242152467,194.61883408071748
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.95,Equal-tail joint,5575,5265,310,276,274,2,1372,0.9443946188340807,0.05242165242165242,49.14798206278027,246.09865470852017
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.95,Forecast margin,5575,5265,310,225,215,10,1085,0.9443946188340807,0.042735042735042736,38.56502242152467,194.61883408071748
+uk_transfer_no_graph,Histogram GBDT,60,matched_day,0.95,Signed symmetric,5575,5265,310,276,274,2,1372,0.9443946188340807,0.05242165242165242,49.14798206278027,246.09865470852017
+uk_transfer_no_graph,MLP,15,calibrated_target,0.5,Action-specific,5610,2080,3530,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.5,Cost minimax,5610,2080,3530,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.5,Direct empirical,5610,2325,3285,0,0,0,0,0.4144385026737968,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.5,Equal-tail joint,5610,2080,3530,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.5,Forecast margin,5610,2325,3285,0,0,0,0,0.4144385026737968,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.5,Signed symmetric,5610,2080,3530,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.7,Action-specific,5610,2875,2735,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.7,Cost minimax,5610,2875,2735,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.7,Direct empirical,5610,3160,2450,0,0,0,0,0.5632798573975044,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.7,Equal-tail joint,5610,2875,2735,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.7,Forecast margin,5610,3160,2450,0,0,0,0,0.5632798573975044,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.7,Signed symmetric,5610,2875,2735,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.9,Action-specific,5610,3825,1785,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.9,Cost minimax,5610,3825,1785,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.9,Direct empirical,5610,4040,1570,7,4,3,23,0.7201426024955436,0.0017326732673267327,0.7130124777183601,4.09982174688057
+uk_transfer_no_graph,MLP,15,calibrated_target,0.9,Equal-tail joint,5610,3825,1785,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.9,Forecast margin,5610,4040,1570,7,4,3,23,0.7201426024955436,0.0017326732673267327,0.7130124777183601,4.09982174688057
+uk_transfer_no_graph,MLP,15,calibrated_target,0.9,Signed symmetric,5610,3825,1785,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.95,Action-specific,5610,4150,1460,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.95,Cost minimax,5610,4150,1460,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,calibrated_target,0.95,Direct empirical,5610,4394,1216,14,8,6,46,0.7832442067736185,0.0031861629494765588,1.4260249554367201,8.19964349376114
+uk_transfer_no_graph,MLP,15,calibrated_target,0.95,Equal-tail joint,5610,4165,1445,15,0,15,15,0.7424242424242424,0.003601440576230492,0.0,2.6737967914438503
+uk_transfer_no_graph,MLP,15,calibrated_target,0.95,Forecast margin,5610,4394,1216,14,8,6,46,0.7832442067736185,0.0031861629494765588,1.4260249554367201,8.19964349376114
+uk_transfer_no_graph,MLP,15,calibrated_target,0.95,Signed symmetric,5610,4150,1460,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,matched_day,0.5,Action-specific,5610,2805,2805,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,matched_day,0.5,Cost minimax,5610,2805,2805,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,matched_day,0.5,Direct empirical,5610,2805,2805,4,4,0,20,0.5,0.00142602495543672,0.7130124777183601,3.5650623885918002
+uk_transfer_no_graph,MLP,15,matched_day,0.5,Equal-tail joint,5610,2805,2805,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,matched_day,0.5,Forecast margin,5610,2805,2805,4,4,0,20,0.5,0.00142602495543672,0.7130124777183601,3.5650623885918002
+uk_transfer_no_graph,MLP,15,matched_day,0.5,Signed symmetric,5610,2805,2805,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,15,matched_day,0.7,Action-specific,5610,3900,1710,55,40,15,215,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,MLP,15,matched_day,0.7,Cost minimax,5610,3900,1710,55,40,15,215,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,MLP,15,matched_day,0.7,Direct empirical,5610,3900,1710,32,27,5,140,0.6951871657754011,0.008205128205128205,4.81283422459893,24.955436720142604
+uk_transfer_no_graph,MLP,15,matched_day,0.7,Equal-tail joint,5610,3900,1710,55,40,15,215,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,MLP,15,matched_day,0.7,Forecast margin,5610,3900,1710,32,27,5,140,0.6951871657754011,0.008205128205128205,4.81283422459893,24.955436720142604
+uk_transfer_no_graph,MLP,15,matched_day,0.7,Signed symmetric,5610,3900,1710,55,40,15,215,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,MLP,15,matched_day,0.9,Action-specific,5610,5000,610,137,79,58,453,0.8912655971479501,0.0274,14.081996434937611,80.74866310160428
+uk_transfer_no_graph,MLP,15,matched_day,0.9,Cost minimax,5610,5000,610,137,75,62,437,0.8912655971479501,0.0274,13.368983957219251,77.89661319073083
+uk_transfer_no_graph,MLP,15,matched_day,0.9,Direct empirical,5610,5000,610,125,66,59,389,0.8912655971479501,0.025,11.764705882352942,69.34046345811052
+uk_transfer_no_graph,MLP,15,matched_day,0.9,Equal-tail joint,5610,5000,610,137,79,58,453,0.8912655971479501,0.0274,14.081996434937611,80.74866310160428
+uk_transfer_no_graph,MLP,15,matched_day,0.9,Forecast margin,5610,5000,610,125,66,59,389,0.8912655971479501,0.025,11.764705882352942,69.34046345811052
+uk_transfer_no_graph,MLP,15,matched_day,0.9,Signed symmetric,5610,5000,610,137,79,58,453,0.8912655971479501,0.0274,14.081996434937611,80.74866310160428
+uk_transfer_no_graph,MLP,15,matched_day,0.95,Action-specific,5610,5300,310,195,107,88,623,0.9447415329768271,0.03679245283018868,19.073083778966133,111.05169340463458
+uk_transfer_no_graph,MLP,15,matched_day,0.95,Cost minimax,5610,5300,310,192,100,92,592,0.9447415329768271,0.036226415094339624,17.825311942959,105.5258467023173
+uk_transfer_no_graph,MLP,15,matched_day,0.95,Direct empirical,5610,5300,310,166,89,77,522,0.9447415329768271,0.03132075471698113,15.864527629233512,93.04812834224599
+uk_transfer_no_graph,MLP,15,matched_day,0.95,Equal-tail joint,5610,5300,310,195,107,88,623,0.9447415329768271,0.03679245283018868,19.073083778966133,111.05169340463458
+uk_transfer_no_graph,MLP,15,matched_day,0.95,Forecast margin,5610,5300,310,166,89,77,522,0.9447415329768271,0.03132075471698113,15.864527629233512,93.04812834224599
+uk_transfer_no_graph,MLP,15,matched_day,0.95,Signed symmetric,5610,5300,310,195,107,88,623,0.9447415329768271,0.03679245283018868,19.073083778966133,111.05169340463458
+uk_transfer_no_graph,MLP,30,calibrated_target,0.5,Action-specific,5575,2060,3515,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.5,Cost minimax,5575,2060,3515,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.5,Direct empirical,5575,2728,2847,0,0,0,0,0.48932735426008966,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.5,Equal-tail joint,5575,2060,3515,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.5,Forecast margin,5575,2728,2847,0,0,0,0,0.48932735426008966,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.5,Signed symmetric,5575,2060,3515,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.7,Action-specific,5575,3000,2575,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.7,Cost minimax,5575,3000,2575,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.7,Direct empirical,5575,3453,2122,2,2,0,10,0.6193721973094171,0.0005792064871126556,0.35874439461883406,1.7937219730941705
+uk_transfer_no_graph,MLP,30,calibrated_target,0.7,Equal-tail joint,5575,3000,2575,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.7,Forecast margin,5575,3453,2122,2,2,0,10,0.6193721973094171,0.0005792064871126556,0.35874439461883406,1.7937219730941705
+uk_transfer_no_graph,MLP,30,calibrated_target,0.7,Signed symmetric,5575,3000,2575,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.9,Action-specific,5575,3780,1795,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.9,Cost minimax,5575,3780,1795,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.9,Direct empirical,5575,4171,1404,20,20,0,100,0.7481614349775785,0.004795013186286262,3.587443946188341,17.937219730941703
+uk_transfer_no_graph,MLP,30,calibrated_target,0.9,Equal-tail joint,5575,3780,1795,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.9,Forecast margin,5575,4171,1404,20,20,0,100,0.7481614349775785,0.004795013186286262,3.587443946188341,17.937219730941703
+uk_transfer_no_graph,MLP,30,calibrated_target,0.9,Signed symmetric,5575,3780,1795,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,calibrated_target,0.95,Action-specific,5575,4135,1440,10,10,0,50,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,MLP,30,calibrated_target,0.95,Cost minimax,5575,4135,1440,10,10,0,50,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,MLP,30,calibrated_target,0.95,Direct empirical,5575,4451,1124,35,35,0,175,0.7983856502242153,0.007863401482812851,6.278026905829597,31.390134529147982
+uk_transfer_no_graph,MLP,30,calibrated_target,0.95,Equal-tail joint,5575,4135,1440,10,10,0,50,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,MLP,30,calibrated_target,0.95,Forecast margin,5575,4451,1124,35,35,0,175,0.7983856502242153,0.007863401482812851,6.278026905829597,31.390134529147982
+uk_transfer_no_graph,MLP,30,calibrated_target,0.95,Signed symmetric,5575,4135,1440,10,10,0,50,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,MLP,30,matched_day,0.5,Action-specific,5575,2785,2790,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,matched_day,0.5,Cost minimax,5575,2785,2790,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,matched_day,0.5,Direct empirical,5575,2785,2790,4,4,0,20,0.49955156950672647,0.001436265709156194,0.7174887892376681,3.587443946188341
+uk_transfer_no_graph,MLP,30,matched_day,0.5,Equal-tail joint,5575,2785,2790,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,matched_day,0.5,Forecast margin,5575,2785,2790,4,4,0,20,0.49955156950672647,0.001436265709156194,0.7174887892376681,3.587443946188341
+uk_transfer_no_graph,MLP,30,matched_day,0.5,Signed symmetric,5575,2785,2790,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,MLP,30,matched_day,0.7,Action-specific,5575,3875,1700,50,50,0,250,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,MLP,30,matched_day,0.7,Cost minimax,5575,3875,1700,50,50,0,250,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,MLP,30,matched_day,0.7,Direct empirical,5575,3875,1700,43,43,0,215,0.695067264573991,0.011096774193548388,7.713004484304933,38.56502242152467
+uk_transfer_no_graph,MLP,30,matched_day,0.7,Equal-tail joint,5575,3875,1700,50,50,0,250,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,MLP,30,matched_day,0.7,Forecast margin,5575,3875,1700,43,43,0,215,0.695067264573991,0.011096774193548388,7.713004484304933,38.56502242152467
+uk_transfer_no_graph,MLP,30,matched_day,0.7,Signed symmetric,5575,3875,1700,50,50,0,250,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,MLP,30,matched_day,0.9,Action-specific,5575,4970,605,179,146,33,763,0.8914798206278027,0.03601609657947686,26.18834080717489,136.8609865470852
+uk_transfer_no_graph,MLP,30,matched_day,0.9,Cost minimax,5575,4970,605,180,143,37,752,0.8914798206278027,0.03621730382293763,25.650224215246638,134.8878923766816
+uk_transfer_no_graph,MLP,30,matched_day,0.9,Direct empirical,5575,4970,605,177,135,42,717,0.8914798206278027,0.03561368209255533,24.2152466367713,128.60986547085201
+uk_transfer_no_graph,MLP,30,matched_day,0.9,Equal-tail joint,5575,4970,605,173,140,33,733,0.8914798206278027,0.03480885311871228,25.112107623318387,131.4798206278027
+uk_transfer_no_graph,MLP,30,matched_day,0.9,Forecast margin,5575,4970,605,177,135,42,717,0.8914798206278027,0.03561368209255533,24.2152466367713,128.60986547085201
+uk_transfer_no_graph,MLP,30,matched_day,0.9,Signed symmetric,5575,4970,605,173,140,33,733,0.8914798206278027,0.03480885311871228,25.112107623318387,131.4798206278027
+uk_transfer_no_graph,MLP,30,matched_day,0.95,Action-specific,5575,5265,310,262,187,75,1010,0.9443946188340807,0.04976258309591643,33.54260089686099,181.1659192825112
+uk_transfer_no_graph,MLP,30,matched_day,0.95,Cost minimax,5575,5265,310,263,180,83,983,0.9443946188340807,0.04995251661918328,32.28699551569507,176.32286995515696
+uk_transfer_no_graph,MLP,30,matched_day,0.95,Direct empirical,5575,5265,310,249,176,73,953,0.9443946188340807,0.0472934472934473,31.569506726457398,170.94170403587444
+uk_transfer_no_graph,MLP,30,matched_day,0.95,Equal-tail joint,5575,5265,310,256,181,75,980,0.9443946188340807,0.048622981956315287,32.46636771300449,175.7847533632287
+uk_transfer_no_graph,MLP,30,matched_day,0.95,Forecast margin,5575,5265,310,249,176,73,953,0.9443946188340807,0.0472934472934473,31.569506726457398,170.94170403587444
+uk_transfer_no_graph,MLP,30,matched_day,0.95,Signed symmetric,5575,5265,310,256,181,75,980,0.9443946188340807,0.048622981956315287,32.46636771300449,175.7847533632287
+uk_transfer_no_graph,MLP,60,calibrated_target,0.5,Action-specific,5575,2480,3095,60,60,0,300,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,MLP,60,calibrated_target,0.5,Cost minimax,5575,2480,3095,60,60,0,300,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,MLP,60,calibrated_target,0.5,Direct empirical,5575,3074,2501,66,66,0,330,0.551390134529148,0.02147039687703318,11.838565022421525,59.19282511210762
+uk_transfer_no_graph,MLP,60,calibrated_target,0.5,Equal-tail joint,5575,2480,3095,60,60,0,300,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,MLP,60,calibrated_target,0.5,Forecast margin,5575,3074,2501,66,66,0,330,0.551390134529148,0.02147039687703318,11.838565022421525,59.19282511210762
+uk_transfer_no_graph,MLP,60,calibrated_target,0.5,Signed symmetric,5575,2480,3095,60,60,0,300,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,MLP,60,calibrated_target,0.7,Action-specific,5575,3185,2390,70,70,0,350,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,MLP,60,calibrated_target,0.7,Cost minimax,5575,3185,2390,70,70,0,350,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,MLP,60,calibrated_target,0.7,Direct empirical,5575,3939,1636,97,97,0,485,0.7065470852017938,0.024625539477024627,17.39910313901345,86.99551569506727
+uk_transfer_no_graph,MLP,60,calibrated_target,0.7,Equal-tail joint,5575,3185,2390,70,70,0,350,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,MLP,60,calibrated_target,0.7,Forecast margin,5575,3939,1636,97,97,0,485,0.7065470852017938,0.024625539477024627,17.39910313901345,86.99551569506727
+uk_transfer_no_graph,MLP,60,calibrated_target,0.7,Signed symmetric,5575,3185,2390,70,70,0,350,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,MLP,60,calibrated_target,0.9,Action-specific,5575,3925,1650,95,95,0,475,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,MLP,60,calibrated_target,0.9,Cost minimax,5575,3925,1650,95,95,0,475,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,MLP,60,calibrated_target,0.9,Direct empirical,5575,4532,1043,128,128,0,640,0.812914798206278,0.02824360105913504,22.95964125560538,114.79820627802691
+uk_transfer_no_graph,MLP,60,calibrated_target,0.9,Equal-tail joint,5575,3925,1650,95,95,0,475,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,MLP,60,calibrated_target,0.9,Forecast margin,5575,4532,1043,128,128,0,640,0.812914798206278,0.02824360105913504,22.95964125560538,114.79820627802691
+uk_transfer_no_graph,MLP,60,calibrated_target,0.9,Signed symmetric,5575,3925,1650,95,95,0,475,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,MLP,60,calibrated_target,0.95,Action-specific,5575,4355,1220,175,175,0,875,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,MLP,60,calibrated_target,0.95,Cost minimax,5575,4355,1220,175,175,0,875,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,MLP,60,calibrated_target,0.95,Direct empirical,5575,4784,791,181,181,0,905,0.8581165919282511,0.03783444816053512,32.46636771300449,162.33183856502242
+uk_transfer_no_graph,MLP,60,calibrated_target,0.95,Equal-tail joint,5575,4355,1220,175,175,0,875,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,MLP,60,calibrated_target,0.95,Forecast margin,5575,4784,791,181,181,0,905,0.8581165919282511,0.03783444816053512,32.46636771300449,162.33183856502242
+uk_transfer_no_graph,MLP,60,calibrated_target,0.95,Signed symmetric,5575,4355,1220,175,175,0,875,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,MLP,60,matched_day,0.5,Action-specific,5575,2785,2790,60,60,0,300,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,MLP,60,matched_day,0.5,Cost minimax,5575,2785,2790,60,60,0,300,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,MLP,60,matched_day,0.5,Direct empirical,5575,2785,2790,67,67,0,335,0.49955156950672647,0.02405745062836625,12.01793721973094,60.08968609865471
+uk_transfer_no_graph,MLP,60,matched_day,0.5,Equal-tail joint,5575,2785,2790,60,60,0,300,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,MLP,60,matched_day,0.5,Forecast margin,5575,2785,2790,67,67,0,335,0.49955156950672647,0.02405745062836625,12.01793721973094,60.08968609865471
+uk_transfer_no_graph,MLP,60,matched_day,0.5,Signed symmetric,5575,2785,2790,60,60,0,300,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,MLP,60,matched_day,0.7,Action-specific,5575,3875,1700,165,165,0,825,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,MLP,60,matched_day,0.7,Cost minimax,5575,3875,1700,165,165,0,825,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,MLP,60,matched_day,0.7,Direct empirical,5575,3875,1700,127,127,0,635,0.695067264573991,0.0327741935483871,22.780269058295964,113.90134529147981
+uk_transfer_no_graph,MLP,60,matched_day,0.7,Equal-tail joint,5575,3875,1700,165,165,0,825,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,MLP,60,matched_day,0.7,Forecast margin,5575,3875,1700,127,127,0,635,0.695067264573991,0.0327741935483871,22.780269058295964,113.90134529147981
+uk_transfer_no_graph,MLP,60,matched_day,0.7,Signed symmetric,5575,3875,1700,165,165,0,825,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,MLP,60,matched_day,0.9,Action-specific,5575,4970,605,349,343,6,1721,0.8914798206278027,0.07022132796780683,61.52466367713004,308.69955156950675
+uk_transfer_no_graph,MLP,60,matched_day,0.9,Cost minimax,5575,4970,605,349,343,6,1721,0.8914798206278027,0.07022132796780683,61.52466367713004,308.69955156950675
+uk_transfer_no_graph,MLP,60,matched_day,0.9,Direct empirical,5575,4970,605,292,286,6,1436,0.8914798206278027,0.05875251509054326,51.300448430493276,257.57847533632287
+uk_transfer_no_graph,MLP,60,matched_day,0.9,Equal-tail joint,5575,4970,605,349,343,6,1721,0.8914798206278027,0.07022132796780683,61.52466367713004,308.69955156950675
+uk_transfer_no_graph,MLP,60,matched_day,0.9,Forecast margin,5575,4970,605,292,286,6,1436,0.8914798206278027,0.05875251509054326,51.300448430493276,257.57847533632287
+uk_transfer_no_graph,MLP,60,matched_day,0.9,Signed symmetric,5575,4970,605,349,343,6,1721,0.8914798206278027,0.07022132796780683,61.52466367713004,308.69955156950675
+uk_transfer_no_graph,MLP,60,matched_day,0.95,Action-specific,5575,5265,310,455,449,6,2251,0.9443946188340807,0.08641975308641975,80.53811659192826,403.76681614349775
+uk_transfer_no_graph,MLP,60,matched_day,0.95,Cost minimax,5575,5265,310,454,448,6,2246,0.9443946188340807,0.0862298195631529,80.35874439461884,402.86995515695065
+uk_transfer_no_graph,MLP,60,matched_day,0.95,Direct empirical,5575,5265,310,415,409,6,2051,0.9443946188340807,0.0788224121557455,73.36322869955157,367.89237668161434
+uk_transfer_no_graph,MLP,60,matched_day,0.95,Equal-tail joint,5575,5265,310,454,448,6,2246,0.9443946188340807,0.0862298195631529,80.35874439461884,402.86995515695065
+uk_transfer_no_graph,MLP,60,matched_day,0.95,Forecast margin,5575,5265,310,415,409,6,2051,0.9443946188340807,0.0788224121557455,73.36322869955157,367.89237668161434
+uk_transfer_no_graph,MLP,60,matched_day,0.95,Signed symmetric,5575,5265,310,455,449,6,2251,0.9443946188340807,0.08641975308641975,80.53811659192826,403.76681614349775
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.5,Action-specific,1122,416,706,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.5,Cost minimax,1122,416,706,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.5,Direct empirical,1122,399,723,3,0,3,3,0.35561497326203206,0.007518796992481203,0.0,2.6737967914438503
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.5,Equal-tail joint,1122,416,706,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.5,Forecast margin,1122,399,723,3,0,3,3,0.35561497326203206,0.007518796992481203,0.0,2.6737967914438503
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.5,Signed symmetric,1122,416,706,0,0,0,0,0.37076648841354726,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.7,Action-specific,1122,575,547,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.7,Cost minimax,1122,575,547,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.7,Direct empirical,1122,561,561,3,0,3,3,0.5,0.0053475935828877,0.0,2.6737967914438503
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.7,Equal-tail joint,1122,575,547,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.7,Forecast margin,1122,561,561,3,0,3,3,0.5,0.0053475935828877,0.0,2.6737967914438503
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.7,Signed symmetric,1122,575,547,0,0,0,0,0.5124777183600713,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.9,Action-specific,1122,765,357,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.9,Cost minimax,1122,765,357,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.9,Direct empirical,1122,779,343,3,0,3,3,0.6942959001782532,0.0038510911424903724,0.0,2.6737967914438503
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.9,Equal-tail joint,1122,765,357,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.9,Forecast margin,1122,779,343,3,0,3,3,0.6942959001782532,0.0038510911424903724,0.0,2.6737967914438503
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.9,Signed symmetric,1122,765,357,0,0,0,0,0.6818181818181818,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.95,Action-specific,1122,830,292,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.95,Cost minimax,1122,830,292,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.95,Direct empirical,1122,844,278,3,0,3,3,0.7522281639928698,0.0035545023696682463,0.0,2.6737967914438503
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.95,Equal-tail joint,1122,833,289,3,0,3,3,0.7424242424242424,0.003601440576230492,0.0,2.6737967914438503
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.95,Forecast margin,1122,844,278,3,0,3,3,0.7522281639928698,0.0035545023696682463,0.0,2.6737967914438503
+uk_transfer_no_graph,Persistence,15,calibrated_target,0.95,Signed symmetric,1122,830,292,0,0,0,0,0.7397504456327986,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,matched_day,0.5,Action-specific,1122,561,561,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,matched_day,0.5,Cost minimax,1122,561,561,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,matched_day,0.5,Direct empirical,1122,561,561,3,0,3,3,0.5,0.0053475935828877,0.0,2.6737967914438503
+uk_transfer_no_graph,Persistence,15,matched_day,0.5,Equal-tail joint,1122,561,561,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,matched_day,0.5,Forecast margin,1122,561,561,3,0,3,3,0.5,0.0053475935828877,0.0,2.6737967914438503
+uk_transfer_no_graph,Persistence,15,matched_day,0.5,Signed symmetric,1122,561,561,0,0,0,0,0.5,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,15,matched_day,0.7,Action-specific,1122,780,342,11,8,3,43,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Persistence,15,matched_day,0.7,Cost minimax,1122,780,342,11,8,3,43,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Persistence,15,matched_day,0.7,Direct empirical,1122,780,342,9,6,3,33,0.6951871657754011,0.011538461538461539,5.347593582887701,29.41176470588235
+uk_transfer_no_graph,Persistence,15,matched_day,0.7,Equal-tail joint,1122,780,342,11,8,3,43,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Persistence,15,matched_day,0.7,Forecast margin,1122,780,342,9,6,3,33,0.6951871657754011,0.011538461538461539,5.347593582887701,29.41176470588235
+uk_transfer_no_graph,Persistence,15,matched_day,0.7,Signed symmetric,1122,780,342,11,8,3,43,0.6951871657754011,0.014102564102564103,7.1301247771836005,38.32442067736186
+uk_transfer_no_graph,Persistence,15,matched_day,0.9,Action-specific,1122,1000,122,28,15,13,88,0.8912655971479501,0.028,13.368983957219251,78.43137254901961
+uk_transfer_no_graph,Persistence,15,matched_day,0.9,Cost minimax,1122,1000,122,28,15,13,88,0.8912655971479501,0.028,13.368983957219251,78.43137254901961
+uk_transfer_no_graph,Persistence,15,matched_day,0.9,Direct empirical,1122,1000,122,31,13,18,83,0.8912655971479501,0.031,11.58645276292335,73.97504456327985
+uk_transfer_no_graph,Persistence,15,matched_day,0.9,Equal-tail joint,1122,1000,122,28,15,13,88,0.8912655971479501,0.028,13.368983957219251,78.43137254901961
+uk_transfer_no_graph,Persistence,15,matched_day,0.9,Forecast margin,1122,1000,122,31,13,18,83,0.8912655971479501,0.031,11.58645276292335,73.97504456327985
+uk_transfer_no_graph,Persistence,15,matched_day,0.9,Signed symmetric,1122,1000,122,28,15,13,88,0.8912655971479501,0.028,13.368983957219251,78.43137254901961
+uk_transfer_no_graph,Persistence,15,matched_day,0.95,Action-specific,1122,1060,62,40,21,19,124,0.9447415329768271,0.03773584905660377,18.71657754010695,110.51693404634581
+uk_transfer_no_graph,Persistence,15,matched_day,0.95,Cost minimax,1122,1060,62,40,21,19,124,0.9447415329768271,0.03773584905660377,18.71657754010695,110.51693404634581
+uk_transfer_no_graph,Persistence,15,matched_day,0.95,Direct empirical,1122,1060,62,38,17,21,106,0.9447415329768271,0.035849056603773584,15.151515151515152,94.4741532976827
+uk_transfer_no_graph,Persistence,15,matched_day,0.95,Equal-tail joint,1122,1060,62,40,21,19,124,0.9447415329768271,0.03773584905660377,18.71657754010695,110.51693404634581
+uk_transfer_no_graph,Persistence,15,matched_day,0.95,Forecast margin,1122,1060,62,38,17,21,106,0.9447415329768271,0.035849056603773584,15.151515151515152,94.4741532976827
+uk_transfer_no_graph,Persistence,15,matched_day,0.95,Signed symmetric,1122,1060,62,40,21,19,124,0.9447415329768271,0.03773584905660377,18.71657754010695,110.51693404634581
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.5,Action-specific,1115,412,703,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.5,Cost minimax,1115,412,703,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.5,Direct empirical,1115,394,721,3,0,3,3,0.35336322869955156,0.007614213197969543,0.0,2.690582959641256
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.5,Equal-tail joint,1115,412,703,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.5,Forecast margin,1115,394,721,3,0,3,3,0.35336322869955156,0.007614213197969543,0.0,2.690582959641256
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.5,Signed symmetric,1115,412,703,0,0,0,0,0.3695067264573991,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.7,Action-specific,1115,600,515,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.7,Cost minimax,1115,600,515,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.7,Direct empirical,1115,554,561,3,0,3,3,0.4968609865470852,0.005415162454873646,0.0,2.690582959641256
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.7,Equal-tail joint,1115,600,515,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.7,Forecast margin,1115,554,561,3,0,3,3,0.4968609865470852,0.005415162454873646,0.0,2.690582959641256
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.7,Signed symmetric,1115,600,515,0,0,0,0,0.5381165919282511,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.9,Action-specific,1115,756,359,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.9,Cost minimax,1115,756,359,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.9,Direct empirical,1115,752,363,3,0,3,3,0.6744394618834081,0.003989361702127659,0.0,2.690582959641256
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.9,Equal-tail joint,1115,756,359,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.9,Forecast margin,1115,752,363,3,0,3,3,0.6744394618834081,0.003989361702127659,0.0,2.690582959641256
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.9,Signed symmetric,1115,756,359,0,0,0,0,0.6780269058295965,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.95,Action-specific,1115,827,288,2,2,0,10,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.95,Cost minimax,1115,827,288,2,2,0,10,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.95,Direct empirical,1115,823,292,5,2,3,13,0.7381165919282511,0.006075334143377886,1.7937219730941705,11.659192825112108
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.95,Equal-tail joint,1115,827,288,2,2,0,10,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.95,Forecast margin,1115,823,292,5,2,3,13,0.7381165919282511,0.006075334143377886,1.7937219730941705,11.659192825112108
+uk_transfer_no_graph,Persistence,30,calibrated_target,0.95,Signed symmetric,1115,827,288,2,2,0,10,0.7417040358744394,0.0024183796856106408,1.7937219730941705,8.968609865470851
+uk_transfer_no_graph,Persistence,30,matched_day,0.5,Action-specific,1115,557,558,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,matched_day,0.5,Cost minimax,1115,557,558,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,matched_day,0.5,Direct empirical,1115,557,558,3,0,3,3,0.49955156950672647,0.005385996409335727,0.0,2.690582959641256
+uk_transfer_no_graph,Persistence,30,matched_day,0.5,Equal-tail joint,1115,557,558,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,matched_day,0.5,Forecast margin,1115,557,558,3,0,3,3,0.49955156950672647,0.005385996409335727,0.0,2.690582959641256
+uk_transfer_no_graph,Persistence,30,matched_day,0.5,Signed symmetric,1115,557,558,0,0,0,0,0.49955156950672647,0.0,0.0,0.0
+uk_transfer_no_graph,Persistence,30,matched_day,0.7,Action-specific,1115,775,340,10,10,0,50,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Persistence,30,matched_day,0.7,Cost minimax,1115,775,340,10,10,0,50,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Persistence,30,matched_day,0.7,Direct empirical,1115,775,340,12,8,4,44,0.695067264573991,0.015483870967741935,7.174887892376682,39.46188340807175
+uk_transfer_no_graph,Persistence,30,matched_day,0.7,Equal-tail joint,1115,775,340,10,10,0,50,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Persistence,30,matched_day,0.7,Forecast margin,1115,775,340,12,8,4,44,0.695067264573991,0.015483870967741935,7.174887892376682,39.46188340807175
+uk_transfer_no_graph,Persistence,30,matched_day,0.7,Signed symmetric,1115,775,340,10,10,0,50,0.695067264573991,0.012903225806451613,8.968609865470851,44.84304932735426
+uk_transfer_no_graph,Persistence,30,matched_day,0.9,Action-specific,1115,994,121,38,25,13,138,0.8914798206278027,0.03822937625754527,22.42152466367713,123.76681614349776
+uk_transfer_no_graph,Persistence,30,matched_day,0.9,Cost minimax,1115,994,121,38,25,13,138,0.8914798206278027,0.03822937625754527,22.42152466367713,123.76681614349776
+uk_transfer_no_graph,Persistence,30,matched_day,0.9,Direct empirical,1115,994,121,44,21,23,128,0.8914798206278027,0.04426559356136821,18.83408071748879,114.79820627802691
+uk_transfer_no_graph,Persistence,30,matched_day,0.9,Equal-tail joint,1115,994,121,38,25,13,138,0.8914798206278027,0.03822937625754527,22.42152466367713,123.76681614349776
+uk_transfer_no_graph,Persistence,30,matched_day,0.9,Forecast margin,1115,994,121,44,21,23,128,0.8914798206278027,0.04426559356136821,18.83408071748879,114.79820627802691
+uk_transfer_no_graph,Persistence,30,matched_day,0.9,Signed symmetric,1115,994,121,38,25,13,138,0.8914798206278027,0.03822937625754527,22.42152466367713,123.76681614349776
+uk_transfer_no_graph,Persistence,30,matched_day,0.95,Action-specific,1115,1053,62,57,30,27,177,0.9443946188340807,0.05413105413105413,26.905829596412556,158.7443946188341
+uk_transfer_no_graph,Persistence,30,matched_day,0.95,Cost minimax,1115,1053,62,57,30,27,177,0.9443946188340807,0.05413105413105413,26.905829596412556,158.7443946188341
+uk_transfer_no_graph,Persistence,30,matched_day,0.95,Direct empirical,1115,1053,62,59,26,33,163,0.9443946188340807,0.0560303893637227,23.318385650224215,146.18834080717488
+uk_transfer_no_graph,Persistence,30,matched_day,0.95,Equal-tail joint,1115,1053,62,57,30,27,177,0.9443946188340807,0.05413105413105413,26.905829596412556,158.7443946188341
+uk_transfer_no_graph,Persistence,30,matched_day,0.95,Forecast margin,1115,1053,62,59,26,33,163,0.9443946188340807,0.0560303893637227,23.318385650224215,146.18834080717488
+uk_transfer_no_graph,Persistence,30,matched_day,0.95,Signed symmetric,1115,1053,62,57,30,27,177,0.9443946188340807,0.05413105413105413,26.905829596412556,158.7443946188341
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.5,Action-specific,1115,496,619,12,12,0,60,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.5,Cost minimax,1115,496,619,12,12,0,60,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.5,Direct empirical,1115,418,697,16,10,6,56,0.37488789237668163,0.03827751196172249,8.968609865470851,50.224215246636774
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.5,Equal-tail joint,1115,496,619,12,12,0,60,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.5,Forecast margin,1115,418,697,16,10,6,56,0.37488789237668163,0.03827751196172249,8.968609865470851,50.224215246636774
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.5,Signed symmetric,1115,496,619,12,12,0,60,0.44484304932735425,0.024193548387096774,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.7,Action-specific,1115,637,478,14,14,0,70,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.7,Cost minimax,1115,637,478,14,14,0,70,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.7,Direct empirical,1115,575,540,20,14,6,76,0.515695067264574,0.034782608695652174,12.556053811659194,68.16143497757848
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.7,Equal-tail joint,1115,637,478,14,14,0,70,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.7,Forecast margin,1115,575,540,20,14,6,76,0.515695067264574,0.034782608695652174,12.556053811659194,68.16143497757848
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.7,Signed symmetric,1115,637,478,14,14,0,70,0.5713004484304933,0.02197802197802198,12.556053811659194,62.780269058295964
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.9,Action-specific,1115,785,330,19,19,0,95,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.9,Cost minimax,1115,785,330,19,19,0,95,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.9,Direct empirical,1115,789,326,29,23,6,121,0.7076233183856502,0.036755386565272496,20.62780269058296,108.5201793721973
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.9,Equal-tail joint,1115,785,330,19,19,0,95,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.9,Forecast margin,1115,789,326,29,23,6,121,0.7076233183856502,0.036755386565272496,20.62780269058296,108.5201793721973
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.9,Signed symmetric,1115,785,330,19,19,0,95,0.7040358744394619,0.024203821656050957,17.04035874439462,85.20179372197309
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.95,Action-specific,1115,871,244,35,35,0,175,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.95,Cost minimax,1115,871,244,35,35,0,175,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.95,Direct empirical,1115,881,234,45,39,6,201,0.7901345291479821,0.0510783200908059,34.97757847533632,180.26905829596413
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.95,Equal-tail joint,1115,871,244,35,35,0,175,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.95,Forecast margin,1115,881,234,45,39,6,201,0.7901345291479821,0.0510783200908059,34.97757847533632,180.26905829596413
+uk_transfer_no_graph,Persistence,60,calibrated_target,0.95,Signed symmetric,1115,871,244,35,35,0,175,0.7811659192825112,0.040183696900114814,31.390134529147982,156.9506726457399
+uk_transfer_no_graph,Persistence,60,matched_day,0.5,Action-specific,1115,557,558,12,12,0,60,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Persistence,60,matched_day,0.5,Cost minimax,1115,557,558,12,12,0,60,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Persistence,60,matched_day,0.5,Direct empirical,1115,557,558,20,14,6,76,0.49955156950672647,0.03590664272890485,12.556053811659194,68.16143497757848
+uk_transfer_no_graph,Persistence,60,matched_day,0.5,Equal-tail joint,1115,557,558,12,12,0,60,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Persistence,60,matched_day,0.5,Forecast margin,1115,557,558,20,14,6,76,0.49955156950672647,0.03590664272890485,12.556053811659194,68.16143497757848
+uk_transfer_no_graph,Persistence,60,matched_day,0.5,Signed symmetric,1115,557,558,12,12,0,60,0.49955156950672647,0.02154398563734291,10.762331838565023,53.81165919282511
+uk_transfer_no_graph,Persistence,60,matched_day,0.7,Action-specific,1115,775,340,33,33,0,165,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,Persistence,60,matched_day,0.7,Cost minimax,1115,775,340,33,33,0,165,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,Persistence,60,matched_day,0.7,Direct empirical,1115,775,340,42,33,9,174,0.695067264573991,0.05419354838709677,29.59641255605381,156.05381165919283
+uk_transfer_no_graph,Persistence,60,matched_day,0.7,Equal-tail joint,1115,775,340,33,33,0,165,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,Persistence,60,matched_day,0.7,Forecast margin,1115,775,340,42,33,9,174,0.695067264573991,0.05419354838709677,29.59641255605381,156.05381165919283
+uk_transfer_no_graph,Persistence,60,matched_day,0.7,Signed symmetric,1115,775,340,33,33,0,165,0.695067264573991,0.04258064516129032,29.59641255605381,147.98206278026905
+uk_transfer_no_graph,Persistence,60,matched_day,0.9,Action-specific,1115,994,121,72,56,16,296,0.8914798206278027,0.07243460764587525,50.224215246636774,265.4708520179372
+uk_transfer_no_graph,Persistence,60,matched_day,0.9,Cost minimax,1115,994,121,72,56,16,296,0.8914798206278027,0.07243460764587525,50.224215246636774,265.4708520179372
+uk_transfer_no_graph,Persistence,60,matched_day,0.9,Direct empirical,1115,994,121,76,55,21,296,0.8914798206278027,0.07645875251509054,49.327354260089685,265.4708520179372
+uk_transfer_no_graph,Persistence,60,matched_day,0.9,Equal-tail joint,1115,994,121,72,56,16,296,0.8914798206278027,0.07243460764587525,50.224215246636774,265.4708520179372
+uk_transfer_no_graph,Persistence,60,matched_day,0.9,Forecast margin,1115,994,121,76,55,21,296,0.8914798206278027,0.07645875251509054,49.327354260089685,265.4708520179372
+uk_transfer_no_graph,Persistence,60,matched_day,0.9,Signed symmetric,1115,994,121,72,56,16,296,0.8914798206278027,0.07243460764587525,50.224215246636774,265.4708520179372
+uk_transfer_no_graph,Persistence,60,matched_day,0.95,Action-specific,1115,1053,62,86,63,23,338,0.9443946188340807,0.08167141500474834,56.502242152466366,303.1390134529148
+uk_transfer_no_graph,Persistence,60,matched_day,0.95,Cost minimax,1115,1053,62,86,63,23,338,0.9443946188340807,0.08167141500474834,56.502242152466366,303.1390134529148
+uk_transfer_no_graph,Persistence,60,matched_day,0.95,Direct empirical,1115,1053,62,86,59,27,322,0.9443946188340807,0.08167141500474834,52.91479820627803,288.78923766816143
+uk_transfer_no_graph,Persistence,60,matched_day,0.95,Equal-tail joint,1115,1053,62,86,63,23,338,0.9443946188340807,0.08167141500474834,56.502242152466366,303.1390134529148
+uk_transfer_no_graph,Persistence,60,matched_day,0.95,Forecast margin,1115,1053,62,86,59,27,322,0.9443946188340807,0.08167141500474834,52.91479820627803,288.78923766816143
+uk_transfer_no_graph,Persistence,60,matched_day,0.95,Signed symmetric,1115,1053,62,86,63,23,338,0.9443946188340807,0.08167141500474834,56.502242152466366,303.1390134529148

@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "uk": {
+      "queries": 180583,
+      "static_release_nesting_failures": 0,
+      "conditional_wrong": 0,
+      "matching_count_failures": 0,
+      "rolling_lookahead_failures": 0,
+      "groups": 936
+    },
+    "bay": {
+      "queries": 7275450,
+      "static_release_nesting_failures": 0,
+      "conditional_wrong": 0,
+      "matching_count_failures": 0,
+      "rolling_lookahead_failures": 0,
+      "groups": 1404
+    },
+    "nyc": {
+      "queries": 142519,
+      "static_release_nesting_failures": 0,
+      "conditional_wrong": 0,
+      "matching_count_failures": 0,
+      "rolling_lookahead_failures": 0,
+      "groups": 936
+    }
+  },
+  "rank_theorem_distinct_leave_one_out_checks": 11340,
+  "summary_cells": 585,
+  "equal_cells": 468,
+  "daily_cells": 16380,
+  "equal_daily_cells": 13104,
+  "block_days_horizons": 252,
+  "zero_conditional_wrong": true,
+  "matching_count_exact": true,
+  "q": 0.9,
+  "tau": 0.7,
+  "rolling_completed_days": 14,
+  "same_k_is_offline_not_operational": true
+}

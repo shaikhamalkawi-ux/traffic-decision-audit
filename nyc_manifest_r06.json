@@ -1,0 +1,308 @@
+{
+  "source_url": "https://data.cityofnewyork.us/d/i4gi-tjb9",
+  "api": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json",
+  "dates": [
+    "2024-01-01",
+    "2024-04-30"
+  ],
+  "selection": "8 lowest numeric link IDs each in Manhattan and Bronx among source links on 2024-01-01; selected without speed outcomes",
+  "metadata_sha256": "2e34b529f75b2b211cebf337bd525d27a6278551aecae6c04777b2c7d269e058",
+  "selection_sha256": "abffea08037b09c19163fc726a362a53f6b7b63c277ea4abed0f5552b364eb59",
+  "reports": [
+    {
+      "link": {
+        "link_id": "4329472",
+        "borough": "Manhattan",
+        "link_name": "LINCOLN TUNNEL E SOUTH TUBE - NJ - NY",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329472%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274329472%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30126,
+      "geometry_variants": 1,
+      "sha256_raw": "86ac77600b27fc2c8a4c6f6e73e66c6b7769d8dd88f82a53a01cf7384b088d76",
+      "sha256_geometry": "af6acdd21f0ff8c5f45824eaef8ed9d2ba19fa0f51a2e8dd81b7ec6330cf0189",
+      "file": "nyc_4329472.json.gz",
+      "geometry_file": "nyc_geom_4329472.json"
+    },
+    {
+      "link": {
+        "link_id": "4329473",
+        "borough": "Manhattan",
+        "link_name": "LINCOLN TUNNEL E CENTER TUBE NJ - NY",
+        "n": "288"
+      },
+      "recovery_from": "503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274329473%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "chunk_responses": [
+        {
+          "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329473%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-02-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=15000",
+          "sha256_response": "908497a859fcec7c975deb6ab83f09a12309404a55e42b14ce07cc56a1d4d3f1",
+          "rows": 8174
+        },
+        {
+          "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329473%27+and+data_as_of+%3E%3D+%272024-02-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-03-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=15000",
+          "sha256_response": "28568efb4493cbe44dc1f30a621cefc7af165984addde3aee53fea53572a8c6b",
+          "rows": 4969
+        },
+        {
+          "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329473%27+and+data_as_of+%3E%3D+%272024-03-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-04-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=15000",
+          "sha256_response": "5d9e8b584b231bfc2c42562881e9a7ea3c6ab95c36a6b5d07ac427e08c68fa62",
+          "rows": 8573
+        },
+        {
+          "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329473%27+and+data_as_of+%3E%3D+%272024-04-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=15000",
+          "sha256_response": "d93dcf7386bd9a7a837df83851cc421e26a3deb562e813cc09af918085771ac0",
+          "rows": 8410
+        }
+      ],
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274329473%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30126,
+      "geometry_variants": 1,
+      "sha256_raw": "0d24d9adb0ecc5b831d167d9656e07b3277d35b43658aa0288cf04ee5be44615",
+      "sha256_geometry": "ff4ffc145a411b49388b116f02e57b38a5a2981f083b8b93b7daf59dac3bb771",
+      "file": "nyc_4329473.json.gz",
+      "geometry_file": "nyc_geom_4329473.json"
+    },
+    {
+      "link": {
+        "link_id": "4329507",
+        "borough": "Manhattan",
+        "link_name": "LINCOLN TUNNEL W NORTH TUBE NY - NJ",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329507%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274329507%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30126,
+      "geometry_variants": 1,
+      "sha256_raw": "03f3edd39135f3e437b5738679dc62df23f800c61c5cb394e68b9e92da8cd2cd",
+      "sha256_geometry": "548c916430f61c2f7532c64ee5faa42b26ba8638397c10fb4f3b278b66b69ee9",
+      "file": "nyc_4329507.json.gz",
+      "geometry_file": "nyc_geom_4329507.json"
+    },
+    {
+      "link": {
+        "link_id": "4329508",
+        "borough": "Manhattan",
+        "link_name": "LINCOLN TUNNEL W CENTER TUBE NY - NJ",
+        "n": "288"
+      },
+      "recovery_from": "503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329508%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "chunk_responses": [
+        {
+          "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329508%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-02-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=15000",
+          "sha256_response": "89a34e8fac57159bf48af8d3bd4d98b212eb0b8753e04bb6de327c71d0ab16fc",
+          "rows": 8174
+        },
+        {
+          "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329508%27+and+data_as_of+%3E%3D+%272024-02-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-03-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=15000",
+          "sha256_response": "5b1c8a5a99bb8ff0d91491f0c119bde97d66ee45a3dffe780504c2f9c5c29e52",
+          "rows": 4969
+        },
+        {
+          "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329508%27+and+data_as_of+%3E%3D+%272024-03-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-04-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=15000",
+          "sha256_response": "2e0f993732d5b67036438e787857326885921b27e942666a89a154bd9b4b2fb0",
+          "rows": 8573
+        },
+        {
+          "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329508%27+and+data_as_of+%3E%3D+%272024-04-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=15000",
+          "sha256_response": "5f168aa5bf07c5f75dafa9a66e58a557894bbc2c107ff317825364750301ac08",
+          "rows": 8410
+        }
+      ],
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274329508%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30126,
+      "geometry_variants": 1,
+      "sha256_raw": "27d054de967cf5dc8ee0716e2acd32c38250216b7758850ebe333beb7bb5cecf",
+      "sha256_geometry": "39d5919efdae878db45b50b58be78e837380c326723cec3909aa59b11c11ce4d",
+      "file": "nyc_4329508.json.gz",
+      "geometry_file": "nyc_geom_4329508.json"
+    },
+    {
+      "link": {
+        "link_id": "4456450",
+        "borough": "Manhattan",
+        "link_name": "FDR N - TBB E 116TH STREET - MANHATTAN TRUSS",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456450%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274456450%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30347,
+      "geometry_variants": 1,
+      "sha256_raw": "594ab2331b216c417cdb1eb8ea6620b439cfc572a27c335c2bee9b46db0d50e9",
+      "sha256_geometry": "846cd8fffaf44389c9232c0d6673be371ae2331ef2c1a00da744b20cf9b6da6e",
+      "file": "nyc_4456450.json.gz",
+      "geometry_file": "nyc_geom_4456450.json"
+    },
+    {
+      "link": {
+        "link_id": "4456452",
+        "borough": "Manhattan",
+        "link_name": "TBB W - FDR S MANHATTAN TRUSS - E116TH STREET",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456452%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274456452%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30355,
+      "geometry_variants": 1,
+      "sha256_raw": "6ae710f484e6d15cd1668e3d5f65680d25c0bd81cc64408849dbab03545c8d03",
+      "sha256_geometry": "c799f4fc97f3e0e00ab8b924603903436c7212ca8bc944ebd418f17ee328c283",
+      "file": "nyc_4456452.json.gz",
+      "geometry_file": "nyc_geom_4456452.json"
+    },
+    {
+      "link": {
+        "link_id": "4456494",
+        "borough": "Manhattan",
+        "link_name": "West St S Spring St - BBT Manhattan Portal outbound",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456494%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274456494%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30347,
+      "geometry_variants": 1,
+      "sha256_raw": "785935e6d37392375bc0d09f3d89b7a7eb25e7becdaa7fced2a6d643fc7e27ec",
+      "sha256_geometry": "59806fabdc2ac3a7316e52ac47fb8caf2f296eb9182811eca8f26c51a3efbea5",
+      "file": "nyc_4456494.json.gz",
+      "geometry_file": "nyc_geom_4456494.json"
+    },
+    {
+      "link": {
+        "link_id": "4456501",
+        "borough": "Manhattan",
+        "link_name": "BBT W Toll Plaza - Manhattan Portal",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456501%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274456501%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30347,
+      "geometry_variants": 1,
+      "sha256_raw": "d74aa44f0303760d2b5c742df48f7ae110abdc87e7aea7a451fe220bec808ed2",
+      "sha256_geometry": "ee8fb02f54a6c99fc1a95f7d394aab8a8036fe2154b45276307d1cb8d46829b4",
+      "file": "nyc_4456501.json.gz",
+      "geometry_file": "nyc_geom_4456501.json"
+    },
+    {
+      "link": {
+        "link_id": "4456496",
+        "borough": "Bronx",
+        "link_name": "BWB S Toll Plaza - Queens Anchorage",
+        "n": "288"
+      },
+      "error": "503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456496%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "retry_error": "503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456496%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-02-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=15000"
+    },
+    {
+      "link": {
+        "link_id": "4456498",
+        "borough": "Bronx",
+        "link_name": "HRP S Lafayette Ave - BWB S Toll Plaza",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456498%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274456498%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30347,
+      "geometry_variants": 1,
+      "sha256_raw": "8a4f4e354b03f17e3ba8e214409de118592035a5c92e315376121e45211f3b79",
+      "sha256_geometry": "b575f924b65ad991f5e08ae3adc21b1703e89df3679637379408fec779e574fc",
+      "file": "nyc_4456498.json.gz",
+      "geometry_file": "nyc_geom_4456498.json"
+    },
+    {
+      "link": {
+        "link_id": "4616228",
+        "borough": "Bronx",
+        "link_name": "I-87 NYST S Exit 1 - MDE S Van Cortlandt Park",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616228%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274616228%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30354,
+      "geometry_variants": 1,
+      "sha256_raw": "76b66042f6d975ab830d00e9572541e71795b851816a3d703a312d200ae343af",
+      "sha256_geometry": "5c88bccc755d36ad1d2637573522687139dd64b1b3b88c2100f1cb8fdbb892ec",
+      "file": "nyc_4616228.json.gz",
+      "geometry_file": "nyc_geom_4616228.json"
+    },
+    {
+      "link": {
+        "link_id": "4616246",
+        "borough": "Bronx",
+        "link_name": "BE N STRATFORD AVENUE - CASTLE HILL AVE",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616246%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274616246%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30356,
+      "geometry_variants": 1,
+      "sha256_raw": "a95b51d90b9b67848ec12aeada80ce1791fda9df7d664af90b60e527239b4618",
+      "sha256_geometry": "ef5c96aec179114f9d02c888c4c4e26b64a3290e393960810ce446567cac2834",
+      "file": "nyc_4616246.json.gz",
+      "geometry_file": "nyc_geom_4616246.json"
+    },
+    {
+      "link": {
+        "link_id": "4616247",
+        "borough": "Bronx",
+        "link_name": "BE N Castle Hill Avenue - Griswold Ave",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616247%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274616247%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30356,
+      "geometry_variants": 1,
+      "sha256_raw": "8f711c9316097b31f7f424e4562a5fd30bfdd73a58cd6c9512690c1efd449329",
+      "sha256_geometry": "1c4b8b14fa26d058628f6abbb00a2fa6b842ed6cf9e8731231e9357fdc3a73f5",
+      "file": "nyc_4616247.json.gz",
+      "geometry_file": "nyc_geom_4616247.json"
+    },
+    {
+      "link": {
+        "link_id": "4616250",
+        "borough": "Bronx",
+        "link_name": "HRP N LAFAYETTE AVENUE - E TREMONT AVENUE",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616250%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274616250%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30356,
+      "geometry_variants": 1,
+      "sha256_raw": "eac4be5498f9640fc39a2b5bd72770d2b40050cd3695034bef924dee28ab4886",
+      "sha256_geometry": "00e6b9cf60b0cd76316c22a42a82da6240e188c212851ac7ddcb8c19e3d6d621",
+      "file": "nyc_4616250.json.gz",
+      "geometry_file": "nyc_geom_4616250.json"
+    },
+    {
+      "link": {
+        "link_id": "4616252",
+        "borough": "Bronx",
+        "link_name": "BRP N WATSON AVENUE - FORDHAM ROAD",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616252%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274616252%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30355,
+      "geometry_variants": 1,
+      "sha256_raw": "7b948fb039507cc9e15e14b304437029561a2db546f44b6f8b9938ef6020759c",
+      "sha256_geometry": "f4b95131e4195acf16109a842372245f490af80a37aa7095210a1b09adfdea1f",
+      "file": "nyc_4616252.json.gz",
+      "geometry_file": "nyc_geom_4616252.json"
+    },
+    {
+      "link": {
+        "link_id": "4616255",
+        "borough": "Bronx",
+        "link_name": "MDE N RFK Bridge - 142nd St",
+        "n": "288"
+      },
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616255%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24order=data_as_of%2Cid&%24limit=50000",
+      "geometry_url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?%24select=link_id%2Clink_points%2Cborough%2Ccount%28%2A%29+as+n&%24where=link_id%3D%274616255%27+and+data_as_of+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+data_as_of+%3C+%272024-05-01T00%3A00%3A00%27&%24group=link_id%2Clink_points%2Cborough&%24limit=200",
+      "rows": 30356,
+      "geometry_variants": 1,
+      "sha256_raw": "5cf48419366fe625fa3a7456865d49b896e90008b1a77a41f9e6365528c675be",
+      "sha256_geometry": "0bcbca943e326b8471e3be6b2cc9527dfb10d9f1d47373a844866232508de419",
+      "file": "nyc_4616255.json.gz",
+      "geometry_file": "nyc_geom_4616255.json"
+    }
+  ],
+  "license": "NYC Open Data public data; provider terms apply; no raw redistribution by this project"
+}

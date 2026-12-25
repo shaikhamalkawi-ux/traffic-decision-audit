@@ -1,0 +1,421 @@
+[
+  {
+    "link": "4329472",
+    "borough": "Manhattan",
+    "raw": 30126,
+    "status_counts": {
+      "-101": 15342,
+      "0": 14784
+    },
+    "positive_valid_nonzero_status": 7603,
+    "zero_speed": 7739,
+    "valid_raw": 22387,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 243,
+    "valid_bins": 22155,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30126,
+    "geometry_first": [
+      40.75829,
+      -73.997531
+    ],
+    "geometry_last": [
+      40.7662905,
+      -74.01706
+    ],
+    "geometry_length_approx_miles": 1.160476570754826,
+    "median_speed_times_travel_div3600": 1.522
+  },
+  {
+    "link": "4329473",
+    "borough": "Manhattan",
+    "raw": 30126,
+    "status_counts": {
+      "-101": 24165,
+      "0": 5961
+    },
+    "positive_valid_nonzero_status": 7346,
+    "zero_speed": 16819,
+    "valid_raw": 13307,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 240,
+    "valid_bins": 13261,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30126,
+    "geometry_first": [
+      40.7578106,
+      -73.996801
+    ],
+    "geometry_last": [
+      40.76621,
+      -74.01712
+    ],
+    "geometry_length_approx_miles": 1.209789747696247,
+    "median_speed_times_travel_div3600": 1.525513888888889
+  },
+  {
+    "link": "4329507",
+    "borough": "Manhattan",
+    "raw": 30126,
+    "status_counts": {
+      "0": 28902,
+      "-101": 1224
+    },
+    "positive_valid_nonzero_status": 809,
+    "zero_speed": 415,
+    "valid_raw": 29711,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 234,
+    "valid_bins": 29477,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30126,
+    "geometry_first": [
+      40.75719,
+      -73.99724
+    ],
+    "geometry_last": [
+      40.76608,
+      -74.01726
+    ],
+    "geometry_length_approx_miles": 1.2132162537630453,
+    "median_speed_times_travel_div3600": 1.3807666666666667
+  },
+  {
+    "link": "4329508",
+    "borough": "Manhattan",
+    "raw": 30126,
+    "status_counts": {
+      "-101": 27993,
+      "0": 2133
+    },
+    "positive_valid_nonzero_status": 6829,
+    "zero_speed": 21164,
+    "valid_raw": 8962,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 237,
+    "valid_bins": 8959,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30126,
+    "geometry_first": [
+      40.75766,
+      -73.99687
+    ],
+    "geometry_last": [
+      40.76615,
+      -74.01717
+    ],
+    "geometry_length_approx_miles": 1.2119501406233204,
+    "median_speed_times_travel_div3600": 1.524597222222222
+  },
+  {
+    "link": "4456450",
+    "borough": "Manhattan",
+    "raw": 30347,
+    "status_counts": {
+      "0": 29654,
+      "-101": 693
+    },
+    "positive_valid_nonzero_status": 639,
+    "zero_speed": 54,
+    "valid_raw": 30293,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 5,
+    "valid_bins": 30288,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 1,
+    "dominant_geometry_rows": 30347,
+    "geometry_first": [
+      40.80069,
+      -73.92878
+    ],
+    "geometry_last": [
+      40.7998905,
+      -73.92972
+    ],
+    "geometry_length_approx_miles": 9.971197719872713,
+    "median_speed_times_travel_div3600": 0.6541638888888889
+  },
+  {
+    "link": "4456452",
+    "borough": "Manhattan",
+    "raw": 30355,
+    "status_counts": {
+      "0": 29968,
+      "-101": 387
+    },
+    "positive_valid_nonzero_status": 360,
+    "zero_speed": 27,
+    "valid_raw": 30328,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 3,
+    "valid_bins": 30325,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30355,
+    "geometry_first": [
+      40.8011005,
+      -73.92846
+    ],
+    "geometry_last": [
+      40.79771,
+      -73.929341
+    ],
+    "geometry_length_approx_miles": 1.7693150959395765,
+    "median_speed_times_travel_div3600": 0.6643388888888888
+  },
+  {
+    "link": "4456494",
+    "borough": "Manhattan",
+    "raw": 30347,
+    "status_counts": {
+      "0": 20560,
+      "-101": 9787
+    },
+    "positive_valid_nonzero_status": 6866,
+    "zero_speed": 2921,
+    "valid_raw": 27426,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 137,
+    "valid_bins": 27289,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30347,
+    "geometry_first": [
+      40.7262006,
+      -74.01112
+    ],
+    "geometry_last": [
+      40.7072,
+      -74.01598
+    ],
+    "geometry_length_approx_miles": 1.336432029403273,
+    "median_speed_times_travel_div3600": 1.5651000000000002
+  },
+  {
+    "link": "4456501",
+    "borough": "Manhattan",
+    "raw": 30347,
+    "status_counts": {
+      "0": 23173,
+      "-101": 7174
+    },
+    "positive_valid_nonzero_status": 3726,
+    "zero_speed": 3448,
+    "valid_raw": 26899,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 5,
+    "valid_bins": 26894,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30347,
+    "geometry_first": [
+      40.68036,
+      -74.00441001
+    ],
+    "geometry_last": [
+      40.70609,
+      -74.01468
+    ],
+    "geometry_length_approx_miles": 1.901491813930508,
+    "median_speed_times_travel_div3600": 1.9656
+  },
+  {
+    "link": "4456498",
+    "borough": "Bronx",
+    "raw": 30347,
+    "status_counts": {
+      "0": 26460,
+      "-101": 3887
+    },
+    "positive_valid_nonzero_status": 3746,
+    "zero_speed": 141,
+    "valid_raw": 30206,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 89,
+    "valid_bins": 30117,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30347,
+    "geometry_first": [
+      40.8251205,
+      -73.83637
+    ],
+    "geometry_last": [
+      40.81479,
+      -73.83668
+    ],
+    "geometry_length_approx_miles": 0.7138105784155091,
+    "median_speed_times_travel_div3600": 0.7869166666666667
+  },
+  {
+    "link": "4616228",
+    "borough": "Bronx",
+    "raw": 30354,
+    "status_counts": {
+      "0": 29936,
+      "-101": 418
+    },
+    "positive_valid_nonzero_status": 134,
+    "zero_speed": 284,
+    "valid_raw": 30070,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 244,
+    "valid_bins": 29830,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 1,
+    "dominant_geometry_rows": 30354,
+    "geometry_first": [
+      40.8859405,
+      -73.89676
+    ],
+    "geometry_last": [
+      40.90706,
+      -73.87806
+    ],
+    "geometry_length_approx_miles": 1.88482900419499,
+    "median_speed_times_travel_div3600": 2.2601250000000004
+  },
+  {
+    "link": "4616246",
+    "borough": "Bronx",
+    "raw": 30356,
+    "status_counts": {
+      "0": 30183,
+      "-101": 173
+    },
+    "positive_valid_nonzero_status": 129,
+    "zero_speed": 44,
+    "valid_raw": 30312,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 59,
+    "valid_bins": 30253,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30356,
+    "geometry_first": [
+      40.8240706,
+      -73.874311
+    ],
+    "geometry_last": [
+      40.8271806,
+      -73.84994
+    ],
+    "geometry_length_approx_miles": 1.2906055053024144,
+    "median_speed_times_travel_div3600": 1.2865416666666667
+  },
+  {
+    "link": "4616247",
+    "borough": "Bronx",
+    "raw": 30356,
+    "status_counts": {
+      "0": 30322,
+      "-101": 34
+    },
+    "positive_valid_nonzero_status": 33,
+    "zero_speed": 1,
+    "valid_raw": 30355,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 66,
+    "valid_bins": 30289,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30356,
+    "geometry_first": [
+      40.8271606,
+      -73.84993
+    ],
+    "geometry_last": [
+      40.8343006,
+      -73.82571
+    ],
+    "geometry_length_approx_miles": 1.392267251269093,
+    "median_speed_times_travel_div3600": 2.0719166666666666
+  },
+  {
+    "link": "4616250",
+    "borough": "Bronx",
+    "raw": 30356,
+    "status_counts": {
+      "0": 22607,
+      "-101": 7749
+    },
+    "positive_valid_nonzero_status": 6523,
+    "zero_speed": 1226,
+    "valid_raw": 29130,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 82,
+    "valid_bins": 29053,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30356,
+    "geometry_first": [
+      40.84064,
+      -73.83831
+    ],
+    "geometry_last": [
+      40.82495,
+      -73.836211
+    ],
+    "geometry_length_approx_miles": 1.0938203352558296,
+    "median_speed_times_travel_div3600": 1.2322638888888888
+  },
+  {
+    "link": "4616252",
+    "borough": "Bronx",
+    "raw": 30355,
+    "status_counts": {
+      "0": 30309,
+      "-101": 46
+    },
+    "positive_valid_nonzero_status": 20,
+    "zero_speed": 26,
+    "valid_raw": 30329,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 87,
+    "valid_bins": 30242,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 1,
+    "dominant_geometry_rows": 30355,
+    "geometry_first": [
+      40.8563506,
+      -73.87233
+    ],
+    "geometry_last": [
+      40.82985,
+      -73.87313
+    ],
+    "geometry_length_approx_miles": 1.849690608153903,
+    "median_speed_times_travel_div3600": 1.531275
+  },
+  {
+    "link": "4616255",
+    "borough": "Bronx",
+    "raw": 30356,
+    "status_counts": {
+      "-101": 30356
+    },
+    "positive_valid_nonzero_status": 0,
+    "zero_speed": 30356,
+    "valid_raw": 0,
+    "duplicate_exact_timestamp": 0,
+    "extra_same_5min_bin": 65,
+    "valid_bins": 0,
+    "geometry_variants": 1,
+    "incomplete_coordinate_tokens": 0,
+    "dominant_geometry_rows": 30356,
+    "geometry_first": [
+      40.81376,
+      -73.93128
+    ],
+    "geometry_last": [
+      40.803411,
+      -73.915
+    ],
+    "geometry_length_approx_miles": 1.2160664130132248,
+    "median_speed_times_travel_div3600": null
+  }
+]

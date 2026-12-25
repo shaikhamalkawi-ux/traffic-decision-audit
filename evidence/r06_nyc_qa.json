@@ -1,0 +1,175 @@
+{
+  "source": "NYC DOT Traffic Speeds",
+  "raw_report_rows": 454380,
+  "requested_sites": 16,
+  "downloaded_sites": 15,
+  "failed_link_ids": [
+    "4456496"
+  ],
+  "regions": {
+    "4329472": "Manhattan",
+    "4329473": "Manhattan",
+    "4329507": "Manhattan",
+    "4329508": "Manhattan",
+    "4456450": "Manhattan",
+    "4456452": "Manhattan",
+    "4456494": "Manhattan",
+    "4456501": "Manhattan",
+    "4456498": "Bronx",
+    "4616228": "Bronx",
+    "4616246": "Bronx",
+    "4616247": "Bronx",
+    "4616250": "Bronx",
+    "4616252": "Bronx",
+    "4616255": "Bronx"
+  },
+  "manifest_sha256": "88fc99c5d89713da34ac15f73e23ebce215b2898170dd6ff55a5819493ff892e",
+  "time_rule": "Floating source local wall-clock timestamp, 5-min floor; median positive speed with positive travel time within bin; STATUS documented as artifact (recorded, not a validity filter); DST transition excluded; source units retained; speed-times-travel compared with polyline length as a plausibility check; attachment does not explicitly specify units; normalized by train q90; missing retained for eligibility",
+  "geometry": "dominant link geometry from full date interval, coordinate medians used for proximity rather than verified physical connectivity; endpoints saved for audit",
+  "analysis_days": 120,
+  "complete_days": null,
+  "excluded_days": [
+    {
+      "date": "2024-03-10",
+      "reason": "US DST transition; floating local timestamp"
+    }
+  ],
+  "split_days": [
+    72,
+    24,
+    24
+  ],
+  "date_ranges": [
+    [
+      "2024-01-01",
+      "2024-03-13"
+    ],
+    [
+      "2024-03-14",
+      "2024-04-06"
+    ],
+    [
+      "2024-04-07",
+      "2024-04-30"
+    ]
+  ],
+  "retained_sites": 11,
+  "dropped_training_sites": [
+    "4329472",
+    "4329473",
+    "4329508",
+    "4616255"
+  ],
+  "training_validity_threshold": 0.6,
+  "training_site_availability": {
+    "4329472": 0.5625964506172839,
+    "4329473": 0.33502121913580246,
+    "4329507": 0.7709297839506173,
+    "4329508": 0.21807484567901234,
+    "4456450": 0.7843846450617284,
+    "4456452": 0.7842881944444444,
+    "4456494": 0.7093460648148148,
+    "4456501": 0.6843171296296297,
+    "4456498": 0.7789834104938271,
+    "4616228": 0.7712191358024691,
+    "4616246": 0.7826967592592593,
+    "4616247": 0.7824074074074074,
+    "4616250": 0.7349054783950617,
+    "4616252": 0.7815393518518519,
+    "4616255": 0.0
+  },
+  "graph_edges": 28,
+  "valid_fractions": [
+    0.7604561237373737,
+    0.969118265993266,
+    0.972103851010101
+  ],
+  "alpha": 0.7625330821392243,
+  "beta": 0.048253743444003294,
+  "training_reference_targets": 172277,
+  "models": [
+    {
+      "family": "MLP",
+      "seed": 7104,
+      "training_targets": 40000,
+      "iterations": 45
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7104,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7211,
+      "training_targets": 40000,
+      "iterations": 45
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7211,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7333,
+      "training_targets": 40000,
+      "iterations": 45
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7333,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7457,
+      "training_targets": 40000,
+      "iterations": 45
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7457,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7589,
+      "training_targets": 40000,
+      "iterations": 45
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7589,
+      "training_targets": 40000,
+      "iterations": 100
+    }
+  ],
+  "horizons_min": [
+    15,
+    30,
+    60
+  ],
+  "origin_stride_minutes": 180,
+  "partition_boundary_gap_minutes": 180,
+  "partition": {
+    "calibration": {
+      "attempted": 81939,
+      "eligible": 70811,
+      "origins": 191,
+      "max_identity_gap": 4.996003610813204e-16,
+      "max_bound_violation": 3.608224830031759e-16
+    },
+    "test": {
+      "attempted": 81939,
+      "eligible": 71708,
+      "origins": 191,
+      "max_identity_gap": 5.759281940243e-16,
+      "max_bound_violation": 3.469446951953614e-16
+    }
+  }
+}

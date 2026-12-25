@@ -1,0 +1,7 @@
+{
+  "full_daily_rows": 240192,
+  "full_aggregate_cells": 9072,
+  "calibration_rows": 4536,
+  "independent_scalar_day_rule_checks": 528,
+  "status": "PASS"
+}

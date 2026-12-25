@@ -1,0 +1,3 @@
+const d=require("../docs/r06_quota_data.js"),{quotaSelect}=require("../docs/r06_quota.js"),assert=require("assert");let checks=0;
+for(const r of d){const [s,m,h,mode,t,rule,n,k,held,w,c,a,cost]=r;const x=quotaSelect(d,s,m,String(h),mode,t,[rule])[0];assert.deepStrictEqual([x.eligible,x.released,x.held,x.wrong,x.clear,x.alert,x.cost],[n,k,held,w,c,a,cost]);assert(held+k===n&&w===c+a&&cost===5*c+a);checks++}
+const x=quotaSelect(d,"uk","MLP","all","matched_day",.9,["Cost minimax","Action-specific"]);assert(x.length===2&&x[0].released===x[1].released);console.log("PASS",checks,"quota aggregate cells, cost accounting, and selected same-count example");

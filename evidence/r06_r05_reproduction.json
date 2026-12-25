@@ -1,0 +1,12 @@
+{
+  "symmetric": {
+    "eligible": 280800,
+    "released": 259848,
+    "wrong": 2580
+  },
+  "directional": {
+    "eligible": 280800,
+    "released": 267565,
+    "wrong": 3657
+  }
+}

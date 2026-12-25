@@ -1,0 +1,266 @@
+{
+  "api": "https://webtris.nationalhighways.co.uk/api/v1.0",
+  "source_license": "National Highways open data; see official terms",
+  "site_metadata_sha256": "ff358e67ab1383c302752907024f52cafb77a1950dd948ff1967d8094e007070",
+  "selection": "16 nearest distinct named Active M602/M60/M62 sites to metadata anchor 5688 using equirectangular degree distance; deterministic tie ID; no speed outcome used",
+  "date_start": "2024-01-01",
+  "date_end": "2024-04-30",
+  "reports": [
+    {
+      "site": {
+        "Id": "5688",
+        "Guid": null,
+        "Name": "M602/6051A",
+        "Description": "MIDAS site at M602/6051A priority 1 on link 115042101; GPS Ref: 379545;398603; Eastbound",
+        "Longitude": -2.30971169539053,
+        "Latitude": 53.4837600708868,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=5688&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "eac4a8949fdb35146afcc619ac18f3f4adb16a250f7712658b788582a53399cb",
+      "file": "webtris_5688.json.gz",
+      "sha256_gzip": "1795bd2997ece1aacf82f343b97e9c1671518a549b8612fc0313f99098bd189e"
+    },
+    {
+      "site": {
+        "Id": "4512",
+        "Guid": null,
+        "Name": "M602/6053B",
+        "Description": "MIDAS site at M602/6053B priority 1 on link 115041801; GPS Ref: 379745;398548; Westbound",
+        "Longitude": -2.30669436776573,
+        "Latitude": 53.4832735264664,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=4512&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "595e48b4c5e1f26392ed423f6d589f59085325184f997e7268ecc1dfc31eeac8",
+      "file": "webtris_4512.json.gz",
+      "sha256_gzip": "0cd5f3a500a370e2c8039b38ef726b5b665c5767976fc7081b6475f4df4e467a"
+    },
+    {
+      "site": {
+        "Id": "1128",
+        "Guid": null,
+        "Name": "M602/6055A",
+        "Description": "MIDAS site at M602/6055A priority 1 on link 115042101; GPS Ref: 379943;398522; Eastbound",
+        "Longitude": -2.30370910238614,
+        "Latitude": 53.4830474927686,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=1128&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "cad6d6e14b46a6b23c006454ca008e0303fa57cbf63a558ad8cf491460f82d54",
+      "file": "webtris_1128.json.gz",
+      "sha256_gzip": "068277f27e17609ff973c63e629eb04f140db42ca49813159d5fafa90bb1986d"
+    },
+    {
+      "site": {
+        "Id": "1809",
+        "Guid": null,
+        "Name": "M602/6056B",
+        "Description": "MIDAS site at M602/6056B priority 1 on link 115041801; GPS Ref: 380018;398492; Westbound",
+        "Longitude": -2.30257704307791,
+        "Latitude": 53.4827807242291,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=1809&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "ed86b53f48f07ebf4f3a5dd6d0b97b876018f500e34e418992d1c6ee32a5b718",
+      "file": "webtris_1809.json.gz",
+      "sha256_gzip": "325f64b6ea4e88679d5506badb2dfb4ec3ff428b468292a43137eed09f356c3e"
+    },
+    {
+      "site": {
+        "Id": "3326",
+        "Guid": null,
+        "Name": "M602/6037B",
+        "Description": "MIDAS site at M602/6037B priority 1 on link 115041901; GPS Ref: 378160;398873; Westbound",
+        "Longitude": -2.33060084634068,
+        "Latitude": 53.4861307012917,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=3326&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "806bd41c823532fd84715e9f9cf0b996471bd7a551f2a595c172e93bb9ca111f",
+      "file": "webtris_3326.json.gz",
+      "sha256_gzip": "d3315a60b87750080fe8dbdb0c39eedf0daaf7f31aa41021646309276bbc636e"
+    },
+    {
+      "site": {
+        "Id": "3509",
+        "Guid": null,
+        "Name": "M602/6034A",
+        "Description": "MIDAS site at M602/6034A priority 1 on link 115041701; GPS Ref: 377886;398868; Eastbound",
+        "Longitude": -2.33472958022901,
+        "Latitude": 53.486074202477,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=3509&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "9acc9da0a7f3d35dae01ee2b3b90f1d66363a95db6c9134d6a8e58473b76dd58",
+      "file": "webtris_3509.json.gz",
+      "sha256_gzip": "1a27fa630b5c7d622c3ae5a1eb1bd277368f4adc7177409ef27734000d974ae5"
+    },
+    {
+      "site": {
+        "Id": "1563",
+        "Guid": null,
+        "Name": "M602/6029B",
+        "Description": "MIDAS site at M602/6029B priority 1 on link 115022001; GPS Ref: 377449;398854; Westbound",
+        "Longitude": -2.34131400081832,
+        "Latitude": 53.4859296389776,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=1563&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "905d9848fdb60c4c881bcb7d5eba2f3a6d993a746a7f2072a09990afd47d04d3",
+      "file": "webtris_1563.json.gz",
+      "sha256_gzip": "a93a87bf6c3cb9e4820eca34d421bb148acd017e96ea7aa326dab27825ffe3c4"
+    },
+    {
+      "site": {
+        "Id": "1901",
+        "Guid": null,
+        "Name": "M602/6028J",
+        "Description": "MIDAS site at M602/6028J priority 1 on link 115042001; GPS Ref: 377375;398885; Eastbound",
+        "Longitude": -2.34243138817267,
+        "Latitude": 53.4862050714421,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=1901&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "a7e970e2d0fb6dc388abb551163fbe58f0e6a7fcfcb551a5874d6d20b5ca729f",
+      "file": "webtris_1901.json.gz",
+      "sha256_gzip": "140381c12fec35d90a94b54bafdcbb77feb1d169067f9d1c9c632874eaf8a34a"
+    },
+    {
+      "site": {
+        "Id": "4427",
+        "Guid": null,
+        "Name": "M602/6028A",
+        "Description": "MIDAS site at M602/6028A priority 1 on link 115042001; GPS Ref: 377355;398890; Eastbound",
+        "Longitude": -2.34273314304383,
+        "Latitude": 53.4862491447419,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=4427&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "93b619b564bd1cd2222ac6c30051458b502197c7e8a21f3a5c99d0da8dfdb332",
+      "file": "webtris_4427.json.gz",
+      "sha256_gzip": "fd4c97195950f1c9b72dd04b7be239f14da4de8cd15d0c56c382442a0cd78025"
+    },
+    {
+      "site": {
+        "Id": "17270",
+        "Guid": null,
+        "Name": "M60/9153L",
+        "Description": "MIDAS site at M60/9153L priority 1 on link 115021701; GPS Ref: 377445;395974; Anti-clockwise",
+        "Longitude": -2.3411670774845,
+        "Latitude": 53.4600429132539,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=17270&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "1f98d219357f5039e903141864e964f586cc6d237fbea3e37fdc46ca9fc53299",
+      "file": "webtris_17270.json.gz",
+      "sha256_gzip": "b34e952725a4508779b9c532548c685bad5a98b52666fe69115b66ce50b10d46"
+    },
+    {
+      "site": {
+        "Id": "17287",
+        "Guid": null,
+        "Name": "M60/9153B",
+        "Description": "MIDAS site at M60/9153B priority 1 on link 115021901; GPS Ref: 377444;395973; Anti-clockwise",
+        "Longitude": -2.34118206596525,
+        "Latitude": 53.4600338816388,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=17287&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "95c39286c0b989f7af286190d8c21b1e65c00ab040077a60bea19ba67e138ba5",
+      "file": "webtris_17287.json.gz",
+      "sha256_gzip": "637dade6f7c97920da8dc74d4e1e37879abe1133b80cbf7b718c5c76f421ac73"
+    },
+    {
+      "site": {
+        "Id": "17627",
+        "Guid": null,
+        "Name": "M60/9155B",
+        "Description": "MIDAS site at M60/9155B priority 1 on link 115021601; GPS Ref: 377284;396091; Anti-clockwise",
+        "Longitude": -2.34360027084444,
+        "Latitude": 53.4610875749888,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=17627&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "3ca28b33b917ec87c3180bf02378f1358143e2df221c76d33211c23523742db0",
+      "file": "webtris_17627.json.gz",
+      "sha256_gzip": "002435e5e91d2110f870ba51e0a0d3f01377fa285c11c07e335e0c98afcb8bd8"
+    },
+    {
+      "site": {
+        "Id": "17542",
+        "Guid": null,
+        "Name": "M60/9155A",
+        "Description": "MIDAS site at M60/9155A priority 1 on link 115021201; GPS Ref: 377264;396079; Clockwise",
+        "Longitude": -2.34390061605428,
+        "Latitude": 53.4609788434748,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=17542&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "c3fe06c565d909ca2b69206e70db1c8e66efe7d9bcd90a8882ea6ca72f50b610",
+      "file": "webtris_17542.json.gz",
+      "sha256_gzip": "68fd1cd13bfcd3dbc63f2d3cc605bc24b8ff26ceefc52733b550f82a5186c8ce"
+    },
+    {
+      "site": {
+        "Id": "17236",
+        "Guid": null,
+        "Name": "M60/9156A",
+        "Description": "MIDAS site at M60/9156A priority 1 on link 115021201; GPS Ref: 377184;396119; Clockwise",
+        "Longitude": -2.34510838217085,
+        "Latitude": 53.461334888848,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=17236&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "c051c2b1d6151635f61b09f843db991b09a9ba9d685003a25ee1fc063bb9d128",
+      "file": "webtris_17236.json.gz",
+      "sha256_gzip": "b760d6feb260ca1b0bf68682f2495b3f0ce13a80282e85ed1b71c2a3f359018e"
+    },
+    {
+      "site": {
+        "Id": "17255",
+        "Guid": null,
+        "Name": "M60/9152K",
+        "Description": "MIDAS site at M60/9152K priority 1 on link 115021402; GPS Ref: 377484;395865; Clockwise",
+        "Longitude": -2.34057189865722,
+        "Latitude": 53.4590648617515,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=17255&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "f096eee52d08feee64c39baa74078818d62f9ab6181e2915cbc5f5e0439b7c26",
+      "file": "webtris_17255.json.gz",
+      "sha256_gzip": "7c9547e273f46b53cbb242e668c156932fc1c2c212210e04a64592b5976bc9fb"
+    },
+    {
+      "site": {
+        "Id": "17273",
+        "Guid": null,
+        "Name": "M60/9150A",
+        "Description": "MIDAS site at M60/9150A priority 1 on link 115021401; GPS Ref: 377579;395708; Clockwise",
+        "Longitude": -2.33912997331795,
+        "Latitude": 53.457657773298,
+        "Status": "Active"
+      },
+      "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=17273&start_date=01012024&end_date=30042024&page=1&page_size=20000",
+      "rows": 11516,
+      "sha256_raw": "b97ef79f1963bc379b54c7edd71eef57a55583a660dd57f4d55e5a3415c836c9",
+      "file": "webtris_17273.json.gz",
+      "sha256_gzip": "a1f4d07d33fe185011d5edfa9bd4b16751c8c8186a39189d3fd67246e066c11b"
+    }
+  ]
+}

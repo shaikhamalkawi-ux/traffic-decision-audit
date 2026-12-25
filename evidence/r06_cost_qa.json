@@ -1,0 +1,47 @@
+{
+  "exhaustive_minimax_checks": 24603,
+  "false_clear_cost": 5,
+  "false_alert_cost": 1,
+  "q": 0.9,
+  "threshold": 0.7,
+  "targets": [
+    0.5,
+    0.7,
+    0.9,
+    0.95
+  ],
+  "sources": {
+    "bay": {
+      "calibration_eligible": 3637725,
+      "test_eligible": 3637725,
+      "model_seed_horizon_day_groups": 1404
+    },
+    "nyc": {
+      "calibration_eligible": 70811,
+      "test_eligible": 71708,
+      "model_seed_horizon_day_groups": 936
+    },
+    "uk": {
+      "calibration_eligible": 87360,
+      "test_eligible": 93223,
+      "model_seed_horizon_day_groups": 936
+    },
+    "uk_transfer_graph": {
+      "calibration_eligible": 36828,
+      "test_eligible": 40224,
+      "model_seed_horizon_day_groups": 864
+    },
+    "uk_transfer_no_graph": {
+      "calibration_eligible": 36828,
+      "test_eligible": 40224,
+      "model_seed_horizon_day_groups": 864
+    }
+  },
+  "calibration_cutoffs_use_no_test_outcomes": true,
+  "metric_cells": 9072,
+  "daily_cells": 240192,
+  "calibration_cells": 4536,
+  "paired_bootstrap_rows": 1035,
+  "equal_count_verified": true,
+  "bootstrap_unit": "whole day; seeds and zones remain grouped; descriptive percentile intervals; time series dependence not eliminated"
+}

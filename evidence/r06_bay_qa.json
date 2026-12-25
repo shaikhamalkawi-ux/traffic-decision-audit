@@ -1,0 +1,127 @@
+{
+  "source": "DCRNN PEMS-BAY",
+  "requested_sites": 325,
+  "raw_report_rows": 16937700,
+  "complete_days": 180,
+  "excluded_days": [
+    {
+      "date": "2017-03-12",
+      "rows": 276
+    }
+  ],
+  "split_days": [
+    108,
+    36,
+    36
+  ],
+  "date_ranges": [
+    [
+      "2017-01-01",
+      "2017-04-19"
+    ],
+    [
+      "2017-04-20",
+      "2017-05-25"
+    ],
+    [
+      "2017-05-26",
+      "2017-06-30"
+    ]
+  ],
+  "retained_sites": 325,
+  "dropped_training_sites": [],
+  "graph_edges": 806,
+  "valid_fractions": [
+    1.0,
+    0.9999097815764483,
+    0.9999356006647673
+  ],
+  "alpha": 0.9587588958028066,
+  "beta": 0.007840313468069092,
+  "training_reference_targets": 10038600,
+  "models": [
+    {
+      "family": "MLP",
+      "seed": 7104,
+      "training_targets": 40000,
+      "iterations": 45
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7104,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7211,
+      "training_targets": 40000,
+      "iterations": 29
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7211,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7333,
+      "training_targets": 40000,
+      "iterations": 37
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7333,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7457,
+      "training_targets": 40000,
+      "iterations": 29
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7457,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7589,
+      "training_targets": 40000,
+      "iterations": 25
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7589,
+      "training_targets": 40000,
+      "iterations": 100
+    }
+  ],
+  "horizons_min": [
+    15,
+    30,
+    60
+  ],
+  "origin_stride_minutes": 180,
+  "partition_boundary_gap_minutes": 180,
+  "partition": {
+    "calibration": {
+      "attempted": 3637725,
+      "eligible": 3637725,
+      "origins": 287,
+      "max_identity_gap": 1.3825746103535153e-15,
+      "max_bound_violation": 1.1362438767648086e-15
+    },
+    "test": {
+      "attempted": 3637725,
+      "eligible": 3637725,
+      "origins": 287,
+      "max_identity_gap": 1.3409412469300719e-15,
+      "max_bound_violation": 8.604228440844963e-16
+    }
+  }
+}

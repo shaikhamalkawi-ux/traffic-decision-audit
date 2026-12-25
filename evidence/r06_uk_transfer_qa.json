@@ -1,0 +1,94 @@
+[
+  {
+    "source": "uk_transfer_graph",
+    "source_region": "M602",
+    "held_region": "M60",
+    "source_sites": [
+      "5688",
+      "4512",
+      "1128",
+      "1809",
+      "3326",
+      "1563",
+      "1901",
+      "4427"
+    ],
+    "held_sites": [
+      "17270",
+      "17287",
+      "17627",
+      "17542",
+      "17236",
+      "17255",
+      "17273"
+    ],
+    "source_scale": 61.0,
+    "alpha": 0.8260846836518975,
+    "beta": 0.1270918712082344,
+    "partition": {
+      "calibration": {
+        "size": 55008,
+        "sum": 36828
+      },
+      "test": {
+        "size": 48132,
+        "sum": 40224
+      }
+    },
+    "held_region_used_in_fit_calibration": false,
+    "target_zones_identical_graph_off": true,
+    "seeds": [
+      7104,
+      7211,
+      7333,
+      7457,
+      7589
+    ]
+  },
+  {
+    "source": "uk_transfer_no_graph",
+    "source_region": "M602",
+    "held_region": "M60",
+    "source_sites": [
+      "5688",
+      "4512",
+      "1128",
+      "1809",
+      "3326",
+      "1563",
+      "1901",
+      "4427"
+    ],
+    "held_sites": [
+      "17270",
+      "17287",
+      "17627",
+      "17542",
+      "17236",
+      "17255",
+      "17273"
+    ],
+    "source_scale": 61.0,
+    "alpha": 0.8620943250681564,
+    "beta": 0.0,
+    "partition": {
+      "calibration": {
+        "size": 55008,
+        "sum": 36828
+      },
+      "test": {
+        "size": 48132,
+        "sum": 40224
+      }
+    },
+    "held_region_used_in_fit_calibration": false,
+    "target_zones_identical_graph_off": true,
+    "seeds": [
+      7104,
+      7211,
+      7333,
+      7457,
+      7589
+    ]
+  }
+]

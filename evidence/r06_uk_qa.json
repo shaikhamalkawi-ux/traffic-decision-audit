@@ -1,0 +1,136 @@
+{
+  "source": "National Highways WebTRIS",
+  "raw_report_rows": 184256,
+  "requested_sites": 16,
+  "manifest_sha256": "ba62cd71438896448f77f4ca0883093dd109737c28475d80889cbec0b1c00610",
+  "complete_days": 119,
+  "excluded_days": [
+    {
+      "date": "2024-02-25",
+      "site_row_min": 0,
+      "site_row_max": 0
+    },
+    {
+      "date": "2024-03-31",
+      "site_row_min": 92,
+      "site_row_max": 92
+    }
+  ],
+  "split_days": [
+    71,
+    24,
+    24
+  ],
+  "date_ranges": [
+    [
+      "2024-01-01",
+      "2024-03-12"
+    ],
+    [
+      "2024-03-13",
+      "2024-04-06"
+    ],
+    [
+      "2024-04-07",
+      "2024-04-30"
+    ]
+  ],
+  "retained_sites": 15,
+  "dropped_training_sites": [
+    "3509"
+  ],
+  "graph_edges": 36,
+  "valid_fractions": [
+    0.9779049295774648,
+    0.9558738425925926,
+    0.9603587962962963
+  ],
+  "alpha": 0.805800172688484,
+  "beta": 0.03210770646642175,
+  "training_reference_targets": 97959,
+  "models": [
+    {
+      "family": "MLP",
+      "seed": 7104,
+      "training_targets": 40000,
+      "iterations": 45
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7104,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7211,
+      "training_targets": 40000,
+      "iterations": 45
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7211,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7333,
+      "training_targets": 40000,
+      "iterations": 19
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7333,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7457,
+      "training_targets": 40000,
+      "iterations": 45
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7457,
+      "training_targets": 40000,
+      "iterations": 100
+    },
+    {
+      "family": "MLP",
+      "seed": 7589,
+      "training_targets": 40000,
+      "iterations": 31
+    },
+    {
+      "family": "Histogram GBDT",
+      "seed": 7589,
+      "training_targets": 40000,
+      "iterations": 100
+    }
+  ],
+  "horizons_min": [
+    15,
+    30,
+    60
+  ],
+  "origin_stride_minutes": 180,
+  "partition_boundary_gap_minutes": 180,
+  "partition": {
+    "calibration": {
+      "attempted": 111735,
+      "eligible": 87360,
+      "origins": 191,
+      "max_identity_gap": 5.327769475593769e-16,
+      "max_bound_violation": 4.3194614551822497e-16
+    },
+    "test": {
+      "attempted": 111735,
+      "eligible": 93223,
+      "origins": 191,
+      "max_identity_gap": 5.551115123125783e-16,
+      "max_bound_violation": 4.718447854656915e-16
+    }
+  }
+}

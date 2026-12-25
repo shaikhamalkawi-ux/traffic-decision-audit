@@ -1,34 +1,28 @@
-# Traffic decision audit — R05
-
-**Research-review draft (25 December 2026), not submitted or published.** The published IEEE Access Residual Verification Cards paper remains a separate study: https://doi.org/10.1109/ACCESS.2026.3742656. R05 extends, rather than replaces, R04 and the frozen journal research.
-
-[Interactive research application](https://shaikhamalkawi-ux.github.io/traffic-decision-audit/) · [R04 frozen commit](https://github.com/shaikhamalkawi-ux/traffic-decision-audit/commit/0d38dc1959b6a32965c5e249e4835643256e7d89)
-
-## Scientific contribution
-A positive graph reference gives an exact signed defect propagation identity and a sharp local box bound. Numerical consistency and observational discrepancy are different. The signed reference interval supports the original predicted label only if all admissible observations agree. R05 proves that a label-preserving action-specific one-sided endpoint guard is maximal under the declared directional constraint. Empirical one-sided radii at q are no greater than the symmetric q radius, so the signed symmetric release set is nested in the action-specific set. Each one-sided calibration constraint covers at least q historically, but joint empirical coverage is only bounded by max(0,2q-1). Equal-tail calibration at (1+q)/2 per tail targets the same nominal joint fraction as the symmetric baseline. These are conditional arithmetic/historical calibration results, **not predictions, conformal coverage or future road-safety guarantees.**
-
-## Actual R05 results
-Four measured-speed benchmarks from three releases: Shenzhen, Los-loop (T-GCN); PeMSD7(M) (STGCN); and new PEMS-BAY (DCRNN), 325 stations, 180 complete days, 108/36/36 chronological split. PEMS-BAY's 52,116 rows are from January–June 2017; March 12 has 276 rows and is excluded by the complete-day rule. Fixed 3-hour origins, four forecast families, three horizons. Source graph is derived from coordinate proximity; not actual physical connectivity.
-
-- Total 2,091,552 attempted, 2,068,520 eligible field queries; PEMS-BAY adds 1,123,200 eligible.
-- Zero-defect graph reference makes 29,925 incorrect threshold decisions at threshold .70.
-- At q=.90, threshold .70, action-specific adds 167,434 decisions without losing any signed symmetric releases; 1,647,817 releases satisfying the realized relevant one-sided condition are correct; 34,412 wrong decisions occur outside the condition. Across 37,233,360 dependent query/settings combinations, zero nesting and conditional-correctness failures; 2,000 endpoint checks; all 36 prior signed R04 groups reproduced.
-- PEMS-BAY neural: signed symmetric 259,848 releases / 2,580 wrong (92.54% / 0.99%); action-specific 267,565 / 3,657 (95.29% / 1.37%); equal-tail joint 260,225 / 2,633 (92.67% / 1.01%). More release does not guarantee lower empirical risk. Wrong CLEAR and ALERT are separated.
-- Historical quantiles are not predictive coverage; origins, zones and horizons are dependent. Additional geographic benchmark is not independent third-party replication.
-
-## Reproduce
-Use Python 3.12 with requirements.txt. Download the official upstream datasets; their existing terms apply. The public repository contains aggregate evidence and original research code, not raw third-party datasets or individual query records. Use source manifests to validate all bytes. For PEMS-BAY download the exact HDF5 file from the official DCRNN folder in r05_bay_source_manifest.json to R05_data/pems-bay.h5. Run:
-
-1. python src/fetch_field_data.py
-2. python src/run_field_experiment.py
-3. python src/compare_exact_and_verify.py
-4. python src/fetch_pems.py
-5. python src/run_pems_external.py
-6. python src/verify_directional.py
-7. python src/verify_bay_source.py
-8. python src/run_bay_r05.py
-9. python src/audit_r05.py
-10. python src/build_app_data.py
-11. node tests/test_app.js
-
-The R04 synthetic control can be rerun with python src/run_experiment.py; python src/audit_card.py. Static app works offline through docs/index.html. The app tests all 6,336 aggregate cells and 1,152 filter combinations, paper counts, boundaries and direction-specific accounting. It is not connected to live traffic systems. Code: CC0-1.0 for original materials only; upstream rights are unchanged.
+# R06 — Localized Decision Audits for Traffic Forecasts under Model Discrepancy
+Author: Ghassan Malkawi (HCT). Research software, not a published conference paper.
+- [Interactive R06 app](https://shaikhamalkawi-ux.github.io/traffic-decision-audit/r06.html)
+- [Frozen R05](https://github.com/shaikhamalkawi-ux/traffic-decision-audit/tree/489172745c3515782bcfa18df4fa713858a87268); see README_R05.md. The prior RVC IEEE Access article (DOI 10.1109/ACCESS.2026.3742656) concerns numerical PDE trajectories, not measured traffic. Its publication is not modified.
+- R06 extends R05 with genuinely external official speed measurements (WebTRIS and NYC DOT), an asymmetric 5:1 loss quota rule, fixed calibration-only coverage targets, exact matched per-day quota evaluation, five seeds in two nonlinear forecasters, daily-block/rolling guards and full UK corridor holdout with graph ablation. The 5:1 ratio is illustrative, not monetary.
+- Realized conditional correctness is a theorem plus arithmetic check, never a promise of future safety. Equal count comparisons include negative results: UK direct empirical margin can outperform the cost rule, and graph removal is not always harmful. Exact target availability is retrospectively known; the calibrated cutoff does not guarantee future coverage.
+## Reproduction
+Python 3.12; exact dependencies in requirements.txt. Start from upstream data, not the published aggregates. Public source manifests include URLs and SHA-256 response hashes. API output may change. Do not redistribute third-party raw data or private individual query records. The R05 private source archive contains the original DCRNN pems-bay.h5 and station-location CSV, verified by SHA-256. Follow README_R05.md for those files and original R05 query evidence. Supply source files under R05_data/ as stipulated; official downloads use R06_data/.
+```sh
+python -m pip install -r requirements.txt
+python src/fetch_uk_r06.py
+python src/fetch_nyc_r06.py
+python src/recover_nyc_r06.py
+python src/run_r06.py uk bay nyc
+python src/spatial_r06.py
+python src/verify_r05_primary.py  # requires archived R05 Bay queries
+python src/cost_coverage_r06.py
+python src/verify_r06_cost.py
+python src/audit_r06.py
+python src/build_r06_app.py
+python src/build_quota_app.py
+node tests/test_r06_app.js
+node tests/test_quota_app.js
+node tests/test_r05_app.js
+```
+All R06 source-level QA, aggregate counts, matched/actual coverage, native guards, whole-day paired bootstrap and city-model-horizon summaries appear under evidence/. The full seed-specific quota CSV is divided into city-specific files for transfer; the generating script reconstructs the unsplit CSV. The app uses derived aggregate data only. Raw reports, trained models, query-level Parquet and daily evidence remain private in the author's Drive. R06 is an independent data-source test conducted by the authors; not third-party replication, operational certification or a leaderboard of traffic predictors.
+## Interpretation and limits
+The NYC URL is the official DOT Traffic Speeds dataset (https://data.cityofnewyork.us/d/i4gi-tjb9); 15 links downloaded, 11 retained using 60% positive training availability after the 80% screen failed. One link remained inaccessible with HTTP 503. STATUS is an artifact in the associated metadata; actual road connectivity and explicit speed units were not established, so normalized speed and coordinate proximity are used. WebTRIS (https://webtris.highwaysengland.co.uk/api/swagger/ui/index) supplies 16 reports, 15 retained stations; two incomplete days excluded. Sources differ in geography and measurement protocol. No claim of independent query/seed observations, label validity as an incident diagnosis or generalized operational safety. All upstream terms remain applicable; original code CC0 only.
