@@ -1,0 +1,240 @@
+{
+  "4456450": [
+    {
+      "file": "nyc_4456450_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456450%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34419,
+      "sha256": "034da26da59019909b1f9741013630aad8a0a5c657dec3270d15f31f069e7675"
+    }
+  ],
+  "4329472": [
+    {
+      "file": "nyc_4329472_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329472%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34552,
+      "sha256": "c1722f835192551e15adada676aefc0a38f81050ad0f2bd205041238bfa94f0f"
+    }
+  ],
+  "4616246": [
+    {
+      "file": "nyc_4616246_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616246%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34579,
+      "sha256": "d925f0f38d484874b56abe778c6a38a6478ea6f546e9e65a4b60d27a734fa074"
+    }
+  ],
+  "4456496": [
+    {
+      "file": "nyc_4456496_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456496%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34417,
+      "sha256": "9ee00406bc7714981b97f2dd134c394765367a976aa3015d40f0ffe9fd9d67bc"
+    }
+  ],
+  "4329473": [
+    {
+      "file": "nyc_4329473_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329473%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34553,
+      "sha256": "969b1166793562343dd4b9527aa52c6f0fd6501a2010b0865fa5dc65267146b5"
+    }
+  ],
+  "4456498": [
+    {
+      "file": "nyc_4456498_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456498%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34411,
+      "sha256": "4e5b48c215c021ddbd278ae88263f70338324345d251c39249fce96e3ed01ac1"
+    }
+  ],
+  "4456452": [
+    {
+      "file": "nyc_4456452_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456452%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34585,
+      "sha256": "1ea349455234d9e5097869b1de5ba6aca9d2a4dfaa26b30f9d55c4b2c5febd7a"
+    }
+  ],
+  "4616228": [
+    {
+      "file": "nyc_4616228_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616228%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34578,
+      "sha256": "a2acb7efc30e7d50af0350a3849b2b0740210bfac7d04f4e37e7c7e8e54d1be3"
+    }
+  ],
+  "4329508": [
+    {
+      "file": "nyc_4329508_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329508%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34550,
+      "sha256": "374a24a34ad925739a5536f872ff5b9db63409680cb46a734b8346e5aa744300"
+    }
+  ],
+  "4456494": [
+    {
+      "file": "nyc_4456494_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456494%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34413,
+      "sha256": "b611708a621dca8e7b4737fa801a6b9005e53dfd4cf9aef0d48be6cb72b69da4"
+    }
+  ],
+  "4456501": [
+    {
+      "file": "nyc_4456501_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274456501%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34418,
+      "sha256": "5e764f845dd7c12607222ef268b54abfb50f2073cf795db5e2e0da0c37c4f6a8"
+    }
+  ],
+  "4329507": [
+    {
+      "file": "nyc_4329507_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274329507%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34551,
+      "sha256": "0a5bcc24c12af4e72a28d2aef799bf04e9e4967bbcb283b0450d3a36fd4e7c8e"
+    }
+  ],
+  "4616247": [
+    {
+      "file": "nyc_4616247_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616247%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34579,
+      "sha256": "bfd790328d536e582695594767e95ef1351d3d0a90b3cb30d81df0c80b31d5a0"
+    }
+  ],
+  "4616252": [
+    {
+      "file": "nyc_4616252_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616252%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34582,
+      "sha256": "d02a0411af4f1456c33cc49ba83430735177a0b5ab12d46843223f8beb4513b8"
+    }
+  ],
+  "4616255": [
+    {
+      "file": "nyc_4616255_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616255%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34579,
+      "sha256": "b4657950c9dd70eda41b853a4c209992798c8dd20f4f9fedbee9c573b3c80091"
+    }
+  ],
+  "4616250": [
+    {
+      "file": "nyc_4616250_MayAug.csv",
+      "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.csv?%24select=link_id%2Cdata_as_of%2Cspeed%2Cstatus%2Ctravel_time%2Cborough&%24where=link_id%3D%274616250%27+AND+data_as_of%3E%3D%272024-05-01T00%3A00%3A00%27+AND+data_as_of%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+      "rows": 34579,
+      "sha256": "01f32a13641cb08a25e65af464a26b5d3d2a1fb6783dc83ac1b6e8dc0c42181b"
+    }
+  ],
+  "crashes": {
+    "file": "NYC_crashes_MayAug.csv",
+    "url": "https://data.cityofnewyork.us/resource/h9gi-nx95.csv?%24select=collision_id%2Ccrash_date%2Ccrash_time%2Clatitude%2Clongitude%2Cborough&%24where=crash_date%3E%3D%272024-05-01T00%3A00%3A00%27+AND+crash_date%3C%272024-09-01T00%3A00%3A00%27&%24limit=50000",
+    "rows": 31299,
+    "sha256": "ffc47944c12fc899094f1df845cd36a7e550a34979501f8fb59b659e66d0bc37"
+  },
+  "chicago": [
+    {
+      "file": "chicago_segment_inventory.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=segment_id%2Cstreet%2Cdirection%2Cstart_latitude%2Cstart_longitude%2Cend_latitude%2Cend_longitude&%24where=time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-06-13T00%3A00%3A00%27&%24group=segment_id%2Cstreet%2Cdirection%2Cstart_latitude%2Cstart_longitude%2Cend_latitude%2Cend_longitude&%24limit=10000",
+      "rows": 1047,
+      "sha256": "b72f744c6151d4093aeac2645ec7a0ec669fe40e3fec234665ce1f216e1e8346"
+    },
+    {
+      "file": "chicago_477.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D477+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "f4e3575d49fa2dfe3524471cf432341b013257d665b4ebc4089e574e865fb4ed"
+    },
+    {
+      "file": "chicago_478.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D478+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "4b78486a88ca68471aed3c680b8141f4dc9f95fcd2d571821f1e5b5fb5a37a54"
+    },
+    {
+      "file": "chicago_479.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D479+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "00e9f5624e557de34c997a3060b645552d6b0a4a3807f25f16a67d45184c628b"
+    },
+    {
+      "file": "chicago_480.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D480+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "208980bc7c9796f83cd806d92043a3ffa8bf3e161b45f5ca5a08b5f92c7d7abf"
+    },
+    {
+      "file": "chicago_481.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D481+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "4037c338df22ae22dd71e97ffd3dc5a0c97a9fc6a5585cc129329014afc3ca31"
+    },
+    {
+      "file": "chicago_482.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D482+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "a9c46c13621ebe3364fc0e07a36b7896bba00c5c9f2ed101507d5539bb698328"
+    },
+    {
+      "file": "chicago_483.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D483+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "eef9372172aba93335a096551be05f50e48aa37a780e74828a6d01c18a75fc72"
+    },
+    {
+      "file": "chicago_484.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D484+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "db0b8b33dc3943bf6d5cbe0c519f02a08138ba243dfec8c0b455cf20a4d6799c"
+    },
+    {
+      "file": "chicago_1.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D1+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "6edecaad4f3c2b4a9dd124a43b120957a094e74bc261e5d164f6b507cef22429"
+    },
+    {
+      "file": "chicago_2.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D2+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "af9cf75231ca7a74e3f645cdd96d9b07780d3f3aee16f70939e99128473158b7"
+    },
+    {
+      "file": "chicago_3.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D3+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "883790ab692dc0713f7f3d5c0894a8feefcb82cbfbf00e95c07c039c19c6a4bd"
+    },
+    {
+      "file": "chicago_4.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D4+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "0cdc49e777c5e122732c68022eeab3a4dd0a238011e4e791db6c6b467512bd6e"
+    },
+    {
+      "file": "chicago_14.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D14+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "31c28f11d3fa2668fc2b9f33e0d09c8ab46fd68bb3a3165056ba0aa2a2e30d63"
+    },
+    {
+      "file": "chicago_15.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D15+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "b6676f01dcfa10faa1daf3824f6ee0188370920eea900077cc20437fefdee638"
+    },
+    {
+      "file": "chicago_16.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D16+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "078ff98b599855de1df86bd1ee36a9e7c127db747d16b6a38228fe23c4b761e7"
+    },
+    {
+      "file": "chicago_17.csv",
+      "url": "https://data.cityofchicago.org/resource/4g9f-3jbs.csv?%24select=time%2Csegment_id%2Cspeed%2Cbus_count%2Cmessage_count&%24where=segment_id%3D17+AND+time%3E%3D%272024-06-12T00%3A00%3A00%27+AND+time%3C%272024-09-01T00%3A00%3A00%27&%24limit=20000",
+      "rows": 11642,
+      "sha256": "1aa428c5c68517225c8e2b57df98613db10b56578d1b60ac1ca041ab9e76d9e9"
+    }
+  ]
+}

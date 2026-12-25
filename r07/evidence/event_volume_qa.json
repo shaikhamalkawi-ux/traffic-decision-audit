@@ -1,0 +1,129 @@
+{
+  "early_raw": 29405,
+  "late_raw": 31299,
+  "finite_coordinate_and_time_unique": 55774,
+  "primary_distance_m": 100,
+  "primary_window_min": 60,
+  "linked_unique_100m": 989,
+  "link_event_pairs_100m": 1193,
+  "by_link": [
+    {
+      "link": "4329472",
+      "50m": 1,
+      "100m": 35,
+      "200m": 57
+    },
+    {
+      "link": "4329473",
+      "50m": 5,
+      "100m": 35,
+      "200m": 67
+    },
+    {
+      "link": "4329507",
+      "50m": 1,
+      "100m": 8,
+      "200m": 47
+    },
+    {
+      "link": "4329508",
+      "50m": 5,
+      "100m": 35,
+      "200m": 66
+    },
+    {
+      "link": "4456450",
+      "50m": 139,
+      "100m": 304,
+      "200m": 539
+    },
+    {
+      "link": "4456452",
+      "50m": 51,
+      "100m": 81,
+      "200m": 128
+    },
+    {
+      "link": "4456494",
+      "50m": 45,
+      "100m": 66,
+      "200m": 105
+    },
+    {
+      "link": "4456501",
+      "50m": 19,
+      "100m": 28,
+      "200m": 80
+    },
+    {
+      "link": "4456496",
+      "50m": 3,
+      "100m": 4,
+      "200m": 8
+    },
+    {
+      "link": "4456498",
+      "50m": 9,
+      "100m": 15,
+      "200m": 17
+    },
+    {
+      "link": "4616228",
+      "50m": 72,
+      "100m": 76,
+      "200m": 86
+    },
+    {
+      "link": "4616246",
+      "50m": 116,
+      "100m": 126,
+      "200m": 180
+    },
+    {
+      "link": "4616247",
+      "50m": 69,
+      "100m": 87,
+      "200m": 128
+    },
+    {
+      "link": "4616250",
+      "50m": 19,
+      "100m": 25,
+      "200m": 47
+    },
+    {
+      "link": "4616252",
+      "50m": 117,
+      "100m": 140,
+      "200m": 209
+    },
+    {
+      "link": "4616255",
+      "50m": 101,
+      "100m": 128,
+      "200m": 198
+    }
+  ],
+  "scope": "Approximate local metric equirectangular distance to DOT polyline; retrospective crash proximity not adjudicated congestion or causal/known-at-issue.",
+  "atr_rows": 41583,
+  "atr_distinct_segmentid": 50,
+  "atr_location_direction_rows": 71,
+  "atr_100m_location_direction_rows": 2,
+  "atr_station_link_id_equivalence_verified": false,
+  "atr_close_candidates": [
+    {
+      "segmentid": 9006518,
+      "street": "SOUNDVIEW AVENUE",
+      "direction": "NB",
+      "nearest_link": "4616246",
+      "nearest_distance_m": 81.68970717096991
+    },
+    {
+      "segmentid": 9006518,
+      "street": "SOUNDVIEW AVENUE",
+      "direction": "SB",
+      "nearest_link": "4616246",
+      "nearest_distance_m": 81.68970717096991
+    }
+  ]
+}

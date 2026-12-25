@@ -1,0 +1,237 @@
+{
+  "source": "nyc",
+  "early_rows": 484728,
+  "fresh_rows": 552345,
+  "early_days": 120,
+  "fresh_days": 123,
+  "resolution": 5,
+  "retained_ids": [
+    "4329507",
+    "4456450",
+    "4456452",
+    "4456494",
+    "4456501",
+    "4456496",
+    "4456498",
+    "4616228",
+    "4616246",
+    "4616247",
+    "4616250",
+    "4616252"
+  ],
+  "dropped_ids": [
+    "4329472",
+    "4329473",
+    "4329508",
+    "4616255"
+  ],
+  "train_availability": {
+    "4329472": 0.5625964506172839,
+    "4329473": 0.33502121913580246,
+    "4329507": 0.7709297839506173,
+    "4329508": 0.21807484567901234,
+    "4456450": 0.7843846450617284,
+    "4456452": 0.7842881944444444,
+    "4456494": 0.7093460648148148,
+    "4456501": 0.6843171296296297,
+    "4456496": 0.7844810956790124,
+    "4456498": 0.7789834104938271,
+    "4616228": 0.7712191358024691,
+    "4616246": 0.7826967592592593,
+    "4616247": 0.7824074074074074,
+    "4616250": 0.7349054783950617,
+    "4616252": 0.7815393518518519,
+    "4616255": 0.0
+  },
+  "days": 243,
+  "split": [
+    72,
+    24,
+    24,
+    123
+  ],
+  "date_ranges": {
+    "train": [
+      "2024-01-01",
+      "2024-03-13"
+    ],
+    "calibration": [
+      "2024-03-14",
+      "2024-04-06"
+    ],
+    "early_test": [
+      "2024-04-07",
+      "2024-04-30"
+    ],
+    "fresh_test": [
+      "2024-05-01",
+      "2024-08-31"
+    ]
+  },
+  "truth": "individual link, relative speed <=0.7 of training q90",
+  "model_fit": [
+    {
+      "graph": "distance",
+      "model": "MLP",
+      "seed": 7104,
+      "n": 40000,
+      "iterations": 45
+    },
+    {
+      "graph": "distance",
+      "model": "Histogram GBDT",
+      "seed": 7104,
+      "n": 40000,
+      "iterations": 100
+    },
+    {
+      "graph": "distance",
+      "model": "MLP",
+      "seed": 7211,
+      "n": 40000,
+      "iterations": 45
+    },
+    {
+      "graph": "distance",
+      "model": "Histogram GBDT",
+      "seed": 7211,
+      "n": 40000,
+      "iterations": 100
+    },
+    {
+      "graph": "distance",
+      "model": "MLP",
+      "seed": 7333,
+      "n": 40000,
+      "iterations": 45
+    },
+    {
+      "graph": "distance",
+      "model": "Histogram GBDT",
+      "seed": 7333,
+      "n": 40000,
+      "iterations": 100
+    },
+    {
+      "graph": "distance",
+      "model": "MLP",
+      "seed": 7457,
+      "n": 40000,
+      "iterations": 32
+    },
+    {
+      "graph": "distance",
+      "model": "Histogram GBDT",
+      "seed": 7457,
+      "n": 40000,
+      "iterations": 100
+    },
+    {
+      "graph": "distance",
+      "model": "MLP",
+      "seed": 7589,
+      "n": 40000,
+      "iterations": 45
+    },
+    {
+      "graph": "distance",
+      "model": "Histogram GBDT",
+      "seed": 7589,
+      "n": 40000,
+      "iterations": 100
+    },
+    {
+      "graph": "isolated",
+      "model": "MLP",
+      "seed": 7104,
+      "n": 40000,
+      "iterations": 45
+    },
+    {
+      "graph": "isolated",
+      "model": "Histogram GBDT",
+      "seed": 7104,
+      "n": 40000,
+      "iterations": 100
+    },
+    {
+      "graph": "isolated",
+      "model": "MLP",
+      "seed": 7211,
+      "n": 40000,
+      "iterations": 45
+    },
+    {
+      "graph": "isolated",
+      "model": "Histogram GBDT",
+      "seed": 7211,
+      "n": 40000,
+      "iterations": 100
+    },
+    {
+      "graph": "isolated",
+      "model": "MLP",
+      "seed": 7333,
+      "n": 40000,
+      "iterations": 41
+    },
+    {
+      "graph": "isolated",
+      "model": "Histogram GBDT",
+      "seed": 7333,
+      "n": 40000,
+      "iterations": 100
+    },
+    {
+      "graph": "isolated",
+      "model": "MLP",
+      "seed": 7457,
+      "n": 40000,
+      "iterations": 44
+    },
+    {
+      "graph": "isolated",
+      "model": "Histogram GBDT",
+      "seed": 7457,
+      "n": 40000,
+      "iterations": 100
+    },
+    {
+      "graph": "isolated",
+      "model": "MLP",
+      "seed": 7589,
+      "n": 40000,
+      "iterations": 45
+    },
+    {
+      "graph": "isolated",
+      "model": "Histogram GBDT",
+      "seed": 7589,
+      "n": 40000,
+      "iterations": 100
+    }
+  ],
+  "reference_parameters": {
+    "distance": [
+      0.7641132860498251,
+      0.05313664202093316
+    ],
+    "isolated": [
+      0.6373691058463617,
+      0.13736910584636178
+    ]
+  },
+  "max_identity_gap": 1.124100812432971e-15,
+  "max_bound_violation": 7.216449660063518e-16,
+  "valid_fraction": [
+    0.7624582047325102,
+    0.9713662229938271,
+    0.9385471781305115
+  ],
+  "query_rows": 2260440,
+  "eligible": {
+    "calibration": 305256,
+    "early_test": 306130,
+    "fresh_test": 1502360
+  }
+}

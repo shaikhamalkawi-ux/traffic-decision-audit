@@ -1,0 +1,7 @@
+{
+  "archived_query_rows_eligible": 93223,
+  "volume_nonmissing_repeated_rows": 93223,
+  "zone_volume": "target-time weighted mean among exact R06 zone members; training-only median per zone; retrospective covariate, not forecast input",
+  "new_model_fit": false,
+  "complete_days": 119
+}

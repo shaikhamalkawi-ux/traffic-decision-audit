@@ -1,0 +1,11 @@
+{
+  "source": "nyc",
+  "calibration_eligible": 305256,
+  "test_eligible": 1808490,
+  "group_checks": 20148,
+  "exact_quota_checks": 223380,
+  "fixed_calibration_only": true,
+  "daily_cells": 381498,
+  "metric_cells": 1722,
+  "bootstrap_rows": 810
+}

@@ -1,0 +1,21 @@
+{
+  "chicago": {
+    "aggregate_cells": 340,
+    "daily_rows": 15028,
+    "scalar_rank_day_horizon_method_groups": 136
+  },
+  "nyc": {
+    "aggregate_cells": 1722,
+    "daily_rows": 381498,
+    "scalar_rank_day_horizon_method_groups": 1168
+  },
+  "fresh_count_matches": 16,
+  "lion_mapmatch.json": {
+    "matches": 0,
+    "edges": 0
+  },
+  "lion_mapmatch_24b.json": {
+    "matches": 0,
+    "edges": 0
+  }
+}

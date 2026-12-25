@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "purpose": "finite checks of conditional results; not proof or field evidence",
+  "rng_seed": 7107,
+  "time_varying_graph_cases": 600,
+  "max_signed_identity_abs_error": 1.1102230246251565e-16,
+  "max_bound_violation": 0.0,
+  "max_box_endpoint_abs_error": 4.440892098500626e-16,
+  "upper_local_strictly_better_than_row_sum_bound": 600,
+  "stratified_quota_cases": 738,
+  "candidate_subsets_enumerated": 29017,
+  "limitations": [
+    "Conditional on aligned reference/forecast start and declared nonnegative matrices and independent coordinate defect box.",
+    "Quota result assumes disjoint groups, feasible integer lower/upper quotas, fixed cost, and additive robust objective; no empirical risk guarantee.",
+    "If group labels unavailable at issue time, group quotas cannot be implemented prospectively."
+  ]
+}

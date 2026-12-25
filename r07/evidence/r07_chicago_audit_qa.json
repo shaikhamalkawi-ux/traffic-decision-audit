@@ -1,0 +1,11 @@
+{
+  "source": "chicago",
+  "calibration_eligible": 10166,
+  "test_eligible": 11076,
+  "group_checks": 442,
+  "exact_quota_checks": 10608,
+  "fixed_calibration_only": true,
+  "daily_cells": 15028,
+  "metric_cells": 340,
+  "bootstrap_rows": 270
+}

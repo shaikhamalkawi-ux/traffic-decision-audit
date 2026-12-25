@@ -1,0 +1,271 @@
+source,partition,model,horizon,comparator,block_days,days,measure,delta_minimax_minus_comp,lo,hi
+chicago,early_test,Diurnal,30,Directional,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Directional,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Directional,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Directional,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Directional,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Directional,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Directional,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Directional,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Directional,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Direct,1,17,fc_per1000,0.0,-9.685230024213077,10.101010101010104
+chicago,early_test,Diurnal,30,Direct,1,17,risk_pp,0.0,-1.1049723756906076,1.154486848461628
+chicago,early_test,Diurnal,30,Direct,1,17,cost_per1000,0.0,-48.42615012106535,50.505050505050576
+chicago,early_test,Diurnal,30,Direct,3,17,fc_per1000,0.0,-9.721139536531782,10.20408163265305
+chicago,early_test,Diurnal,30,Direct,3,17,risk_pp,0.0,-1.1096491228070182,1.1645704793545322
+chicago,early_test,Diurnal,30,Direct,3,17,cost_per1000,0.0,-48.60569768265889,51.0204081632653
+chicago,early_test,Diurnal,30,Direct,7,17,fc_per1000,0.0,-11.753098625778806,12.406947890818856
+chicago,early_test,Diurnal,30,Direct,7,17,risk_pp,0.0,-1.3354022873766473,1.4124293785310735
+chicago,early_test,Diurnal,30,Direct,7,17,cost_per1000,0.0,-58.76549312889399,62.034739454094336
+chicago,early_test,Diurnal,30,Stratified,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Stratified,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Stratified,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Stratified,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Stratified,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Stratified,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Stratified,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Stratified,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,30,Stratified,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Directional,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Directional,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Directional,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Directional,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Directional,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Directional,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Directional,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Directional,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Directional,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Direct,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Direct,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Direct,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Direct,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Direct,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Direct,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Direct,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Direct,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Direct,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Stratified,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Stratified,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Stratified,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Stratified,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Stratified,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Stratified,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Stratified,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Stratified,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Diurnal,60,Stratified,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Directional,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Directional,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Directional,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Directional,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Directional,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Directional,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Directional,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Directional,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Directional,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Direct,1,17,fc_per1000,4.926108374384228,-7.482276119402988,16.848210148285443
+chicago,early_test,Histogram GBDT,30,Direct,1,17,risk_pp,0.5617977528089888,-0.8535474941724932,1.9178082191780819
+chicago,early_test,Histogram GBDT,30,Direct,1,17,cost_per1000,24.630541871921196,-37.411380597014926,84.2410507414272
+chicago,early_test,Histogram GBDT,30,Direct,3,17,fc_per1000,4.926108374384228,-2.531645569620246,12.376237623762364
+chicago,early_test,Histogram GBDT,30,Direct,3,17,risk_pp,0.5617977528089888,-0.2902974384900578,1.4105395082358547
+chicago,early_test,Histogram GBDT,30,Direct,3,17,cost_per1000,24.630541871921196,-12.658227848101205,61.88118811881179
+chicago,early_test,Histogram GBDT,30,Direct,7,17,fc_per1000,4.926108374384228,-2.409638554216869,10.178117048346053
+chicago,early_test,Histogram GBDT,30,Direct,7,17,risk_pp,0.5617977528089888,-0.2747252747252755,1.1627906976744207
+chicago,early_test,Histogram GBDT,30,Direct,7,17,cost_per1000,24.630541871921196,-12.04819277108436,50.890585241730264
+chicago,early_test,Histogram GBDT,30,Stratified,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Stratified,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Stratified,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Stratified,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Stratified,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Stratified,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Stratified,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Stratified,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,30,Stratified,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Directional,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Directional,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Directional,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Directional,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Directional,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Directional,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Directional,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Directional,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Directional,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Direct,1,17,fc_per1000,0.0,-11.481730465042718,10.870798066153425
+chicago,early_test,Histogram GBDT,60,Direct,1,17,risk_pp,0.0,-1.297103155911447,1.2285012285012282
+chicago,early_test,Histogram GBDT,60,Direct,1,17,cost_per1000,0.0,-57.408652325213545,54.35399033076713
+chicago,early_test,Histogram GBDT,60,Direct,3,17,fc_per1000,0.0,-11.764705882352956,8.714596949891067
+chicago,early_test,Histogram GBDT,60,Direct,3,17,risk_pp,0.0,-1.3335205939242243,0.9828009828009829
+chicago,early_test,Histogram GBDT,60,Direct,3,17,cost_per1000,0.0,-58.82352941176475,43.572984749455344
+chicago,early_test,Histogram GBDT,60,Direct,7,17,fc_per1000,0.0,-7.075471698113205,6.601031127462847
+chicago,early_test,Histogram GBDT,60,Direct,7,17,risk_pp,0.0,-0.8021390374331538,0.744416873449131
+chicago,early_test,Histogram GBDT,60,Direct,7,17,cost_per1000,0.0,-35.37735849056605,33.0051556373142
+chicago,early_test,Histogram GBDT,60,Stratified,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Stratified,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Stratified,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Stratified,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Stratified,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Stratified,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Stratified,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Stratified,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Histogram GBDT,60,Stratified,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,30,Directional,1,17,fc_per1000,-7.389162561576342,-10.602409638554214,-4.160071431470452
+chicago,early_test,MLP,30,Directional,1,17,risk_pp,0.5617977528089888,0.17211353194012322,0.9354168558714003
+chicago,early_test,MLP,30,Directional,1,17,cost_per1000,-24.630541871921196,-39.954869358669875,-9.163144314062835
+chicago,early_test,MLP,30,Directional,3,17,fc_per1000,-7.389162561576342,-9.594233703945942,-5.275177125506078
+chicago,early_test,MLP,30,Directional,3,17,risk_pp,0.5617977528089888,0.2754820936639123,0.8584322554236589
+chicago,early_test,MLP,30,Directional,3,17,cost_per1000,-24.630541871921196,-35.48158631856376,-14.376507810955115
+chicago,early_test,MLP,30,Directional,7,17,fc_per1000,-7.389162561576342,-9.20096852300243,-5.811138014527856
+chicago,early_test,MLP,30,Directional,7,17,risk_pp,0.5617977528089888,0.3389830508474584,0.7386363636363642
+chicago,early_test,MLP,30,Directional,7,17,cost_per1000,-24.630541871921196,-32.80940252891471,-17.157244964262514
+chicago,early_test,MLP,30,Direct,1,17,fc_per1000,-2.955665024630548,-9.538253049893191,3.0736189077173277
+chicago,early_test,MLP,30,Direct,1,17,risk_pp,0.3932584269662911,-0.3873027654918054,1.0527084942929177
+chicago,early_test,MLP,30,Direct,1,17,cost_per1000,-8.374384236453238,-40.681606304198674,21.86921845261469
+chicago,early_test,MLP,30,Direct,3,17,fc_per1000,-2.955665024630548,-8.077014218009479,2.29629629629625
+chicago,early_test,MLP,30,Direct,3,17,risk_pp,0.3932584269662911,-0.16195454214322041,0.9732160400838332
+chicago,early_test,MLP,30,Direct,3,17,cost_per1000,-8.374384236453238,-33.536093455332775,17.48308220988631
+chicago,early_test,MLP,30,Direct,7,17,fc_per1000,-2.955665024630548,-7.7392941947105545,2.531645569620281
+chicago,early_test,MLP,30,Direct,7,17,risk_pp,0.3932584269662911,-0.05549100478616294,0.874635568513119
+chicago,early_test,MLP,30,Direct,7,17,cost_per1000,-8.374384236453238,-31.400966183574837,17.50229688935551
+chicago,early_test,MLP,30,Stratified,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,30,Stratified,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,MLP,30,Stratified,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,30,Stratified,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,30,Stratified,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,MLP,30,Stratified,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,30,Stratified,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,30,Stratified,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,MLP,30,Stratified,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,60,Directional,1,17,fc_per1000,-3.1390134529147957,-6.004618937644331,-0.8918131562201693
+chicago,early_test,MLP,60,Directional,1,17,risk_pp,0.7088607594936711,0.25442220035222207,1.1393072627131147
+chicago,early_test,MLP,60,Directional,1,17,cost_per1000,-6.27802690582962,-20.848214285714267,5.7215783664459146
+chicago,early_test,MLP,60,Directional,3,17,fc_per1000,-3.1390134529147957,-5.639913232104114,-0.9205466391228299
+chicago,early_test,MLP,60,Directional,3,17,risk_pp,0.7088607594936711,0.15324716843259142,1.2076250268977133
+chicago,early_test,MLP,60,Directional,3,17,cost_per1000,-6.27802690582962,-20.376934855370482,6.454151114697799
+chicago,early_test,MLP,60,Directional,7,17,fc_per1000,-3.1390134529147957,-4.932735426008961,-1.358928186659286
+chicago,early_test,MLP,60,Directional,7,17,risk_pp,0.7088607594936711,0.2919708029197076,1.123956104180803
+chicago,early_test,MLP,60,Directional,7,17,cost_per1000,-6.27802690582962,-16.65451650745768,4.469529002876361
+chicago,early_test,MLP,60,Direct,1,17,fc_per1000,-3.587443946188344,-9.87962552402451,2.0295061917137693
+chicago,early_test,MLP,60,Direct,1,17,risk_pp,0.4556962025316462,-0.41086824689535173,1.1955931067852752
+chicago,early_test,MLP,60,Direct,1,17,cost_per1000,-10.31390134529147,-42.404226540968715,18.26280623608011
+chicago,early_test,MLP,60,Direct,3,17,fc_per1000,-3.587443946188344,-8.525758187575718,1.2988479359829106
+chicago,early_test,MLP,60,Direct,3,17,risk_pp,0.4556962025316462,-0.21420481426789545,1.1219512195121943
+chicago,early_test,MLP,60,Direct,3,17,cost_per1000,-10.31390134529147,-35.806238490110616,14.570539389671556
+chicago,early_test,MLP,60,Direct,7,17,fc_per1000,-3.587443946188344,-6.880733944954116,-0.4524886877828031
+chicago,early_test,MLP,60,Direct,7,17,risk_pp,0.4556962025316462,-0.05076142131979822,0.8906536485497154
+chicago,early_test,MLP,60,Direct,7,17,cost_per1000,-10.31390134529147,-28.141017308983805,5.714285714285696
+chicago,early_test,MLP,60,Stratified,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,60,Stratified,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,MLP,60,Stratified,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,60,Stratified,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,60,Stratified,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,MLP,60,Stratified,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,60,Stratified,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,MLP,60,Stratified,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,MLP,60,Stratified,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,30,Directional,1,17,fc_per1000,-19.704433497536954,-31.862745098039213,-7.614213197969548
+chicago,early_test,Persistence,30,Directional,1,17,risk_pp,7.584269662921347,5.678593366093366,9.510086455331411
+chicago,early_test,Persistence,30,Directional,1,17,cost_per1000,-12.315270935960484,-66.99987054058555,42.66860831234256
+chicago,early_test,Persistence,30,Directional,3,17,fc_per1000,-19.704433497536954,-29.197080291970806,-7.751937984496124
+chicago,early_test,Persistence,30,Directional,3,17,risk_pp,7.584269662921347,5.898876404494381,9.216079241798004
+chicago,early_test,Persistence,30,Directional,3,17,cost_per1000,-12.315270935960484,-60.24857162764776,38.655178423598045
+chicago,early_test,Persistence,30,Directional,7,17,fc_per1000,-19.704433497536954,-28.77697841726618,-12.209284990160423
+chicago,early_test,Persistence,30,Directional,7,17,risk_pp,7.584269662921347,6.034482758620689,9.103704606385568
+chicago,early_test,Persistence,30,Directional,7,17,cost_per1000,-12.315270935960484,-53.804169132636325,25.93115382502478
+chicago,early_test,Persistence,30,Direct,1,17,fc_per1000,-9.85221674876847,-27.744542401343413,10.025062656641595
+chicago,early_test,Persistence,30,Direct,1,17,risk_pp,4.213483146067414,1.446593441579117,6.789744082200986
+chicago,early_test,Persistence,30,Direct,1,17,cost_per1000,-2.4630541871920286,-93.3503415356761,91.82337076991273
+chicago,early_test,Persistence,30,Direct,3,17,fc_per1000,-9.85221674876847,-26.0370799861069,9.95297029702969
+chicago,early_test,Persistence,30,Direct,3,17,risk_pp,4.213483146067414,1.8807956114166773,6.108042635658912
+chicago,early_test,Persistence,30,Direct,3,17,cost_per1000,-2.4630541871920286,-79.9210706552958,81.54543212120416
+chicago,early_test,Persistence,30,Direct,7,17,fc_per1000,-9.85221674876847,-26.378896882494004,7.672634271099746
+chicago,early_test,Persistence,30,Direct,7,17,risk_pp,4.213483146067414,2.266288951841357,5.96291128084606
+chicago,early_test,Persistence,30,Direct,7,17,cost_per1000,-2.4630541871920286,-74.69879518072287,77.22213673898547
+chicago,early_test,Persistence,30,Stratified,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,30,Stratified,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Persistence,30,Stratified,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,30,Stratified,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,30,Stratified,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Persistence,30,Stratified,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,30,Stratified,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,30,Stratified,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Persistence,30,Stratified,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,60,Directional,1,17,fc_per1000,-31.390134529147986,-48.589266004415,-16.12725969578722
+chicago,early_test,Persistence,60,Directional,1,17,risk_pp,6.075949367088608,4.1984543598716835,7.974873228240452
+chicago,early_test,Persistence,60,Directional,1,17,cost_per1000,-71.74887892376682,-151.79700946643715,-2.2371364653243972
+chicago,early_test,Persistence,60,Directional,3,17,fc_per1000,-31.390134529147986,-51.022090636430505,-13.587882208085388
+chicago,early_test,Persistence,60,Directional,3,17,risk_pp,6.075949367088608,4.385623585617299,7.9155672823219
+chicago,early_test,Persistence,60,Directional,3,17,cost_per1000,-71.74887892376682,-164.47966061220407,12.363665163149
+chicago,early_test,Persistence,60,Directional,7,17,fc_per1000,-31.390134529147986,-51.52224824355973,-13.422818791946312
+chicago,early_test,Persistence,60,Directional,7,17,risk_pp,6.075949367088608,4.422604422604423,7.8125
+chicago,early_test,Persistence,60,Directional,7,17,cost_per1000,-71.74887892376682,-164.04623489183734,13.438619195232825
+chicago,early_test,Persistence,60,Direct,1,17,fc_per1000,-29.147982062780272,-46.88639760837069,-11.197595329099835
+chicago,early_test,Persistence,60,Direct,1,17,risk_pp,2.0253164556962027,0.0,3.7805259302927965
+chicago,early_test,Persistence,60,Direct,1,17,cost_per1000,-98.65470852017938,-180.2773664075034,-15.98772997717962
+chicago,early_test,Persistence,60,Direct,3,17,fc_per1000,-29.147982062780272,-48.19546815616723,-6.818181818181827
+chicago,early_test,Persistence,60,Direct,3,17,risk_pp,2.0253164556962027,0.24630541871920997,3.768844221105528
+chicago,early_test,Persistence,60,Direct,3,17,cost_per1000,-98.65470852017938,-187.2461975110982,0.0
+chicago,early_test,Persistence,60,Direct,7,17,fc_per1000,-29.147982062780272,-47.29729729729729,-6.741573033707866
+chicago,early_test,Persistence,60,Direct,7,17,risk_pp,2.0253164556962027,0.4931885908897396,3.5671119592875296
+chicago,early_test,Persistence,60,Direct,7,17,cost_per1000,-98.65470852017938,-180.61674008810576,4.614463601532561
+chicago,early_test,Persistence,60,Stratified,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,60,Stratified,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Persistence,60,Stratified,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,60,Stratified,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,60,Stratified,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Persistence,60,Stratified,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,60,Stratified,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Persistence,60,Stratified,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Persistence,60,Stratified,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Directional,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Directional,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,30,Directional,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Directional,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Directional,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,30,Directional,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Directional,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Directional,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,30,Directional,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Direct,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Direct,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,30,Direct,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Direct,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Direct,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,30,Direct,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Direct,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Direct,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,30,Direct,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Stratified,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Stratified,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,30,Stratified,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Stratified,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Stratified,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,30,Stratified,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Stratified,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,30,Stratified,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,30,Stratified,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Directional,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Directional,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,60,Directional,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Directional,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Directional,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,60,Directional,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Directional,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Directional,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,60,Directional,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Direct,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Direct,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,60,Direct,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Direct,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Direct,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,60,Direct,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Direct,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Direct,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,60,Direct,7,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Stratified,1,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Stratified,1,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,60,Stratified,1,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Stratified,3,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Stratified,3,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,60,Stratified,3,17,cost_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Stratified,7,17,fc_per1000,0.0,0.0,0.0
+chicago,early_test,Reference,60,Stratified,7,17,risk_pp,0.0,0.0,0.0
+chicago,early_test,Reference,60,Stratified,7,17,cost_per1000,0.0,0.0,0.0
