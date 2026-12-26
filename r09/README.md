@@ -7,6 +7,7 @@ Conference-oriented documentation (R09 editorial release). The scientific baseli
 - [Source manifests](../r08/manifests/)
 - [Aggregate, bootstrap, predictive and independent verification records](../r08/results/)
 - [Calibration-only cutoff and strict-release aggregate counts](policy_counts/)
+- [Reproducible figure presentation script](make_figures.py)
 - [Technical notes and evidence mapping](technical_notes.md)
 - [R07 frozen evidence and code](https://github.com/shaikhamalkawi-ux/traffic-decision-audit/tree/76c8d426d0e7e62fff9ed151207125ba2e26477f)
 - [Earlier R04 evidence and code](https://github.com/shaikhamalkawi-ux/traffic-decision-audit/tree/0d38dc1959b6a32965c5e249e4835643256e7d89)
