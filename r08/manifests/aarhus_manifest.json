@@ -1,0 +1,371 @@
+{
+  "source": "CityPulse, University of Surrey, Aarhus COWI Bluetooth observation links",
+  "selection": "largest weak component of endpoint-certified arcs, degree-tied BFS 40, before inspecting sensor outcomes",
+  "metadata_url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/trafficMetaData.csv",
+  "component_size": 445,
+  "selected_ids": [
+    "179418",
+    "180547",
+    "185396",
+    "186953",
+    "179364",
+    "185316",
+    "185369",
+    "195578",
+    "195525",
+    "195446",
+    "180601",
+    "185422",
+    "186979",
+    "187006",
+    "187059",
+    "195552",
+    "195499",
+    "195631",
+    "180573",
+    "182712",
+    "194931",
+    "182738",
+    "182766",
+    "179310",
+    "185290",
+    "185343",
+    "185263",
+    "195392",
+    "195472",
+    "179390",
+    "194905",
+    "182792",
+    "195605",
+    "195204",
+    "180655",
+    "187032",
+    "187085",
+    "187112",
+    "187165",
+    "187218"
+  ],
+  "metadata_edges_selected": 96,
+  "files": [
+    {
+      "id": "179418",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData179418.csv",
+      "file": "trafficData179418.csv.gz",
+      "bytes": 1547504,
+      "sha256_raw": "c711e115c65b984cce2ba15fee63358bcd97079187149eb5a02ed979345283e0",
+      "status": "downloaded"
+    },
+    {
+      "id": "180547",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData180547.csv",
+      "file": "trafficData180547.csv.gz",
+      "bytes": 1696378,
+      "sha256_raw": "b77ae9821ec6c17376e63784912f9b5567e008a1407b3c202df8909c8528a2a5",
+      "status": "downloaded"
+    },
+    {
+      "id": "185396",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData185396.csv",
+      "file": "trafficData185396.csv.gz",
+      "bytes": 1741311,
+      "sha256_raw": "17d33e8385e3298e0fcaf485fc04a6455ebc86baea84d188880830e1277a0987",
+      "status": "downloaded"
+    },
+    {
+      "id": "186953",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData186953.csv",
+      "file": "trafficData186953.csv.gz",
+      "bytes": 1546464,
+      "sha256_raw": "cbc497de18195da6c12fca8f712f1241721d5c390f810e3de34f1e505c9395ee",
+      "status": "downloaded"
+    },
+    {
+      "id": "179364",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData179364.csv",
+      "file": "trafficData179364.csv.gz",
+      "bytes": 1674670,
+      "sha256_raw": "bb3f265cc8d7444af742765fcd36ffa470f0a30ebf516ee744a557ecbdc3fa96",
+      "status": "downloaded"
+    },
+    {
+      "id": "185316",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData185316.csv",
+      "file": "trafficData185316.csv.gz",
+      "bytes": 1608450,
+      "sha256_raw": "dc8176733dc6f16b66bacfb8dcbb680c92bd0b77c023fb7140f0190551cfc78e",
+      "status": "downloaded"
+    },
+    {
+      "id": "185369",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData185369.csv",
+      "file": "trafficData185369.csv.gz",
+      "bytes": 1754359,
+      "sha256_raw": "27bace67408d9b82d7445a22c686bc5dc8b127ddc29591a6b912245d4fd925ee",
+      "status": "downloaded"
+    },
+    {
+      "id": "195578",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData195578.csv",
+      "file": "trafficData195578.csv.gz",
+      "bytes": 1753717,
+      "sha256_raw": "f4798c561502ee7c1dcd10ef8dd190b7024deb66daa801b495aaf3297f86f452",
+      "status": "downloaded"
+    },
+    {
+      "id": "195525",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData195525.csv",
+      "file": "trafficData195525.csv.gz",
+      "bytes": 1524589,
+      "sha256_raw": "84618938f28054e667b8540d3087d829db1f40aa27ba6e5845e2bcf9610aa4c0",
+      "status": "downloaded"
+    },
+    {
+      "id": "195446",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData195446.csv",
+      "file": "trafficData195446.csv.gz",
+      "bytes": 1668943,
+      "sha256_raw": "021897893ce9ba5430a9a3a51c47d1460548e9df92cdd96092a4479413027127",
+      "status": "downloaded"
+    },
+    {
+      "id": "180601",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData180601.csv",
+      "file": "trafficData180601.csv.gz",
+      "bytes": 1586114,
+      "sha256_raw": "1b78c58589fc6eca357b8c7e9d9d55573b2c6d9010b0b5b6c01fa47df1dbc51e",
+      "status": "downloaded"
+    },
+    {
+      "id": "185422",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData185422.csv",
+      "file": "trafficData185422.csv.gz",
+      "bytes": 1626769,
+      "sha256_raw": "802c8eeb8f493368772cd3836f4672f075be540d637928fcb915304274f98c3c",
+      "status": "downloaded"
+    },
+    {
+      "id": "186979",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData186979.csv",
+      "file": "trafficData186979.csv.gz",
+      "bytes": 1781650,
+      "sha256_raw": "ff5ebe1133afe1bd313e216548bf20c453010437928f68a7d1d8921496485928",
+      "status": "downloaded"
+    },
+    {
+      "id": "187006",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData187006.csv",
+      "file": "trafficData187006.csv.gz",
+      "bytes": 1740205,
+      "sha256_raw": "b398315e476bad2c90a1bb4dc764395d5689cbeedb276d36a9c18b3f1e467f67",
+      "status": "downloaded"
+    },
+    {
+      "id": "187059",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData187059.csv",
+      "file": "trafficData187059.csv.gz",
+      "bytes": 1587587,
+      "sha256_raw": "c40cbfb34f41598834a2c586ca665ffc1b9338732f8db9e41e4df740ffe4fc68",
+      "status": "downloaded"
+    },
+    {
+      "id": "195552",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData195552.csv",
+      "file": "trafficData195552.csv.gz",
+      "bytes": 1783616,
+      "sha256_raw": "cf47d74da9a225a42f4b70e631df3bb1e5c4821b92d66eaffad0a5d50220c26f",
+      "status": "downloaded"
+    },
+    {
+      "id": "195499",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData195499.csv",
+      "file": "trafficData195499.csv.gz",
+      "bytes": 1533909,
+      "sha256_raw": "507781f9fa63e403d7d709832846a39f1b9cc3fea10911e5e94163aa8c121ec1",
+      "status": "downloaded"
+    },
+    {
+      "id": "195631",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData195631.csv",
+      "file": "trafficData195631.csv.gz",
+      "bytes": 1683864,
+      "sha256_raw": "f35402fdf944e228b63a106d401ab42bc0cdbc36cc8cb5b138a62af4d9aaff2e",
+      "status": "downloaded"
+    },
+    {
+      "id": "180573",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData180573.csv",
+      "file": "trafficData180573.csv.gz",
+      "bytes": 1581702,
+      "sha256_raw": "3d9bb30d8047d9a432c5a68a2471f24c5ea9ff7e7d2d8e5da010c103fc3723de",
+      "status": "downloaded"
+    },
+    {
+      "id": "182712",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData182712.csv",
+      "file": "trafficData182712.csv.gz",
+      "bytes": 1580981,
+      "sha256_raw": "ac5e419f7e0d4f1fd1a79e48bac939c861782221569881bd5d1842246f53855b",
+      "status": "downloaded"
+    },
+    {
+      "id": "194931",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData194931.csv",
+      "file": "trafficData194931.csv.gz",
+      "bytes": 1551811,
+      "sha256_raw": "a01a714fca79cc89fa91aca2c809a96874eee66f6b934f7c3a5937bc77552d75",
+      "status": "downloaded"
+    },
+    {
+      "id": "182738",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData182738.csv",
+      "file": "trafficData182738.csv.gz",
+      "bytes": 1546329,
+      "sha256_raw": "b699e3eda0b12dfd4bbd370deab5415dd119f25a01e6c87a5f84de806233a329",
+      "status": "downloaded"
+    },
+    {
+      "id": "182766",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData182766.csv",
+      "file": "trafficData182766.csv.gz",
+      "bytes": 1801082,
+      "sha256_raw": "f4b87c78828053cb55e4d1d3ae285c10d4fa6f739f9a94337be8dda4dd01fa53",
+      "status": "downloaded"
+    },
+    {
+      "id": "179310",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData179310.csv",
+      "file": "trafficData179310.csv.gz",
+      "bytes": 1736465,
+      "sha256_raw": "a33173cfbf14ba094ba8174cf4d8d3ac23c9c9bce4e7b7be39431c564ea17df2",
+      "status": "downloaded"
+    },
+    {
+      "id": "185290",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData185290.csv",
+      "file": "trafficData185290.csv.gz",
+      "bytes": 1695847,
+      "sha256_raw": "c554a9817bb6b03ed6808c5541b524fcd20ab4b1091cfba5c13c53bf95e0395e",
+      "status": "downloaded"
+    },
+    {
+      "id": "185343",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData185343.csv",
+      "file": "trafficData185343.csv.gz",
+      "bytes": 1557901,
+      "sha256_raw": "149fb81cb76f61618f0ddaa786168083f68ee01e5213dd33682936695b4bafae",
+      "status": "downloaded"
+    },
+    {
+      "id": "185263",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData185263.csv",
+      "file": "trafficData185263.csv.gz",
+      "bytes": 1774926,
+      "sha256_raw": "89a2a26bf72f6d4a119c3d6e1238f9bb624e7c47674f5c1dba14276a75e816a7",
+      "status": "downloaded"
+    },
+    {
+      "id": "195392",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData195392.csv",
+      "file": "trafficData195392.csv.gz",
+      "bytes": 1763345,
+      "sha256_raw": "cd1dfe0f065046457f30a412c5a1d46c210a3bf8e1a8caf88f5438b3381faf16",
+      "status": "downloaded"
+    },
+    {
+      "id": "195472",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData195472.csv",
+      "file": "trafficData195472.csv.gz",
+      "bytes": 1583243,
+      "sha256_raw": "7fe85a413c818da858c80e59d3475db5a76949d5d532084cf2f9d0b903321ae0",
+      "status": "downloaded"
+    },
+    {
+      "id": "179390",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData179390.csv",
+      "file": "trafficData179390.csv.gz",
+      "bytes": 1566805,
+      "sha256_raw": "6b98018479aa5b9774544679cde55e68f0e69a49f1541a40a19fa95fd1e7db7a",
+      "status": "downloaded"
+    },
+    {
+      "id": "194905",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData194905.csv",
+      "file": "trafficData194905.csv.gz",
+      "bytes": 1555478,
+      "sha256_raw": "74c44fdfba7df857dd1a2218ea80c219867fe8a03ce4571e2706a3c0745edf9a",
+      "status": "downloaded"
+    },
+    {
+      "id": "182792",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData182792.csv",
+      "file": "trafficData182792.csv.gz",
+      "bytes": 1781878,
+      "sha256_raw": "e7469226af98abd1ab2d4fbb73fb83c2e1b0311fa0043b00625ee2c5396bfa91",
+      "status": "downloaded"
+    },
+    {
+      "id": "195605",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData195605.csv",
+      "file": "trafficData195605.csv.gz",
+      "bytes": 1718553,
+      "sha256_raw": "927b14238e94c2b8a36bc85786c0bbd4bd1ac350a2fb454d318a8d1b6b7b38f4",
+      "status": "downloaded"
+    },
+    {
+      "id": "195204",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData195204.csv",
+      "file": "trafficData195204.csv.gz",
+      "bytes": 1721476,
+      "sha256_raw": "972db1bb46b11b7037713b1af207f649c20047cb3f578f844994fe95edaffe44",
+      "status": "downloaded"
+    },
+    {
+      "id": "180655",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData180655.csv",
+      "file": "trafficData180655.csv.gz",
+      "bytes": 1715400,
+      "sha256_raw": "17ccf2406531d0514ea813ca4839d6433e847ac32ca39b7b4ddd412d4038fb09",
+      "status": "downloaded"
+    },
+    {
+      "id": "187032",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData187032.csv",
+      "file": "trafficData187032.csv.gz",
+      "bytes": 1640177,
+      "sha256_raw": "15dcc2f834434fdf2f19c2b46a2e8f95240fb8f965e707e208cc25a1942d7aa2",
+      "status": "downloaded"
+    },
+    {
+      "id": "187085",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData187085.csv",
+      "file": "trafficData187085.csv.gz",
+      "bytes": 1780068,
+      "sha256_raw": "27bc97d596593345ae28a97a141c7b8c08adc79b341d6d0126af7a563d6bc92e",
+      "status": "downloaded"
+    },
+    {
+      "id": "187112",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData187112.csv",
+      "file": "trafficData187112.csv.gz",
+      "bytes": 1778039,
+      "sha256_raw": "32386a0bc1545924474ec4cc8ca0ece6d086faa896c19709373eee4b15b97c8e",
+      "status": "downloaded"
+    },
+    {
+      "id": "187165",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData187165.csv",
+      "file": "trafficData187165.csv.gz",
+      "bytes": 1649642,
+      "sha256_raw": "4c4159f9e48b9b855a6ff6d40c49cd3c00939e08aede57e07659789023040c92",
+      "status": "downloaded"
+    },
+    {
+      "id": "187218",
+      "url": "http://iot.ee.surrey.ac.uk:8080/datasets/traffic/traffic_feb_june/trafficData187218.csv",
+      "file": "trafficData187218.csv.gz",
+      "bytes": 1755662,
+      "sha256_raw": "db92bd2cc08ef7a21decd43d4000c197f6a2f954e2f0585193766794aead4532",
+      "status": "downloaded"
+    }
+  ]
+}

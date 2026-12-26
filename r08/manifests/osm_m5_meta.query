@@ -1,0 +1,1 @@
+[out:json][timeout:90][date:"2024-06-01T00:00:00Z"];way["highway"="motorway"]["ref"~"M5"](51.47,-2.68,51.66,-2.35);out meta geom;

@@ -1,0 +1,3 @@
+link,facility_id,facility,direction,matched_hours,speed_eligible_hours,matched_days,train_hours,training_volume_median,spearman_all,scope
+4456496,23,Bronx - Whitestone Bridge,Southbound to Queens,5295,5295,229,1357,2993.0,-0.7423295986198116,"facility/destination/hour only, independent DOT speed and MTA count; not co-located detector"
+4456501,28,Hugh L. Carey Tunnel,Northbound to Manhattan,4888,4888,229,1214,1359.0,-0.48918434816931655,"facility/destination/hour only, independent DOT speed and MTA count; not co-located detector"

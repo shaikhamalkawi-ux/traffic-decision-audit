@@ -1,0 +1,41 @@
+{
+  "url": "https://data.ny.gov/resource/ebfx-2m7v.csv?%24select=date%2Chour%2Cfacility_id%2Cfacility%2Cdirection%2Csum%28traffic_count%29+as+volume%2Ccount%28%2A%29+as+component_rows&%24where=date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+date+%3C+%272024-09-01T00%3A00%3A00%27+AND+%28%28facility_id%3D%2723%27+AND+direction%3D%27Southbound+to+Queens%27%29+OR+%28facility_id%3D%2728%27+AND+direction%3D%27Northbound+to+Manhattan%27%29+OR+%28facility_id%3D%2728%27+AND+direction%3D%27Southbound+to+Brooklyn%27%29+OR+%28facility_id%3D%2722%27+AND+direction%3D%27Eastbound+to+Bronx+or+Queens%27%29%29&%24group=date%2Chour%2Cfacility_id%2Cfacility%2Cdirection&%24order=date%2Chour%2Cfacility_id%2Cdirection&%24limit=50000",
+  "independent_sum_url": "https://data.ny.gov/resource/ebfx-2m7v.json?%24select=facility_id%2Cdirection%2Csum%28traffic_count%29+as+volume%2Ccount%28%2A%29+as+records&%24where=date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+date+%3C+%272024-09-01T00%3A00%3A00%27+AND+%28%28facility_id%3D%2723%27+AND+direction%3D%27Southbound+to+Queens%27%29+OR+%28facility_id%3D%2728%27+AND+direction%3D%27Northbound+to+Manhattan%27%29+OR+%28facility_id%3D%2728%27+AND+direction%3D%27Southbound+to+Brooklyn%27%29+OR+%28facility_id%3D%2722%27+AND+direction%3D%27Eastbound+to+Bronx+or+Queens%27%29%29&%24group=facility_id%2Cdirection&%24order=facility_id%2Cdirection&%24limit=100",
+  "rows": 23420,
+  "sha256": "fdb2c97d1f4549c06a317d73c2f412db2e9bca63a20b46e954ea4c06efbd4a6c",
+  "source_totals_sha256": "bbaaf36bf9a7454cc74cdc490a121860fbb2cad2206bff20f6839ee8a194c168",
+  "sum_checks": [
+    {
+      "facility_id": 22,
+      "direction": "Eastbound to Bronx or Queens",
+      "volume_x": 11404484,
+      "component_rows": 63450,
+      "volume_y": 11404484,
+      "records": 63450
+    },
+    {
+      "facility_id": 23,
+      "direction": "Southbound to Queens",
+      "volume_x": 17137354,
+      "component_rows": 81489,
+      "volume_y": 17137354,
+      "records": 81489
+    },
+    {
+      "facility_id": 28,
+      "direction": "Northbound to Manhattan",
+      "volume_x": 7966159,
+      "component_rows": 49825,
+      "volume_y": 7966159,
+      "records": 49825
+    },
+    {
+      "facility_id": 28,
+      "direction": "Southbound to Brooklyn",
+      "volume_x": 6979052,
+      "component_rows": 47971,
+      "volume_y": 6979052,
+      "records": 47971
+    }
+  ]
+}

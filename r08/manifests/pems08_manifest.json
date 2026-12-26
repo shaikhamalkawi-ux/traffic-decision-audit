@@ -1,0 +1,9 @@
+{
+  "mirror_url": "https://raw.githubusercontent.com/divanoresia/Traffic/main/PEMS08/PEMS08.npz",
+  "original_url": "https://raw.githubusercontent.com/MengzhangLI/STFGNN/master/data/PEMS08/PEMS08.npz",
+  "bytes": 18525419,
+  "sha256": "e1d03ce74e9fb79149e6e7c37c680214822c4a285baa2f42278cacabcd25c075",
+  "mirror_sha256": "e1d03ce74e9fb79149e6e7c37c680214822c4a285baa2f42278cacabcd25c075",
+  "byte_identical": true,
+  "edge_csv_identical": true
+}

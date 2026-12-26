@@ -1,0 +1,7 @@
+method,stratum,eligible,released,fc,fa,cost
+Directional,all,8815,7625,1870,419,9769
+Directional,high,4975,3919,1358,372,7162
+Directional,low,3840,3706,512,47,2607
+Minimax,all,8815,7625,1745,534,9259
+Minimax,high,4975,4018,1273,477,6842
+Minimax,low,3840,3607,472,57,2417

@@ -1,0 +1,56 @@
+{
+  "m4": {
+    "source_file": "osm_m4_meta.json",
+    "sha256": "40c5345ce6d6b3381bd56ef3593ec1a5b70712b0c75ad7e5959d13e2e6a4065c",
+    "way_count": 87,
+    "historical_version_verified": true,
+    "latest_way_timestamp": "2024-04-02T22:26:20Z",
+    "groups": {
+      "A": {
+        "candidate_sites": 38,
+        "passed_sites": 38,
+        "connected_chain": 38,
+        "selected": 8,
+        "edges": 7,
+        "snap_max_m": 3.716840901392225,
+        "span_m": 28793.205928653162
+      },
+      "B": {
+        "candidate_sites": 42,
+        "passed_sites": 42,
+        "connected_chain": 42,
+        "selected": 8,
+        "edges": 7,
+        "snap_max_m": 4.4633942510658615,
+        "span_m": 26613.092119295117
+      }
+    }
+  },
+  "m5": {
+    "source_file": "osm_m5_meta.json",
+    "sha256": "243692a8a413207975f360437799d51115d2cf4196abd82b034e0160a9e319e7",
+    "way_count": 68,
+    "historical_version_verified": true,
+    "latest_way_timestamp": "2024-01-22T18:56:44Z",
+    "groups": {
+      "A": {
+        "candidate_sites": 32,
+        "passed_sites": 32,
+        "connected_chain": 32,
+        "selected": 8,
+        "edges": 7,
+        "snap_max_m": 3.8561399562519596,
+        "span_m": 12769.413327756078
+      },
+      "B": {
+        "candidate_sites": 27,
+        "passed_sites": 27,
+        "connected_chain": 27,
+        "selected": 8,
+        "edges": 7,
+        "snap_max_m": 2.845756802460865,
+        "span_m": 10589.914219137967
+      }
+    }
+  }
+}

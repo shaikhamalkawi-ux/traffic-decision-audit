@@ -1,0 +1,4 @@
+from,to,from_name,to_name,endpoint_gap_m,decision,reason,scope
+4456498,4456496,HRP S Lafayette Ave - BWB S Toll Plaza,BWB S Toll Plaza - Queens Anchorage,3.224652873417999,accept,same provider BWB S Toll Plaza endpoint and southbound,provider link endpoint continuity only
+4616246,4616247,BE N STRATFORD AVENUE - CASTLE HILL AVE,BE N Castle Hill Avenue - Griswold Ave,2.377744937358105,accept,same provider Castle Hill Avenue endpoint and northbound,provider link endpoint continuity only
+4616250,4456498,HRP N LAFAYETTE AVENUE - E TREMONT AVENUE,HRP S Lafayette Ave - BWB S Toll Plaza,23.203901908861607,reject,opposite directions and mismatched endpoint names,provider link endpoint continuity only

@@ -1,0 +1,36 @@
+{
+  "uk_original_path_checks": 135,
+  "uk_retained_path_checks": 34,
+  "uk_station_metadata_checks": 139,
+  "interval_theorem_cases": 12000,
+  "quota_exhaustive_cases": 500,
+  "sources": {
+    "uk": {
+      "daily_rows": 29412,
+      "aggregate_rows": 348,
+      "query_rows": 1366632,
+      "fits": 25,
+      "aggregate_numeric_cells": 2436,
+      "max_identity_gap": 5.689893001203927e-16,
+      "max_bound_violation": 5.689893001203927e-16
+    },
+    "pems08": {
+      "daily_rows": 20124,
+      "aggregate_rows": 348,
+      "query_rows": 4131000,
+      "fits": 25,
+      "aggregate_numeric_cells": 2436,
+      "max_identity_gap": 1.9637069748057456e-15,
+      "max_bound_violation": 1.7312540290248535e-15
+    },
+    "aarhus": {
+      "daily_rows": 29412,
+      "aggregate_rows": 348,
+      "query_rows": 503496,
+      "fits": 25,
+      "aggregate_numeric_cells": 2436,
+      "max_identity_gap": 5.342948306008566e-16,
+      "max_bound_violation": 4.579669976578771e-16
+    }
+  }
+}

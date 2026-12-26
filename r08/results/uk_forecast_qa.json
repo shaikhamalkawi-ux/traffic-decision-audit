@@ -1,0 +1,221 @@
+{
+  "source": "uk",
+  "ids": 38,
+  "resolution": 15,
+  "train_days": 55,
+  "calibration_days": 18,
+  "test_days": 19,
+  "seed_list": [
+    7104,
+    7211,
+    7333,
+    7457,
+    7589
+  ],
+  "fits": [
+    {
+      "family": "HGB",
+      "variant": "directed_speed",
+      "seed": 7104,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "MLP",
+      "variant": "directed_speed",
+      "seed": 7104,
+      "training_n": 30000,
+      "iterations": 30
+    },
+    {
+      "family": "HGB",
+      "variant": "directed_speed",
+      "seed": 7211,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "MLP",
+      "variant": "directed_speed",
+      "seed": 7211,
+      "training_n": 30000,
+      "iterations": 30
+    },
+    {
+      "family": "HGB",
+      "variant": "directed_speed",
+      "seed": 7333,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "MLP",
+      "variant": "directed_speed",
+      "seed": 7333,
+      "training_n": 30000,
+      "iterations": 25
+    },
+    {
+      "family": "HGB",
+      "variant": "directed_speed",
+      "seed": 7457,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "MLP",
+      "variant": "directed_speed",
+      "seed": 7457,
+      "training_n": 30000,
+      "iterations": 28
+    },
+    {
+      "family": "HGB",
+      "variant": "directed_speed",
+      "seed": 7589,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "MLP",
+      "variant": "directed_speed",
+      "seed": 7589,
+      "training_n": 30000,
+      "iterations": 23
+    },
+    {
+      "family": "HGB",
+      "variant": "directed_volume",
+      "seed": 7104,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "MLP",
+      "variant": "directed_volume",
+      "seed": 7104,
+      "training_n": 30000,
+      "iterations": 30
+    },
+    {
+      "family": "HGB",
+      "variant": "directed_volume",
+      "seed": 7211,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "MLP",
+      "variant": "directed_volume",
+      "seed": 7211,
+      "training_n": 30000,
+      "iterations": 30
+    },
+    {
+      "family": "HGB",
+      "variant": "directed_volume",
+      "seed": 7333,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "MLP",
+      "variant": "directed_volume",
+      "seed": 7333,
+      "training_n": 30000,
+      "iterations": 30
+    },
+    {
+      "family": "HGB",
+      "variant": "directed_volume",
+      "seed": 7457,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "MLP",
+      "variant": "directed_volume",
+      "seed": 7457,
+      "training_n": 30000,
+      "iterations": 30
+    },
+    {
+      "family": "HGB",
+      "variant": "directed_volume",
+      "seed": 7589,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "MLP",
+      "variant": "directed_volume",
+      "seed": 7589,
+      "training_n": 30000,
+      "iterations": 30
+    },
+    {
+      "family": "HGB",
+      "variant": "isolated_volume",
+      "seed": 7104,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "HGB",
+      "variant": "isolated_volume",
+      "seed": 7211,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "HGB",
+      "variant": "isolated_volume",
+      "seed": 7333,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "HGB",
+      "variant": "isolated_volume",
+      "seed": 7457,
+      "training_n": 30000,
+      "iterations": 70
+    },
+    {
+      "family": "HGB",
+      "variant": "isolated_volume",
+      "seed": 7589,
+      "training_n": 30000,
+      "iterations": 70
+    }
+  ],
+  "reference_parameters": {
+    "directed": [
+      0.7416502790213457,
+      0.1363150818140391,
+      0.12203463916461521
+    ],
+    "symmetric": [
+      0.7422574795025717,
+      0.1449477230371728,
+      0.11279479746025545
+    ],
+    "isolated": [
+      0.7322554876284765,
+      0.13225548762847658,
+      0.13548902474304692
+    ]
+  },
+  "max_identity_gap": 5.689893001203927e-16,
+  "max_bound_violation": 5.689893001203927e-16,
+  "eligible_rows": {
+    "calibration": 627858,
+    "test": 673650
+  },
+  "query_rows": 1366632,
+  "train_target_end": "2024-07-25",
+  "calibration_start": "2024-07-26",
+  "test_start": "2024-08-13",
+  "count_input": "observed at issue interval close or causal carry/diurnal fill, frozen for recursive horizon; target never input",
+  "directed_scope": "dataset evidence tier in intake"
+}

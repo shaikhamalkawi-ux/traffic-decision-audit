@@ -1,0 +1,8 @@
+{
+  "scalar_order_checks": 250,
+  "daily_rows": 20124,
+  "aggregate_rows": 348,
+  "quota_accounting": true,
+  "loss_accounting": true,
+  "configuration_pairs": 27
+}
