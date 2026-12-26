@@ -1,0 +1,21 @@
+{
+  "model": "STAEformer",
+  "source": "aarhus",
+  "seed": 7104,
+  "epochs": 5,
+  "batch": 8,
+  "train_origins": 660,
+  "calibration_origins": 216,
+  "test_origins": 228,
+  "train_mse": [
+    0.06964836972710785,
+    0.034474193628665675,
+    0.031274115483820655,
+    0.03046274476947384,
+    0.02944295106029364
+  ],
+  "parameters": 25592,
+  "torch": "2.16.0+cpu",
+  "vendor_sha256": "fb2292ae1a1259131fafb16392c6b76097d16bc7fb1c36c6d3ce97ebe7be76c7",
+  "schedule": "fixed 5 epochs; train-only masked MSE; reduced widths, history 60 min, direct output, speed-only; no validation tuning"
+}

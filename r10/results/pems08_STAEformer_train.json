@@ -1,0 +1,21 @@
+{
+  "model": "STAEformer",
+  "source": "pems08",
+  "seed": 7104,
+  "epochs": 5,
+  "batch": 8,
+  "train_origins": 444,
+  "calibration_origins": 144,
+  "test_origins": 156,
+  "train_mse": [
+    0.0765716870896259,
+    0.010875765729365888,
+    0.007725990058804405,
+    0.0059235252455690085,
+    0.005508333701835212
+  ],
+  "parameters": 55544,
+  "torch": "2.16.0+cpu",
+  "vendor_sha256": "fb2292ae1a1259131fafb16392c6b76097d16bc7fb1c36c6d3ce97ebe7be76c7",
+  "schedule": "fixed 5 epochs; train-only masked MSE; reduced widths, history 60 min, direct output, speed-only; no validation tuning"
+}

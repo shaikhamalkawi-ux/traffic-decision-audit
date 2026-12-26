@@ -1,0 +1,1 @@
+PASS: 8 Python tests (including 200 enumerated subset optima); 1,800 app cells verified using actual JS and a document shim; notebook demo executed (400 aggregate rows). Real-browser smoke check is separate.

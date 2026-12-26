@@ -1,0 +1,21 @@
+{
+  "model": "GraphWaveNet",
+  "source": "aarhus",
+  "seed": 7104,
+  "epochs": 5,
+  "batch": 8,
+  "train_origins": 660,
+  "calibration_origins": 216,
+  "test_origins": 228,
+  "train_mse": [
+    0.08634909670351715,
+    0.030176476497132534,
+    0.029164303844547615,
+    0.02866158573308848,
+    0.028428641430121842
+  ],
+  "parameters": 18068,
+  "torch": "2.16.0+cpu",
+  "vendor_sha256": "f357319260657716c18916d691d31179e2380dcb882b9c41556c9a55912f1059",
+  "schedule": "fixed 5 epochs; train-only masked MSE; reduced widths, history 60 min, direct output, speed-only; no validation tuning"
+}

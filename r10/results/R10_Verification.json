@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "aggregate_rows": 16200,
+  "daily_rows": 275400,
+  "ranking_cells": 1800,
+  "paired_comparisons": 324,
+  "hash_exact_replayed_ledgers": {
+    "uk_queries.parquet": "c4af1cb50047ecf9e0c4a58ee6969ab94912e7282e91470567e391863140f690",
+    "pems08_queries.parquet": "5f6d79e00ea10c897e114a6c2ed84528fd3e4811228933a14056e0df0fe91bd5",
+    "aarhus_queries.parquet": "8114cf3d4517b82e0998aca69c15337634e360543a8bb16246d315cfe6a7e122"
+  },
+  "old_primary_daily_rows_equal": 153,
+  "fresh_training_runs": 6,
+  "app_rows_exact": 16200,
+  "rank_pairs_reversed": 26207,
+  "rank_pairs_non_tied": 60750,
+  "primary_daily_reversals": 154,
+  "primary_daily_non_ties": 295,
+  "primary_issue_reversals": 153,
+  "primary_issue_non_ties": 312
+}

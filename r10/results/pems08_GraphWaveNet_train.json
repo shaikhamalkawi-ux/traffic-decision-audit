@@ -1,0 +1,21 @@
+{
+  "model": "GraphWaveNet",
+  "source": "pems08",
+  "seed": 7104,
+  "epochs": 5,
+  "batch": 8,
+  "train_origins": 444,
+  "calibration_origins": 144,
+  "test_origins": 156,
+  "train_mse": [
+    0.16624243522142096,
+    0.0041081126841977155,
+    0.003353257252449488,
+    0.0032134426368829266,
+    0.0029036999192478467
+  ],
+  "parameters": 21188,
+  "torch": "2.16.0+cpu",
+  "vendor_sha256": "f357319260657716c18916d691d31179e2380dcb882b9c41556c9a55912f1059",
+  "schedule": "fixed 5 epochs; train-only masked MSE; reduced widths, history 60 min, direct output, speed-only; no validation tuning"
+}

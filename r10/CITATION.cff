@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use the evaluator, please cite the accompanying manuscript and upstream data/model papers as appropriate."
+title: "Beyond Forecast Accuracy: Conditional Loss Certificates and a Traffic Decision-Risk Benchmark"
+type: software
+version: R10
+date-released: 2026-12-27
+authors:
+  - family-names: Alsbakhi
+    given-names: Abdulhamid
+  - family-names: Malkawi
+    given-names: Ghassan
+    orcid: "https://orcid.org/0000-0002-5320-7561"
+  - family-names: Elsayed
+    given-names: Ahmed
+  - family-names: Wirtu
+    given-names: Olana Abera
+  - family-names: Abusharkh
+    given-names: Hani
+  - family-names: Manna
+    given-names: Rafiq
+  - family-names: Tarun
+    given-names: Marianne
+repository-code: "https://github.com/shaikhamalkawi-ux/traffic-decision-audit/tree/main/r10"
+license: CC0-1.0
