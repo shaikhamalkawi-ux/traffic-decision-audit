@@ -1,0 +1,4 @@
+tank_low PASS
+air_indicator_high PASS
+uci_co_day_ahead PASS
+PASS 7020 field comparisons; max absolute difference 3.1086244689504383e-15

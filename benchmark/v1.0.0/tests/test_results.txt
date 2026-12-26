@@ -1,0 +1,19 @@
+✔ tank_low frozen result (47.862169ms)
+✔ tank_low coverage, counting and cost 5 policies × 2 modes × 3 quotas × 2 ratios (1291.725296ms)
+✔ tank_low issue-time selection invariant to future outcomes and eligibility (309.176265ms)
+✔ air_indicator_high frozen result (27.765534ms)
+✔ air_indicator_high coverage, counting and cost 5 policies × 2 modes × 3 quotas × 2 ratios (946.791593ms)
+✔ air_indicator_high issue-time selection invariant to future outcomes and eligibility (119.465242ms)
+✔ uci_co_day_ahead frozen result (37.269357ms)
+✔ uci_co_day_ahead coverage, counting and cost 5 policies × 2 modes × 3 quotas × 2 ratios (2195.719635ms)
+✔ uci_co_day_ahead issue-time selection invariant to future outcomes and eligibility (365.733469ms)
+✔ reject invalid and mismatched support, timestamps, duplicates, eligibility, nonfinite and malformed CSV (60.723131ms)
+✔ inclusive threshold equality for high and low, and high reflection (156.341427ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6053.74946

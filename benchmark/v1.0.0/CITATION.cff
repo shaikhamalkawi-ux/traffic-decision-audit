@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this software version, the accompanying manuscript when published, and upstream datasets as appropriate."
+title: "TDR-Bench: Model-Agnostic Threshold Decision-Risk Benchmark"
+type: software
+version: 1.0.0
+date-released: 2026-12-27
+authors:
+  - family-names: Alsbakhi
+    given-names: Abdulhamid
+  - family-names: Malkawi
+    given-names: Ghassan
+    orcid: "https://orcid.org/0000-0002-5320-7561"
+  - family-names: Elsayed
+    given-names: Ahmed
+  - family-names: Wirtu
+    given-names: Olana Abera
+  - family-names: Abusharkh
+    given-names: Hani
+  - family-names: Manna
+    given-names: Rafiq
+  - family-names: Tarun
+    given-names: Marianne
+repository-code: "https://github.com/shaikhamalkawi-ux/traffic-decision-audit/tree/main/benchmark/v1.0.0"
+license: CC0-1.0

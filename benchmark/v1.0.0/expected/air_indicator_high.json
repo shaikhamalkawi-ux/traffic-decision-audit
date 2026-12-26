@@ -1,0 +1,77 @@
+{
+  "version": "1.0.0",
+  "settings": {
+    "threshold": 50,
+    "direction": "high",
+    "quota": 0.9,
+    "ratio": 5,
+    "method": "Minimax",
+    "mode": "daily_eligible"
+  },
+  "rows": [
+    {
+      "model": "NearThresholdFlip",
+      "horizon": "1",
+      "calibration": 261,
+      "candidates": 262,
+      "eligible": 262,
+      "issued": 226,
+      "scored_issued": 226,
+      "missed": 6,
+      "false_alarms": 42,
+      "cost": 72,
+      "MAE": 0.42274809160305266,
+      "RMSE": 0.7335930606446297,
+      "issued_fraction": 0.8625954198473282,
+      "scored_fraction": 0.8625954198473282,
+      "loss_1000": 274.80916030534354,
+      "loss_1000_scored": 318.5840707964602
+    },
+    {
+      "model": "Persistence",
+      "horizon": "1",
+      "calibration": 261,
+      "candidates": 262,
+      "eligible": 262,
+      "issued": 226,
+      "scored_issued": 226,
+      "missed": 5,
+      "false_alarms": 16,
+      "cost": 41,
+      "MAE": 0.8623282442748086,
+      "RMSE": 1.0175638847472848,
+      "issued_fraction": 0.8625954198473282,
+      "scored_fraction": 0.8625954198473282,
+      "loss_1000": 156.4885496183206,
+      "loss_1000_scored": 181.41592920353983
+    },
+    {
+      "model": "SidePreserving",
+      "horizon": "1",
+      "calibration": 261,
+      "candidates": 262,
+      "eligible": 262,
+      "issued": 226,
+      "scored_issued": 226,
+      "missed": 0,
+      "false_alarms": 0,
+      "cost": 0,
+      "MAE": 2.427366412213737,
+      "RMSE": 2.7956941401360105,
+      "issued_fraction": 0.8625954198473282,
+      "scored_fraction": 0.8625954198473282,
+      "loss_1000": 0,
+      "loss_1000_scored": 0
+    }
+  ],
+  "reversals": [
+    {
+      "horizon": "1",
+      "models": 3,
+      "pairs": 3,
+      "ties": 0,
+      "reversals": 3,
+      "reversal_fraction": 1
+    }
+  ]
+}
