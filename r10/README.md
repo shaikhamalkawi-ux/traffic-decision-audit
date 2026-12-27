@@ -15,6 +15,12 @@ A forecast can minimize point error yet generate worse threshold decisions. TDR-
 
 [Interactive app — Ghassan Malkawi](https://shaikhamalkawi-ux.github.io/traffic-decision-audit/r10.html)
 
+## Practical examples (R12 editorial illustration)
+[Open the two worked historical examples — Ghassan Malkawi](https://shaikhamalkawi-ux.github.io/traffic-decision-audit/r10.html#worked-examples). No private rows are released. Both use 60-minute horizons, 90% nominal daily-eligible quotas and loss ratio 5.
+- **UK M4/M5**: HGB directed-volume, pooled five repeated seeds. Direct margin vs minimax: 41,820 eligible, 37,595 released each; missed alerts 809 vs 779, false alerts 602 vs 327; weighted loss 4,647 vs 4,222 (9.1% reduction). See [R08 aggregate](../r08/results/uk_aggregate.csv).
+- **Aarhus**: single comparison seed, 2,281 eligible, 2,044 released each. Graph WaveNet vs STAEformer: MAE 0.12065 vs 0.12418; missed alerts 260 vs 207, false alerts 195 vs 258; weighted loss 1,495 vs 1,293 (13.5% reduction). The less accurate model has lower decision loss in this pair; it is not the overall winner.
+- Reconstruct or check the application examples directly from the public aggregates: `python r10/code/build_worked_examples.py --check`. These are historical policy comparisons, not live-safety claims. The fixed benchmark v1.0.0 and underlying algorithms remain unchanged.
+
 ## Use your own predictions
 1. Install NumPy, pandas, pyarrow. Prepare one CSV or Parquet per model with identical keys and reference/observation fields (a separate source per evaluation). The model file stem supplies its name.
 2. Required columns: partition (calibration or test), day (ISO YYYY-MM-DD), origin_slot (integer), node (stable string), horizon (minutes), eligible (boolean for observation validity), pred, truth, ref_directed, ref_symmetric, ref_isolated. Values and threshold must use identical units. Every issued candidate must have a finite forecast and reference values, even if truth is absent; truth must be finite when eligible. Use the exact same references and observation fields across models. Train the reference on training data only; if a single reference is available, repeat it in all three reference columns (then union and single-reference coincide).
